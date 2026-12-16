@@ -1,0 +1,79 @@
+<!doctype html><meta charset=utf-8><title>QA final - ranking</title>
+<style>body{margin:0;background:#0b0c10;color:#cfd8e3;font:14px ui-monospace,Menlo,monospace;height:100vh;display:flex;flex-direction:column}
+#home{padding:40px;max-width:760px;line-height:1.7}input{font:inherit;padding:6px 10px;background:#11141b;color:#fff;border:1px solid #334;border-radius:4px}
+button{font:inherit;padding:8px 14px;margin:4px 6px 4px 0;background:#1c2738;color:#dfe8f3;border:1px solid #345;border-radius:6px;cursor:pointer}button:hover{border-color:#6ea8c7}button:disabled{opacity:.35;cursor:default}button{white-space:nowrap}
+#rank{display:none;flex:1;flex-direction:column;min-height:0}
+#top{padding:8px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}#bar{flex:1;min-width:120px;height:6px;background:#223;border-radius:3px}#fill{height:100%;background:#6ea8c7;border-radius:3px;width:0}
+#jump{width:64px}
+#pair{flex:1;display:flex;gap:16px;padding:8px 16px;min-height:0}.side{position:relative;flex:1;display:flex;align-items:center;justify-content:center;background:#05060a;border:3px solid #1c2230;border-radius:8px;cursor:pointer;min-height:0}
+.side:hover{border-color:#6ea8c7}.side img{max-width:100%;max-height:100%;object-fit:contain}
+.tag{position:absolute;top:10px;left:14px;font-size:34px;font-weight:bold;color:#fff;text-shadow:0 0 6px #000}
+.side.sel{border-color:#e0b84a}#same.sel{border-color:#e0b84a;background:#3a3320}
+#ans{display:flex;justify-content:center;gap:10px;padding:6px}#ans button{min-width:150px;font-size:16px}
+#nav{display:flex;justify-content:center;align-items:center;gap:10px;padding:0 0 4px;flex-wrap:wrap}#nav span{white-space:nowrap}#help{text-align:center;opacity:.6;padding-bottom:8px}.ok{color:#8fd18f}#status{color:#e0b84a}</style>
+<div id=home>
+<h2>QA final - taste ranking</h2>
+<p>Each question shows two images, A and B. Pick the one you like more - colour, shape, texture, whatever you feel. There is no right answer. If they feel about the same, choose "About the same".</p>
+<p>每题给你两张图 A 和 B，选你更喜欢的那张（凭感觉：颜色、形状、纹理都行，没有对错）。差不多就选"差不多"。可以用"上一题 / 下一题"回去改答案，也可以输入题号跳转。</p>
+<p>Your name (letters only, e.g. hongyu / ruyi) / 你的名字：<input id=name placeholder="hongyu"></p>
+<div id=tasks></div>
+<p><button id=dl>Download results / 下载结果</button> <span id=dlmsg></span></p>
+<p style="opacity:.7">Your answers are kept in this browser, so you can close the page and continue later in the same browser. When you have finished every part listed above, press Download results and send the file to Xiaozao.<br>答案会自动保存在这个浏览器里，可以随时关掉再打开继续（要用同一个浏览器）。上面列出的每一部分都做完后点"下载结果"，把下载的文件发给 Xiaozao。</p>
+</div>
+<div id=rank>
+<div id=top><button id=back>Home / 返回</button><span id=q></span><div id=bar><div id=fill></div></div><span id=cnt></span></div>
+<div id=pair><div class=side id=L><span class=tag>A</span><img id=IA></div><div class=side id=R><span class=tag>B</span><img id=IB></div></div>
+<div id=ans><button id=bA>A is better / A 更好</button><button id=same>About the same / 差不多</button><button id=bB>B is better / B 更好</button></div>
+<div id=nav><button id=prev>Previous / 上一题</button><span>Question / 第 <input id=jump type=number min=1> 题 of <span id=tot></span> <button id=go>Go / 跳转</button></span><button id=nextb>Next / 下一题</button></div><div id=help><span id=status></span></div>
+<div id=help>Keyboard / 快捷键: A = A better · B = B better · S = same · ← previous · → next</div>
+</div>
+<script>
+const SETS=__SETS__;
+const $=id=>document.getElementById(id),rnd=n=>Math.floor(Math.random()*n);
+const user=()=>($('name').value.trim().toLowerCase().replace(/[^a-z0-9_-]/g,'')||'');
+$('name').value=localStorage.getItem('qa_name')||'';$('name').oninput=()=>{localStorage.setItem('qa_name',$('name').value);home();};
+// state per set: Q = list of questions {a,b,rep,v}; a = image shown as A, b = image shown as B;
+// rep = index of the earlier question this one repeats (sides may be swapped), else -1; v = 1 (A better) / -1 (B better) / 0 (same) / null
+const key=s=>`qa_rank_v2_${user()}_${s}`;
+function load(s){return JSON.parse(localStorage.getItem(key(s))||'null')||{Q:[],created:new Date().toISOString()};}
+const npairs=d=>d.Q.filter(q=>q.rep<0&&q.v!==null).length;
+function home(){$('home').style.display='block';$('rank').style.display='none';
+ $('tasks').innerHTML=Object.entries(SETS).map(([s,S])=>{const n=npairs(load(s));
+  return `<div><button data-s=${s}>Rank ${s}</button> ${n} / ${S.target} pairs ${n>=S.target?'<span class=ok>done &#10003;</span>':''}</div>`}).join('');
+ document.querySelectorAll('#tasks button').forEach(b=>b.onclick=()=>{if(!user()){alert('Please type your name first / 请先填名字');return;}start(b.dataset.s);});}
+let S,SET,d,i;
+function save(){localStorage.setItem(key(SET),JSON.stringify(d));}
+function shownCounts(){const c=new Array(S.names.length).fill(0);for(const q of d.Q)if(q.rep<0){c[q.a]++;c[q.b]++;}return c;}
+function pickLeast(c,ex){let m=Infinity;for(let k=0;k<c.length;k++)if(k!==ex&&c[k]<m)m=c[k];const o=[];for(let k=0;k<c.length;k++)if(k!==ex&&c[k]<=m+1)o.push(k);return o[rnd(o.length)];}
+function newQuestion(){const n=d.Q.length,reps=d.Q.filter(q=>q.rep>=0).length,used=new Set(d.Q.map(q=>q.rep));
+ const cand=d.Q.map((q,k)=>k).filter(k=>d.Q[k].rep<0&&!used.has(k)&&k<n-5);
+ if(n>=20&&n%9===0&&reps<Math.ceil(S.target/10)&&cand.length){const k=cand[rnd(cand.length)],p=d.Q[k];
+  return Math.random()<.5?{a:p.a,b:p.b,rep:k,v:null}:{a:p.b,b:p.a,rep:k,v:null};}
+ const c=shownCounts(),a=pickLeast(c,-1),b=pickLeast(c,a);return {a,b,rep:-1,v:null};}
+function start(s){SET=s;S=SETS[s];d=load(s);if(!d.Q.length||d.Q[d.Q.length-1].v!==null){d.Q.push(newQuestion());save();}
+ i=d.Q.findIndex(q=>q.v===null);$('home').style.display='none';$('rank').style.display='flex';$('q').textContent=S.question+'  ['+user()+']';show();}
+function show(){const q=d.Q[i],n=npairs(d);$('IA').src=S.imgs[q.a];$('IB').src=S.imgs[q.b];
+ $('L').classList.toggle('sel',q.v===1);$('R').classList.toggle('sel',q.v===-1);$('same').classList.toggle('sel',q.v===0);
+ $('jump').value=i+1;$('jump').max=d.Q.length;$('tot').textContent=d.Q.length;
+ $('prev').disabled=i===0;$('nextb').disabled=q.v===null;
+ $('status').textContent=q.v===null?'':'answered / 已答 (click to change / 可点选修改)';
+ $('cnt').textContent=`${n} / ${S.target} pairs`+(n>=S.target?'  - done! (more is fine / 可以继续)':'');$('fill').style.width=Math.min(100,100*n/S.target)+'%';}
+function go(k){if(k<0||k>=d.Q.length)return;i=k;show();}
+function next(){if(d.Q[i].v===null)return;if(i===d.Q.length-1){d.Q.push(newQuestion());save();}go(i+1);}
+function answer(v){if($('rank').style.display!=='flex')return;const first=d.Q[i].v===null;d.Q[i].v=v;save();
+ if(first)next();else show();}
+$('L').onclick=$('bA').onclick=()=>answer(1);$('R').onclick=$('bB').onclick=()=>answer(-1);$('same').onclick=()=>answer(0);
+$('prev').onclick=()=>go(i-1);$('nextb').onclick=next;$('back').onclick=home;
+$('go').onclick=()=>{const k=parseInt($('jump').value,10)-1;if(k>=0&&k<d.Q.length)go(k);else{alert(`1 - ${d.Q.length}`);show();}};
+$('jump').onkeydown=e=>{if(e.key==='Enter')$('go').click();};
+addEventListener('keydown',e=>{if(e.target.tagName==='INPUT'||$('rank').style.display!=='flex')return;const k=e.key.toLowerCase();
+ if(k==='a')answer(1);else if(k==='b')answer(-1);else if(k==='s')answer(0);else if(k==='arrowleft')go(i-1);else if(k==='arrowright')next();});
+// export in the course schema: pairs [a,b,pref] (pref 1 = a better), repeats [a,b,first,second] in the original pair's order
+$('dl').onclick=()=>{if(!user()){alert('Please type your name first / 请先填名字');return;}const now=new Date().toISOString(),out={schema:'qa-final.rankings/1',user:user(),sets:{}};
+ for(const[s,T]of Object.entries(SETS)){const x=load(s),pairs=[],repeats=[];
+  for(const q of x.Q){if(q.v===null)continue;if(q.rep<0)pairs.push([q.a,q.b,q.v]);
+   else{const p=x.Q[q.rep];if(p.v===null)continue;repeats.push([p.a,p.b,p.v,q.a===p.a?q.v:-q.v]);}}
+  out.sets[s]={schema:'diffdraw.taste.samples/1',question:T.question,created:x.created,updated:now,images:T.names,pairs,repeats};}
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(out)],{type:'application/json'}));const fn=`ranking_${user()}${Object.keys(SETS).join()==='cells,galaxy'?'':'_'+Object.keys(SETS).join('_')}.json`;a.download=fn;a.click();
+ $('dlmsg').textContent=`saved ${fn} - send it to Xiaozao / 把这个文件发给 Xiaozao`;};
+home();</script>

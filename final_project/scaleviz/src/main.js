@@ -5,15 +5,21 @@ import * as content from './content.js';
 import * as fieldsMod from './fields.js';
 import { loadFields } from './fields.js';
 import { loadCellAtlas } from './cells.js';
+import { resolveWorld } from './world.js';
+import { initUI } from './ui.js';
+import { pickAt } from './pick.js';
 
 // The density fields are the content: nothing can be generated until the
 // fields extracted from the reference photographs are in memory.
 const BASE = import.meta.env.BASE_URL || '/';
-const fieldMeta = await loadFields(BASE);
+// Which member's world (?world=<id>, see world.js and WORLDS.md). Everything
+// below reads that world's folder, or the V8 paths if it has none.
+const W = await resolveWorld(BASE);
+const fieldMeta = await loadFields(BASE, W.prefix);
 // The cell atlas has to exist before the cascade is built: the material
 // needs its tile grid as a #define and the impostor bake runs in the
 // constructor.
-const cellInfo = await loadCellAtlas(BASE);
+const cellInfo = await loadCellAtlas(BASE, W.prefix);
 
 /* ---------------------------------------------------------------- */
 /* renderer                                                          */
@@ -32,6 +38,32 @@ camera.position.set(0, 0, 1);
 
 const cascade = new ScaleCascade(scene, renderer);
 
+function switchWorld(id) {
+  const url = new URL(location.href);
+  url.searchParams.set('world', id);
+  url.searchParams.set('u', state.uT.toFixed(3));
+  url.searchParams.set('x', state.FT[0].toFixed(3));
+  url.searchParams.set('y', state.FT[1].toFixed(3));
+  location.href = url.toString();
+}
+const ui = initUI({ base: BASE, world: W, cascade, onSwitchWorld: switchWorld });
+
+// The click in absolute units, from the same float64 F and H the cascade
+// draws with, so the pick and the picture agree.
+function explainAt(ev) {
+  const [nx, ny] = ndc(ev);
+  const aspect = window.innerWidth / window.innerHeight;
+  const h = H();
+  const ax = state.F[0] + nx * aspect * h;
+  const ay = state.F[1] + ny * h;
+  const pxPerUnit = window.innerHeight * 0.5 / h;
+  const t0 = performance.now();
+  const pick = pickAt(ax, ay, pxPerUnit, cascade.stats.weights[2]);
+  pick.ms = performance.now() - t0;
+  window.__lastPick = pick;
+  ui.explain(pick);
+}
+
 /* ---------------------------------------------------------------- */
 /* zoom state                                                        */
 /* ---------------------------------------------------------------- */
@@ -48,6 +80,18 @@ const state = {
   F: [0, 0, 0],
   FT: [0, 0, 0],
 };
+
+// ?u=&x=&y= restore a view. Switching worlds reloads the page with them, so
+// the camera stays where it was while the fragments change under it.
+{
+  const q = new URLSearchParams(location.search);
+  const u = parseFloat(q.get('u')), x = parseFloat(q.get('x')), y = parseFloat(q.get('y'));
+  if (Number.isFinite(u)) state.u = state.uT = Math.min(U_MAX, Math.max(U_MIN, u));
+  if (Number.isFinite(x) && Number.isFinite(y)) {
+    state.F[0] = state.FT[0] = x;
+    state.F[1] = state.FT[1] = y;
+  }
+}
 
 function H() { return Math.pow(10, state.u); }
 
@@ -97,15 +141,21 @@ el.addEventListener('wheel', (ev) => {
 }, { passive: false });
 
 let dragging = false, lastX = 0, lastY = 0;
+// A press that barely moves is a click (or a tap): it asks what is there.
+let downX = 0, downY = 0, downT = 0, moved = 0;
 el.addEventListener('pointerdown', (ev) => {
   dragging = true; lastX = ev.clientX; lastY = ev.clientY;
+  downX = ev.clientX; downY = ev.clientY; downT = performance.now(); moved = 0;
   el.setPointerCapture(ev.pointerId);
 });
 el.addEventListener('pointerup', (ev) => {
   dragging = false; el.releasePointerCapture(ev.pointerId);
+  moved = Math.max(moved, Math.hypot(ev.clientX - downX, ev.clientY - downY));
+  if (moved < 6 && performance.now() - downT < 600) explainAt(ev);
 });
 el.addEventListener('pointermove', (ev) => {
   if (!dragging) return;
+  moved = Math.max(moved, Math.hypot(ev.clientX - downX, ev.clientY - downY));
   const h = Math.pow(10, state.uT);
   const dx = (ev.clientX - lastX) / window.innerHeight * 2 * h;
   const dy = (ev.clientY - lastY) / window.innerHeight * 2 * h;
@@ -249,7 +299,8 @@ function updateHud(h) {
     `<b>levels</b> ` + LEVELS.map((L, i) => `${L.name} ${w[i].toFixed(2)}`).join('  ') + `\n` +
     `<b>fields</b> galaxy ${fieldMeta.galaxy.w}x${fieldMeta.galaxy.h}  ` +
     `river sinuosity ${fieldMeta.river.sinuosity}\n` +
-    `\nwheel zoom · drag pan · drag the scale bar · [space] tour · [d] dive · [r] reset`;
+    `\nwheel zoom · drag pan · drag the scale bar · [space] tour · [d] dive · [r] reset\n` +
+    `click a fragment · [v] node/link view · [i] about this world`;
 }
 
 /* ---------------------------------------------------------------- */
@@ -369,4 +420,4 @@ window.__bench = function (seconds = 6) {
 };
 
 window.__dbg = { cascade, state, renderer, scene, camera, LEVELS, anchor,
-                 content, fields: fieldsMod };
+                 content, fields: fieldsMod, world: W, ui, pickAt };

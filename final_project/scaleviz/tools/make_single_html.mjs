@@ -1,6 +1,7 @@
 // Fold the built site into ONE html file you can double-click.
 //
-// Run `vite build` first, then `node tools/make_single_html.mjs`.
+// Run `vite build` first, then `node tools/make_single_html.mjs`
+// (optionally `--worlds=default,xiaozao` to inline only some worlds).
 //
 // Every data file becomes a data: URI handed to the page on
 // globalThis.__SCALEVIZ_INLINE__, keyed by the same relative path the source
@@ -39,12 +40,47 @@ async function walk(dir) {
 
 const files = await walk(DIST);
 
+// Worlds (WORLDS.md). Every world in dist/worlds/index.json is inlined, or
+// only those named by --worlds=a,b (each one is a few MB of base64). The
+// index that goes in lists exactly the worlds that went in, so the switcher
+// never offers one the file does not hold. When every world that goes in is
+// complete, the V8 cells/ and fields/ at the root are only a fallback nobody
+// will take, and they are left out rather than doubling the file.
+const arg = process.argv.find((a) => a.startsWith('--worlds='));
+const want = arg ? arg.slice(9).split(',').filter(Boolean) : null;
+let worldIndex = null;
+try { worldIndex = JSON.parse(await readFile(join(DIST, 'worlds', 'index.json'), 'utf8')); }
+catch (e) { /* a build without worlds */ }
+const exists = async (p) => { try { await stat(p); return true; } catch (e) { return false; } };
+let keepWorlds = null, dropRootAssets = false;
+if (worldIndex) {
+  const all = worldIndex.worlds || [];
+  keepWorlds = all.filter((w) => !want || want.includes(w.id));
+  if (want) for (const id of want) if (!all.some((w) => w.id === id)) console.warn(`  no world "${id}" in index.json`);
+  if (!keepWorlds.length) throw new Error('no worlds left to inline');
+  worldIndex = { ...worldIndex, worlds: keepWorlds };
+  dropRootAssets = true;
+  for (const w of keepWorlds) {
+    if (!(await exists(join(DIST, 'worlds', w.id, 'cells', 'cells.json'))) ||
+        !(await exists(join(DIST, 'worlds', w.id, 'fields', 'fields.json')))) dropRootAssets = false;
+  }
+}
+const keepIds = new Set((keepWorlds || []).map((w) => w.id));
+
 // the data files, keyed by their path relative to dist/
 const inline = {};
 for (const f of files) {
   const rel = relative(DIST, f).split(/[\\/]/).join('/');
   const ext = extname(f);
   if (!MIME[ext]) continue;                  // index.html and the js go elsewhere
+  if (dropRootAssets && /^(cells|fields)\//.test(rel)) continue;
+  const wm = rel.match(/^worlds\/([^/]+)\//);
+  if (wm && keepWorlds && !keepIds.has(wm[1])) continue;
+  if (rel === 'worlds/index.json' && worldIndex) {
+    inline[rel] = 'data:application/json;base64,' +
+      Buffer.from(JSON.stringify(worldIndex)).toString('base64');
+    continue;
+  }
   const b64 = (await readFile(f)).toString('base64');
   inline[rel] = `data:${MIME[ext]};base64,${b64}`;
 }
@@ -73,6 +109,6 @@ await writeFile(OUT, html);
 const bytes = Buffer.byteLength(html);
 console.log(`${relative(ROOT, OUT)}  ${(bytes / 1048576).toFixed(2)} MB`);
 for (const [k, v] of Object.entries(inline)) {
-  console.log(`  inlined ${k.padEnd(28)} ${(v.length / 1024).toFixed(0)} KB as data:`);
+  console.log(`  inlined ${k.padEnd(44)} ${(v.length / 1024).toFixed(0)} KB as data:`);
 }
 console.log(`  inlined bundle${''.padEnd(22)} ${(bundle.length / 1024).toFixed(0)} KB`);

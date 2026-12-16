@@ -1,0 +1,4162 @@
+[
+ {
+  "id": "tile_0000.png",
+  "src": "wellcome_htjcrrup.jpg",
+  "y": 242,
+  "x": 67,
+  "r": 7.07,
+  "score": 1.9171,
+  "mean": [
+   0.2141,
+   0.507,
+   0.1518
+  ]
+ },
+ {
+  "id": "tile_0001.png",
+  "src": "wellcome_wprk3g59.jpg",
+  "y": 28,
+  "x": 308,
+  "r": 7.07,
+  "score": 1.8973,
+  "mean": [
+   0.481,
+   0.4289,
+   0.138
+  ]
+ },
+ {
+  "id": "tile_0002.png",
+  "src": "wellcome_vxxpg8af.jpg",
+  "y": 290,
+  "x": 339,
+  "r": 7.07,
+  "score": 1.8842,
+  "mean": [
+   0.1631,
+   0.5227,
+   0.1456
+  ]
+ },
+ {
+  "id": "tile_0003.png",
+  "src": "wellcome_bnwx6h6f.jpg",
+  "y": 316,
+  "x": 339,
+  "r": 7.07,
+  "score": 1.8624,
+  "mean": [
+   0.1671,
+   0.5095,
+   0.1492
+  ]
+ },
+ {
+  "id": "tile_0004.png",
+  "src": "wellcome_d2mxf2x4.jpg",
+  "y": 207,
+  "x": 407,
+  "r": 7.07,
+  "score": 1.5844,
+  "mean": [
+   0.3656,
+   0.4536,
+   0.1365
+  ]
+ },
+ {
+  "id": "tile_0005.png",
+  "src": "wellcome_gtnahm5j.jpg",
+  "y": 388,
+  "x": 327,
+  "r": 7.07,
+  "score": 1.556,
+  "mean": [
+   0.4609,
+   0.3577,
+   0.135
+  ]
+ },
+ {
+  "id": "tile_0006.png",
+  "src": "wellcome_skbbp3af.jpg",
+  "y": 239,
+  "x": 216,
+  "r": 7.07,
+  "score": 1.546,
+  "mean": [
+   0.4896,
+   0.4244,
+   0.1529
+  ]
+ },
+ {
+  "id": "tile_0007.png",
+  "src": "wellcome_a9hxpdya.jpg",
+  "y": 21,
+  "x": 360,
+  "r": 7.07,
+  "score": 1.529,
+  "mean": [
+   0.1959,
+   0.5056,
+   0.1455
+  ]
+ },
+ {
+  "id": "tile_0008.png",
+  "src": "wellcome_n4shmffn.jpg",
+  "y": 69,
+  "x": 328,
+  "r": 7.07,
+  "score": 1.4865,
+  "mean": [
+   0.576,
+   0.399,
+   0.1471
+  ]
+ },
+ {
+  "id": "tile_0009.png",
+  "src": "wellcome_fxa5zk96.jpg",
+  "y": 323,
+  "x": 278,
+  "r": 7.07,
+  "score": 1.4852,
+  "mean": [
+   0.1494,
+   0.4917,
+   0.4919
+  ]
+ },
+ {
+  "id": "tile_0010.png",
+  "src": "wellcome_nyannuut.jpg",
+  "y": 71,
+  "x": 50,
+  "r": 7.07,
+  "score": 1.4613,
+  "mean": [
+   0.4489,
+   0.4405,
+   0.121
+  ]
+ },
+ {
+  "id": "tile_0011.png",
+  "src": "wellcome_yz47vq6k.jpg",
+  "y": 294,
+  "x": 401,
+  "r": 7.07,
+  "score": 1.4101,
+  "mean": [
+   0.5858,
+   0.3902,
+   0.1505
+  ]
+ },
+ {
+  "id": "tile_0012.png",
+  "src": "wellcome_kwkgk573.jpg",
+  "y": 367,
+  "x": 388,
+  "r": 7.07,
+  "score": 1.3692,
+  "mean": [
+   0.2608,
+   0.4886,
+   0.1328
+  ]
+ },
+ {
+  "id": "tile_0013.png",
+  "src": "wellcome_bzuvkcrr.jpg",
+  "y": 53,
+  "x": 312,
+  "r": 9.9,
+  "score": 1.3474,
+  "mean": [
+   0.1751,
+   0.5187,
+   0.1468
+  ]
+ },
+ {
+  "id": "tile_0014.png",
+  "src": "wellcome_xx5j3m6g.jpg",
+  "y": 395,
+  "x": 242,
+  "r": 7.07,
+  "score": 1.3419,
+  "mean": [
+   0.2167,
+   0.5054,
+   0.1401
+  ]
+ },
+ {
+  "id": "tile_0015.png",
+  "src": "wellcome_zjau63et.jpg",
+  "y": 392,
+  "x": 248,
+  "r": 7.07,
+  "score": 1.3357,
+  "mean": [
+   0.1634,
+   0.4626,
+   0.6271
+  ]
+ },
+ {
+  "id": "tile_0016.png",
+  "src": "wellcome_z5dkfvzt.jpg",
+  "y": 380,
+  "x": 143,
+  "r": 7.07,
+  "score": 1.3272,
+  "mean": [
+   0.1544,
+   0.4749,
+   0.5011
+  ]
+ },
+ {
+  "id": "tile_0017.png",
+  "src": "wellcome_p9wkwr94.jpg",
+  "y": 101,
+  "x": 138,
+  "r": 7.07,
+  "score": 1.3166,
+  "mean": [
+   0.5487,
+   0.3423,
+   0.5865
+  ]
+ },
+ {
+  "id": "tile_0018.png",
+  "src": "wellcome_evskk7ee.jpg",
+  "y": 352,
+  "x": 356,
+  "r": 7.07,
+  "score": 1.3085,
+  "mean": [
+   0.1825,
+   0.4883,
+   0.4284
+  ]
+ },
+ {
+  "id": "tile_0019.png",
+  "src": "wellcome_w4mfr5db.jpg",
+  "y": 133,
+  "x": 302,
+  "r": 9.9,
+  "score": 1.286,
+  "mean": [
+   0.6511,
+   0.3361,
+   0.5133
+  ]
+ },
+ {
+  "id": "tile_0020.png",
+  "src": "wellcome_z9xt5wpq.jpg",
+  "y": 30,
+  "x": 64,
+  "r": 7.07,
+  "score": 1.2682,
+  "mean": [
+   0.5067,
+   0.4149,
+   0.1449
+  ]
+ },
+ {
+  "id": "tile_0021.png",
+  "src": "wellcome_nueypq3r.jpg",
+  "y": 99,
+  "x": 399,
+  "r": 7.07,
+  "score": 1.2429,
+  "mean": [
+   0.1445,
+   0.5262,
+   0.1483
+  ]
+ },
+ {
+  "id": "tile_0022.png",
+  "src": "wellcome_c627k5nq.jpg",
+  "y": 401,
+  "x": 388,
+  "r": 7.07,
+  "score": 1.2175,
+  "mean": [
+   0.5203,
+   0.3554,
+   0.5204
+  ]
+ },
+ {
+  "id": "tile_0023.png",
+  "src": "wellcome_njyx4x8p.jpg",
+  "y": 298,
+  "x": 294,
+  "r": 7.07,
+  "score": 1.2141,
+  "mean": [
+   0.2352,
+   0.5013,
+   0.1405
+  ]
+ },
+ {
+  "id": "tile_0024.png",
+  "src": "wellcome_ux7jheju.jpg",
+  "y": 144,
+  "x": 267,
+  "r": 7.07,
+  "score": 1.1713,
+  "mean": [
+   0.4803,
+   0.4294,
+   0.1324
+  ]
+ },
+ {
+  "id": "tile_0025.png",
+  "src": "wellcome_xmwm4rp5.jpg",
+  "y": 269,
+  "x": 315,
+  "r": 9.9,
+  "score": 1.1372,
+  "mean": [
+   0.2764,
+   0.479,
+   0.1368
+  ]
+ },
+ {
+  "id": "tile_0026.png",
+  "src": "wellcome_jjb4zk44.jpg",
+  "y": 342,
+  "x": 363,
+  "r": 7.07,
+  "score": 1.1361,
+  "mean": [
+   0.2761,
+   0.377,
+   0.3708
+  ]
+ },
+ {
+  "id": "tile_0027.png",
+  "src": "wellcome_pyf4tt6d.jpg",
+  "y": 243,
+  "x": 234,
+  "r": 7.07,
+  "score": 1.1262,
+  "mean": [
+   0.3168,
+   0.4777,
+   0.1325
+  ]
+ },
+ {
+  "id": "tile_0028.png",
+  "src": "wellcome_u3ehcxm4.jpg",
+  "y": 139,
+  "x": 221,
+  "r": 9.9,
+  "score": 1.1228,
+  "mean": [
+   0.5545,
+   0.3515,
+   0.4632
+  ]
+ },
+ {
+  "id": "tile_0029.png",
+  "src": "wellcome_f3pkzdhy.jpg",
+  "y": 253,
+  "x": 401,
+  "r": 9.9,
+  "score": 1.1035,
+  "mean": [
+   0.5569,
+   0.4042,
+   0.1533
+  ]
+ },
+ {
+  "id": "tile_0030.png",
+  "src": "wellcome_nvr9btwj.jpg",
+  "y": 298,
+  "x": 396,
+  "r": 7.07,
+  "score": 1.0976,
+  "mean": [
+   0.6669,
+   0.2799,
+   0.6032
+  ]
+ },
+ {
+  "id": "tile_0031.png",
+  "src": "wellcome_f5dzkptj.jpg",
+  "y": 93,
+  "x": 70,
+  "r": 7.07,
+  "score": 1.0927,
+  "mean": [
+   0.1402,
+   0.4881,
+   0.4992
+  ]
+ },
+ {
+  "id": "tile_0032.png",
+  "src": "wellcome_n25nu44b.jpg",
+  "y": 296,
+  "x": 53,
+  "r": 7.07,
+  "score": 1.0857,
+  "mean": [
+   0.4561,
+   0.4373,
+   0.1239
+  ]
+ },
+ {
+  "id": "tile_0033.png",
+  "src": "wellcome_ep3kxfny.jpg",
+  "y": 120,
+  "x": 282,
+  "r": 7.07,
+  "score": 1.0818,
+  "mean": [
+   0.1657,
+   0.517,
+   0.1836
+  ]
+ },
+ {
+  "id": "tile_0034.png",
+  "src": "wellcome_mu6ukk8e.jpg",
+  "y": 34,
+  "x": 283,
+  "r": 7.07,
+  "score": 1.0548,
+  "mean": [
+   0.1555,
+   0.5237,
+   0.1584
+  ]
+ },
+ {
+  "id": "tile_0035.png",
+  "src": "wellcome_bdq6afdx.jpg",
+  "y": 219,
+  "x": 15,
+  "r": 7.07,
+  "score": 1.0408,
+  "mean": [
+   0.2285,
+   0.5036,
+   0.1373
+  ]
+ },
+ {
+  "id": "tile_0036.png",
+  "src": "wellcome_qny5s4jn.jpg",
+  "y": 361,
+  "x": 130,
+  "r": 7.07,
+  "score": 1.0357,
+  "mean": [
+   0.3434,
+   0.4164,
+   0.6404
+  ]
+ },
+ {
+  "id": "tile_0037.png",
+  "src": "wellcome_fua7bbyt.jpg",
+  "y": 324,
+  "x": 331,
+  "r": 7.07,
+  "score": 1.0245,
+  "mean": [
+   0.567,
+   0.3407,
+   0.6152
+  ]
+ },
+ {
+  "id": "tile_0038.png",
+  "src": "wellcome_cgusqkk3.jpg",
+  "y": 71,
+  "x": 231,
+  "r": 7.07,
+  "score": 1.0182,
+  "mean": [
+   0.6147,
+   0.3671,
+   0.319
+  ]
+ },
+ {
+  "id": "tile_0039.png",
+  "src": "wellcome_g9wy3maf.jpg",
+  "y": 95,
+  "x": 21,
+  "r": 7.07,
+  "score": 0.987,
+  "mean": [
+   0.5587,
+   0.3928,
+   0.1845
+  ]
+ },
+ {
+  "id": "tile_0040.png",
+  "src": "wellcome_yyrq5xg2.jpg",
+  "y": 153,
+  "x": 206,
+  "r": 7.07,
+  "score": 0.9693,
+  "mean": [
+   0.1791,
+   0.4728,
+   0.5853
+  ]
+ },
+ {
+  "id": "tile_0041.png",
+  "src": "wellcome_pqsrgmht.jpg",
+  "y": 69,
+  "x": 269,
+  "r": 7.07,
+  "score": 0.9558,
+  "mean": [
+   0.5876,
+   0.3563,
+   0.1835
+  ]
+ },
+ {
+  "id": "tile_0042.png",
+  "src": "wellcome_cn279cdj.jpg",
+  "y": 377,
+  "x": 63,
+  "r": 7.07,
+  "score": 0.9506,
+  "mean": [
+   0.5522,
+   0.2629,
+   0.4042
+  ]
+ },
+ {
+  "id": "tile_0043.png",
+  "src": "wellcome_a5963cza.jpg",
+  "y": 32,
+  "x": 270,
+  "r": 7.07,
+  "score": 0.9488,
+  "mean": [
+   0.4505,
+   0.4082,
+   0.4228
+  ]
+ },
+ {
+  "id": "tile_0044.png",
+  "src": "wellcome_wc64eur2.jpg",
+  "y": 202,
+  "x": 18,
+  "r": 7.07,
+  "score": 0.9447,
+  "mean": [
+   0.6128,
+   0.3527,
+   0.4802
+  ]
+ },
+ {
+  "id": "tile_0045.png",
+  "src": "wellcome_aw59d53b.jpg",
+  "y": 132,
+  "x": 22,
+  "r": 7.07,
+  "score": 0.9447,
+  "mean": [
+   0.4828,
+   0.4204,
+   0.1844
+  ]
+ },
+ {
+  "id": "tile_0046.png",
+  "src": "wellcome_mk99qgys.jpg",
+  "y": 166,
+  "x": 277,
+  "r": 7.07,
+  "score": 0.943,
+  "mean": [
+   0.4941,
+   0.3184,
+   0.4293
+  ]
+ },
+ {
+  "id": "tile_0047.png",
+  "src": "wellcome_vwwkfptz.jpg",
+  "y": 257,
+  "x": 13,
+  "r": 7.07,
+  "score": 0.9047,
+  "mean": [
+   0.4875,
+   0.3677,
+   0.682
+  ]
+ },
+ {
+  "id": "tile_0048.png",
+  "src": "wellcome_jjncwhsq.jpg",
+  "y": 233,
+  "x": 189,
+  "r": 18.38,
+  "score": 0.9036,
+  "mean": [
+   0.5629,
+   0.4009,
+   0.1569
+  ]
+ },
+ {
+  "id": "tile_0049.png",
+  "src": "wellcome_dmcjavpk.jpg",
+  "y": 359,
+  "x": 277,
+  "r": 7.07,
+  "score": 0.8937,
+  "mean": [
+   0.626,
+   0.3421,
+   0.4895
+  ]
+ },
+ {
+  "id": "tile_0050.png",
+  "src": "wellcome_wdq6fsbv.jpg",
+  "y": 204,
+  "x": 178,
+  "r": 7.07,
+  "score": 0.8777,
+  "mean": [
+   0.497,
+   0.4224,
+   0.1507
+  ]
+ },
+ {
+  "id": "tile_0051.png",
+  "src": "wellcome_ektzbrrc.jpg",
+  "y": 400,
+  "x": 298,
+  "r": 7.07,
+  "score": 0.8747,
+  "mean": [
+   0.5306,
+   0.3436,
+   0.4807
+  ]
+ },
+ {
+  "id": "tile_0052.png",
+  "src": "wellcome_uh44vnad.jpg",
+  "y": 53,
+  "x": 175,
+  "r": 7.07,
+  "score": 0.8685,
+  "mean": [
+   0.7283,
+   0.2355,
+   0.1495
+  ]
+ },
+ {
+  "id": "tile_0053.png",
+  "src": "wellcome_nfhmekn4.jpg",
+  "y": 241,
+  "x": 373,
+  "r": 7.07,
+  "score": 0.8637,
+  "mean": [
+   0.371,
+   0.4609,
+   0.1388
+  ]
+ },
+ {
+  "id": "tile_0054.png",
+  "src": "wellcome_gyvctkya.jpg",
+  "y": 355,
+  "x": 295,
+  "r": 7.07,
+  "score": 0.8597,
+  "mean": [
+   0.2739,
+   0.4667,
+   0.3689
+  ]
+ },
+ {
+  "id": "tile_0055.png",
+  "src": "wellcome_ycxway26.jpg",
+  "y": 251,
+  "x": 309,
+  "r": 7.07,
+  "score": 0.8545,
+  "mean": [
+   0.5984,
+   0.3367,
+   0.5911
+  ]
+ },
+ {
+  "id": "tile_0056.png",
+  "src": "wellcome_xhczfbpv.jpg",
+  "y": 72,
+  "x": 109,
+  "r": 7.07,
+  "score": 0.8448,
+  "mean": [
+   0.4641,
+   0.3589,
+   0.6531
+  ]
+ },
+ {
+  "id": "tile_0057.png",
+  "src": "wellcome_p78er5p7.jpg",
+  "y": 229,
+  "x": 384,
+  "r": 7.07,
+  "score": 0.8434,
+  "mean": [
+   0.6341,
+   0.3281,
+   0.5472
+  ]
+ },
+ {
+  "id": "tile_0058.png",
+  "src": "wellcome_ybhnthrm.jpg",
+  "y": 142,
+  "x": 276,
+  "r": 7.07,
+  "score": 0.8364,
+  "mean": [
+   0.5147,
+   0.4031,
+   0.149
+  ]
+ },
+ {
+  "id": "tile_0059.png",
+  "src": "wellcome_jk296xux.jpg",
+  "y": 52,
+  "x": 172,
+  "r": 9.9,
+  "score": 0.8297,
+  "mean": [
+   0.4376,
+   0.4135,
+   0.3342
+  ]
+ },
+ {
+  "id": "tile_0060.png",
+  "src": "wellcome_h74v95nf.jpg",
+  "y": 389,
+  "x": 401,
+  "r": 7.07,
+  "score": 0.8239,
+  "mean": [
+   0.7461,
+   0.3264,
+   0.3363
+  ]
+ },
+ {
+  "id": "tile_0061.png",
+  "src": "wellcome_xmhzc2yh.jpg",
+  "y": 194,
+  "x": 185,
+  "r": 7.07,
+  "score": 0.8145,
+  "mean": [
+   0.6312,
+   0.2908,
+   0.3994
+  ]
+ },
+ {
+  "id": "tile_0062.png",
+  "src": "wellcome_k3t4gkuf.jpg",
+  "y": 370,
+  "x": 154,
+  "r": 7.07,
+  "score": 0.8109,
+  "mean": [
+   0.4649,
+   0.2876,
+   0.6726
+  ]
+ },
+ {
+  "id": "tile_0063.png",
+  "src": "wellcome_cmgqgm74.jpg",
+  "y": 200,
+  "x": 192,
+  "r": 13.44,
+  "score": 0.7956,
+  "mean": [
+   0.6454,
+   0.3583,
+   0.1544
+  ]
+ },
+ {
+  "id": "tile_0064.png",
+  "src": "wellcome_u2rgx52f.jpg",
+  "y": 285,
+  "x": 67,
+  "r": 35.36,
+  "score": 0.7887,
+  "mean": [
+   0.5965,
+   0.2696,
+   0.737
+  ]
+ },
+ {
+  "id": "tile_0065.png",
+  "src": "wellcome_m9v5aume.jpg",
+  "y": 340,
+  "x": 235,
+  "r": 7.07,
+  "score": 0.7878,
+  "mean": [
+   0.4809,
+   0.4189,
+   0.2294
+  ]
+ },
+ {
+  "id": "tile_0066.png",
+  "src": "wellcome_tt7saqm2.jpg",
+  "y": 369,
+  "x": 210,
+  "r": 7.07,
+  "score": 0.7761,
+  "mean": [
+   0.1395,
+   0.4869,
+   0.5548
+  ]
+ },
+ {
+  "id": "tile_0067.png",
+  "src": "wellcome_qz2epxt2.jpg",
+  "y": 283,
+  "x": 18,
+  "r": 7.07,
+  "score": 0.7758,
+  "mean": [
+   0.3483,
+   0.4692,
+   0.1225
+  ]
+ },
+ {
+  "id": "tile_0068.png",
+  "src": "wellcome_qhehj4g8.jpg",
+  "y": 75,
+  "x": 79,
+  "r": 7.07,
+  "score": 0.775,
+  "mean": [
+   0.7803,
+   0.2588,
+   0.2874
+  ]
+ },
+ {
+  "id": "tile_0069.png",
+  "src": "wellcome_n3ydbsvq.jpg",
+  "y": 394,
+  "x": 255,
+  "r": 7.07,
+  "score": 0.7688,
+  "mean": [
+   0.2136,
+   0.2113,
+   0.2564
+  ]
+ },
+ {
+  "id": "tile_0070.png",
+  "src": "wellcome_w3suv9z9.jpg",
+  "y": 88,
+  "x": 139,
+  "r": 7.07,
+  "score": 0.7528,
+  "mean": [
+   0.4942,
+   0.3599,
+   0.4309
+  ]
+ },
+ {
+  "id": "tile_0071.png",
+  "src": "wellcome_b6xpmkzw.jpg",
+  "y": 378,
+  "x": 194,
+  "r": 7.07,
+  "score": 0.744,
+  "mean": [
+   0.8016,
+   0.1848,
+   0.186
+  ]
+ },
+ {
+  "id": "tile_0072.png",
+  "src": "wellcome_grtn9kfm.jpg",
+  "y": 275,
+  "x": 25,
+  "r": 13.44,
+  "score": 0.7408,
+  "mean": [
+   0.5274,
+   0.4098,
+   0.1822
+  ]
+ },
+ {
+  "id": "tile_0073.png",
+  "src": "wellcome_p494aqjf.jpg",
+  "y": 362,
+  "x": 55,
+  "r": 7.07,
+  "score": 0.7398,
+  "mean": [
+   0.684,
+   0.3191,
+   0.1764
+  ]
+ },
+ {
+  "id": "tile_0074.png",
+  "src": "wellcome_cdk5xy3c.jpg",
+  "y": 119,
+  "x": 295,
+  "r": 7.07,
+  "score": 0.7338,
+  "mean": [
+   0.5897,
+   0.2144,
+   0.1735
+  ]
+ },
+ {
+  "id": "tile_0075.png",
+  "src": "wellcome_jy8vq5m7.jpg",
+  "y": 300,
+  "x": 223,
+  "r": 7.07,
+  "score": 0.73,
+  "mean": [
+   0.1541,
+   0.4716,
+   0.6299
+  ]
+ },
+ {
+  "id": "tile_0076.png",
+  "src": "wellcome_hqzfmrag.jpg",
+  "y": 108,
+  "x": 366,
+  "r": 7.07,
+  "score": 0.7178,
+  "mean": [
+   0.6049,
+   0.1047,
+   0.12
+  ]
+ },
+ {
+  "id": "tile_0077.png",
+  "src": "wellcome_wd44c6fw.jpg",
+  "y": 91,
+  "x": 288,
+  "r": 13.44,
+  "score": 0.7157,
+  "mean": [
+   0.383,
+   0.2525,
+   0.3171
+  ]
+ },
+ {
+  "id": "tile_0078.png",
+  "src": "wellcome_kxujjvs4.jpg",
+  "y": 277,
+  "x": 71,
+  "r": 7.07,
+  "score": 0.7078,
+  "mean": [
+   0.4977,
+   0.138,
+   0.4592
+  ]
+ },
+ {
+  "id": "tile_0079.png",
+  "src": "wellcome_wtgzd2pn.jpg",
+  "y": 12,
+  "x": 339,
+  "r": 7.07,
+  "score": 0.7028,
+  "mean": [
+   0.1686,
+   0.4773,
+   0.5692
+  ]
+ },
+ {
+  "id": "tile_0080.png",
+  "src": "wellcome_drxanu8a.jpg",
+  "y": 42,
+  "x": 88,
+  "r": 13.44,
+  "score": 0.6901,
+  "mean": [
+   0.2259,
+   0.4619,
+   0.4812
+  ]
+ },
+ {
+  "id": "tile_0081.png",
+  "src": "wellcome_u348t732.jpg",
+  "y": 294,
+  "x": 335,
+  "r": 7.07,
+  "score": 0.6884,
+  "mean": [
+   0.4029,
+   0.064,
+   0.0694
+  ]
+ },
+ {
+  "id": "tile_0082.png",
+  "src": "wellcome_qp8mva4t.jpg",
+  "y": 289,
+  "x": 393,
+  "r": 7.07,
+  "score": 0.6839,
+  "mean": [
+   0.7117,
+   0.2802,
+   0.2824
+  ]
+ },
+ {
+  "id": "tile_0083.png",
+  "src": "wellcome_zfyakbba.jpg",
+  "y": 17,
+  "x": 309,
+  "r": 7.07,
+  "score": 0.6808,
+  "mean": [
+   0.2713,
+   0.2098,
+   0.1757
+  ]
+ },
+ {
+  "id": "tile_0084.png",
+  "src": "wellcome_umxfh5sz.jpg",
+  "y": 92,
+  "x": 39,
+  "r": 7.07,
+  "score": 0.6706,
+  "mean": [
+   0.4804,
+   0.4279,
+   0.1405
+  ]
+ },
+ {
+  "id": "tile_0085.png",
+  "src": "wellcome_tksk4z6a.jpg",
+  "y": 392,
+  "x": 174,
+  "r": 7.07,
+  "score": 0.6568,
+  "mean": [
+   0.4607,
+   0.4014,
+   0.4443
+  ]
+ },
+ {
+  "id": "tile_0086.png",
+  "src": "wellcome_pbnkap2c.jpg",
+  "y": 325,
+  "x": 381,
+  "r": 9.9,
+  "score": 0.6471,
+  "mean": [
+   0.3773,
+   0.3712,
+   0.4761
+  ]
+ },
+ {
+  "id": "tile_0087.png",
+  "src": "wellcome_wqgqmvs4.jpg",
+  "y": 368,
+  "x": 25,
+  "r": 9.9,
+  "score": 0.6374,
+  "mean": [
+   0.1104,
+   0.2408,
+   0.6924
+  ]
+ },
+ {
+  "id": "tile_0088.png",
+  "src": "wellcome_gkq43k5n.jpg",
+  "y": 368,
+  "x": 395,
+  "r": 7.07,
+  "score": 0.6291,
+  "mean": [
+   0.1993,
+   0.5093,
+   0.1632
+  ]
+ },
+ {
+  "id": "tile_0089.png",
+  "src": "wellcome_z49kcdd3.jpg",
+  "y": 373,
+  "x": 88,
+  "r": 18.38,
+  "score": 0.6251,
+  "mean": [
+   0.7104,
+   0.326,
+   0.3818
+  ]
+ },
+ {
+  "id": "tile_0090.png",
+  "src": "wellcome_znuppnwb.jpg",
+  "y": 364,
+  "x": 339,
+  "r": 7.07,
+  "score": 0.6249,
+  "mean": [
+   0.7677,
+   0.3038,
+   0.4946
+  ]
+ },
+ {
+  "id": "tile_0091.png",
+  "src": "wellcome_gc5q9ut4.jpg",
+  "y": 133,
+  "x": 272,
+  "r": 13.44,
+  "score": 0.614,
+  "mean": [
+   0.2283,
+   0.463,
+   0.5163
+  ]
+ },
+ {
+  "id": "tile_0092.png",
+  "src": "wellcome_s6quptp5.jpg",
+  "y": 332,
+  "x": 102,
+  "r": 7.07,
+  "score": 0.6137,
+  "mean": [
+   0.2353,
+   0.2342,
+   0.0833
+  ]
+ },
+ {
+  "id": "tile_0093.png",
+  "src": "wellcome_tjenq4tp.jpg",
+  "y": 320,
+  "x": 348,
+  "r": 9.9,
+  "score": 0.6085,
+  "mean": [
+   0.6903,
+   0.3646,
+   0.1489
+  ]
+ },
+ {
+  "id": "tile_0094.png",
+  "src": "wellcome_yks3ean8.jpg",
+  "y": 364,
+  "x": 39,
+  "r": 9.9,
+  "score": 0.6047,
+  "mean": [
+   0.4356,
+   0.4184,
+   0.3276
+  ]
+ },
+ {
+  "id": "tile_0095.png",
+  "src": "wellcome_ckuerk9n.jpg",
+  "y": 298,
+  "x": 327,
+  "r": 7.07,
+  "score": 0.6019,
+  "mean": [
+   0.8642,
+   0.2026,
+   0.2458
+  ]
+ },
+ {
+  "id": "tile_0096.png",
+  "src": "wellcome_tk3v62n4.jpg",
+  "y": 150,
+  "x": 328,
+  "r": 7.07,
+  "score": 0.5994,
+  "mean": [
+   0.6438,
+   0.3426,
+   0.1584
+  ]
+ },
+ {
+  "id": "tile_0097.png",
+  "src": "wellcome_wttb4bca.jpg",
+  "y": 39,
+  "x": 110,
+  "r": 7.07,
+  "score": 0.5963,
+  "mean": [
+   0.2481,
+   0.4856,
+   0.2345
+  ]
+ },
+ {
+  "id": "tile_0098.png",
+  "src": "wellcome_eb5zsb32.jpg",
+  "y": 103,
+  "x": 15,
+  "r": 7.07,
+  "score": 0.5908,
+  "mean": [
+   0.395,
+   0.4317,
+   0.3628
+  ]
+ },
+ {
+  "id": "tile_0099.png",
+  "src": "wellcome_regnnngx.jpg",
+  "y": 179,
+  "x": 218,
+  "r": 7.07,
+  "score": 0.5877,
+  "mean": [
+   0.843,
+   0.2028,
+   0.2433
+  ]
+ },
+ {
+  "id": "tile_0100.png",
+  "src": "wellcome_f7c7c3xt.jpg",
+  "y": 358,
+  "x": 126,
+  "r": 7.07,
+  "score": 0.5775,
+  "mean": [
+   0.6625,
+   0.2536,
+   0.1402
+  ]
+ },
+ {
+  "id": "tile_0101.png",
+  "src": "wellcome_pd5au8dm.jpg",
+  "y": 55,
+  "x": 205,
+  "r": 9.9,
+  "score": 0.5704,
+  "mean": [
+   0.6769,
+   0.2839,
+   0.6246
+  ]
+ },
+ {
+  "id": "tile_0102.png",
+  "src": "wellcome_txksm8yj.jpg",
+  "y": 207,
+  "x": 92,
+  "r": 35.36,
+  "score": 0.5659,
+  "mean": [
+   0.2754,
+   0.4674,
+   0.3421
+  ]
+ },
+ {
+  "id": "tile_0103.png",
+  "src": "wellcome_tcuuvmf8.jpg",
+  "y": 303,
+  "x": 308,
+  "r": 7.07,
+  "score": 0.5645,
+  "mean": [
+   0.7234,
+   0.2785,
+   0.4862
+  ]
+ },
+ {
+  "id": "tile_0104.png",
+  "src": "wellcome_fswgparn.jpg",
+  "y": 224,
+  "x": 268,
+  "r": 35.36,
+  "score": 0.5595,
+  "mean": [
+   0.7239,
+   0.2954,
+   0.4081
+  ]
+ },
+ {
+  "id": "tile_0105.png",
+  "src": "wellcome_f2gnhktn.jpg",
+  "y": 358,
+  "x": 106,
+  "r": 9.9,
+  "score": 0.5519,
+  "mean": [
+   0.4299,
+   0.4039,
+   0.5289
+  ]
+ },
+ {
+  "id": "tile_0106.png",
+  "src": "wellcome_fab5am8q.jpg",
+  "y": 292,
+  "x": 21,
+  "r": 7.07,
+  "score": 0.5457,
+  "mean": [
+   0.4344,
+   0.4401,
+   0.1563
+  ]
+ },
+ {
+  "id": "tile_0107.png",
+  "src": "wellcome_r3zxrht6.jpg",
+  "y": 161,
+  "x": 206,
+  "r": 7.07,
+  "score": 0.5404,
+  "mean": [
+   0.6751,
+   0.1738,
+   0.1225
+  ]
+ },
+ {
+  "id": "tile_0108.png",
+  "src": "wellcome_p5afqbcg.jpg",
+  "y": 91,
+  "x": 329,
+  "r": 7.07,
+  "score": 0.5377,
+  "mean": [
+   0.7337,
+   0.3023,
+   0.4426
+  ]
+ },
+ {
+  "id": "tile_0109.png",
+  "src": "wellcome_tx3t62wk.jpg",
+  "y": 282,
+  "x": 225,
+  "r": 7.07,
+  "score": 0.5358,
+  "mean": [
+   0.4537,
+   0.1995,
+   0.5493
+  ]
+ },
+ {
+  "id": "tile_0110.png",
+  "src": "wellcome_schwvgxn.jpg",
+  "y": 222,
+  "x": 340,
+  "r": 7.07,
+  "score": 0.5353,
+  "mean": [
+   0.3038,
+   0.1604,
+   0.1487
+  ]
+ },
+ {
+  "id": "tile_0111.png",
+  "src": "wellcome_x5q4fsh5.jpg",
+  "y": 315,
+  "x": 315,
+  "r": 7.07,
+  "score": 0.5338,
+  "mean": [
+   0.1341,
+   0.3314,
+   0.1554
+  ]
+ },
+ {
+  "id": "tile_0112.png",
+  "src": "wellcome_wvst89x5.jpg",
+  "y": 354,
+  "x": 297,
+  "r": 7.07,
+  "score": 0.5322,
+  "mean": [
+   0.4193,
+   0.1768,
+   0.3693
+  ]
+ },
+ {
+  "id": "tile_0113.png",
+  "src": "wellcome_bwhxpvt6.jpg",
+  "y": 121,
+  "x": 354,
+  "r": 7.07,
+  "score": 0.5231,
+  "mean": [
+   0.5607,
+   0.0873,
+   0.0953
+  ]
+ },
+ {
+  "id": "tile_0114.png",
+  "src": "wellcome_debyrhbk.jpg",
+  "y": 324,
+  "x": 358,
+  "r": 7.07,
+  "score": 0.5141,
+  "mean": [
+   0.2708,
+   0.4644,
+   0.2961
+  ]
+ },
+ {
+  "id": "tile_0115.png",
+  "src": "wellcome_uuavdszx.jpg",
+  "y": 176,
+  "x": 50,
+  "r": 13.44,
+  "score": 0.5133,
+  "mean": [
+   0.473,
+   0.387,
+   0.3959
+  ]
+ },
+ {
+  "id": "tile_0116.png",
+  "src": "wellcome_xkrqjbvv.jpg",
+  "y": 135,
+  "x": 253,
+  "r": 7.07,
+  "score": 0.5072,
+  "mean": [
+   0.7317,
+   0.2859,
+   0.7301
+  ]
+ },
+ {
+  "id": "tile_0117.png",
+  "src": "wellcome_uqby3ksd.jpg",
+  "y": 222,
+  "x": 220,
+  "r": 9.9,
+  "score": 0.5057,
+  "mean": [
+   0.224,
+   0.3396,
+   0.3474
+  ]
+ },
+ {
+  "id": "tile_0118.png",
+  "src": "wellcome_jxp92242.jpg",
+  "y": 126,
+  "x": 283,
+  "r": 7.07,
+  "score": 0.5029,
+  "mean": [
+   0.2851,
+   0.239,
+   0.2225
+  ]
+ },
+ {
+  "id": "tile_0119.png",
+  "src": "wellcome_hj8khw6j.jpg",
+  "y": 86,
+  "x": 361,
+  "r": 9.9,
+  "score": 0.502,
+  "mean": [
+   0.1691,
+   0.509,
+   0.1517
+  ]
+ },
+ {
+  "id": "tile_0120.png",
+  "src": "wellcome_jaktcssa.jpg",
+  "y": 44,
+  "x": 374,
+  "r": 7.07,
+  "score": 0.4976,
+  "mean": [
+   0.545,
+   0.3813,
+   0.403
+  ]
+ },
+ {
+  "id": "tile_0121.png",
+  "src": "wellcome_b9enswnc.jpg",
+  "y": 312,
+  "x": 136,
+  "r": 13.44,
+  "score": 0.4962,
+  "mean": [
+   0.5017,
+   0.4197,
+   0.1596
+  ]
+ },
+ {
+  "id": "tile_0122.png",
+  "src": "wellcome_j8dgppn9.jpg",
+  "y": 204,
+  "x": 289,
+  "r": 7.07,
+  "score": 0.4887,
+  "mean": [
+   0.4706,
+   0.3978,
+   0.4696
+  ]
+ },
+ {
+  "id": "tile_0123.png",
+  "src": "wellcome_u9b4ta5b.jpg",
+  "y": 315,
+  "x": 315,
+  "r": 7.07,
+  "score": 0.4853,
+  "mean": [
+   0.09,
+   0.1545,
+   0.3821
+  ]
+ },
+ {
+  "id": "tile_0124.png",
+  "src": "wellcome_a8jcvy5t.jpg",
+  "y": 50,
+  "x": 50,
+  "r": 9.9,
+  "score": 0.4838,
+  "mean": [
+   0.4963,
+   0.421,
+   0.1617
+  ]
+ },
+ {
+  "id": "tile_0125.png",
+  "src": "wellcome_jusu83ht.jpg",
+  "y": 335,
+  "x": 121,
+  "r": 7.07,
+  "score": 0.482,
+  "mean": [
+   0.4652,
+   0.1591,
+   0.681
+  ]
+ },
+ {
+  "id": "tile_0126.png",
+  "src": "wellcome_ardk9hes.jpg",
+  "y": 267,
+  "x": 53,
+  "r": 9.9,
+  "score": 0.4775,
+  "mean": [
+   0.541,
+   0.409,
+   0.1501
+  ]
+ },
+ {
+  "id": "tile_0127.png",
+  "src": "wellcome_hbrx6hus.jpg",
+  "y": 331,
+  "x": 50,
+  "r": 9.9,
+  "score": 0.4748,
+  "mean": [
+   0.1739,
+   0.5157,
+   0.1751
+  ]
+ },
+ {
+  "id": "tile_0128.png",
+  "src": "wellcome_xrb2gws9.jpg",
+  "y": 240,
+  "x": 198,
+  "r": 7.07,
+  "score": 0.4661,
+  "mean": [
+   0.665,
+   0.1318,
+   0.1161
+  ]
+ },
+ {
+  "id": "tile_0129.png",
+  "src": "wellcome_a4vgmnt9.jpg",
+  "y": 314,
+  "x": 374,
+  "r": 7.07,
+  "score": 0.4607,
+  "mean": [
+   0.5625,
+   0.3875,
+   0.301
+  ]
+ },
+ {
+  "id": "tile_0130.png",
+  "src": "wellcome_bm3esaej.jpg",
+  "y": 226,
+  "x": 106,
+  "r": 7.07,
+  "score": 0.4593,
+  "mean": [
+   0.1691,
+   0.518,
+   0.1657
+  ]
+ },
+ {
+  "id": "tile_0131.png",
+  "src": "wellcome_fuekqepu.jpg",
+  "y": 12,
+  "x": 267,
+  "r": 7.07,
+  "score": 0.4581,
+  "mean": [
+   0.728,
+   0.2472,
+   0.1473
+  ]
+ },
+ {
+  "id": "tile_0132.png",
+  "src": "wellcome_sy2et93s.jpg",
+  "y": 116,
+  "x": 302,
+  "r": 35.36,
+  "score": 0.4563,
+  "mean": [
+   0.6016,
+   0.3762,
+   0.1751
+  ]
+ },
+ {
+  "id": "tile_0133.png",
+  "src": "wellcome_yqfh57qs.jpg",
+  "y": 50,
+  "x": 114,
+  "r": 7.07,
+  "score": 0.455,
+  "mean": [
+   0.1591,
+   0.5191,
+   0.1618
+  ]
+ },
+ {
+  "id": "tile_0134.png",
+  "src": "wellcome_srpnrvek.jpg",
+  "y": 117,
+  "x": 177,
+  "r": 18.38,
+  "score": 0.4487,
+  "mean": [
+   0.1345,
+   0.3252,
+   0.7242
+  ]
+ },
+ {
+  "id": "tile_0135.png",
+  "src": "wellcome_yt4txs3x.jpg",
+  "y": 33,
+  "x": 311,
+  "r": 13.44,
+  "score": 0.446,
+  "mean": [
+   0.6801,
+   0.1399,
+   0.6711
+  ]
+ },
+ {
+  "id": "tile_0136.png",
+  "src": "wellcome_fz592ffq.jpg",
+  "y": 55,
+  "x": 114,
+  "r": 7.07,
+  "score": 0.4388,
+  "mean": [
+   0.3669,
+   0.4449,
+   0.3093
+  ]
+ },
+ {
+  "id": "tile_0137.png",
+  "src": "wellcome_ajzes377.jpg",
+  "y": 185,
+  "x": 219,
+  "r": 7.07,
+  "score": 0.4366,
+  "mean": [
+   0.3704,
+   0.2197,
+   0.253
+  ]
+ },
+ {
+  "id": "tile_0138.png",
+  "src": "wellcome_edn23ph8.jpg",
+  "y": 353,
+  "x": 82,
+  "r": 9.9,
+  "score": 0.4362,
+  "mean": [
+   0.4434,
+   0.3355,
+   0.8433
+  ]
+ },
+ {
+  "id": "tile_0139.png",
+  "src": "wellcome_zvd5uj97.jpg",
+  "y": 403,
+  "x": 236,
+  "r": 7.07,
+  "score": 0.4355,
+  "mean": [
+   0.6195,
+   0.3847,
+   0.1514
+  ]
+ },
+ {
+  "id": "tile_0140.png",
+  "src": "wellcome_xdnv24fb.jpg",
+  "y": 357,
+  "x": 349,
+  "r": 18.38,
+  "score": 0.4347,
+  "mean": [
+   0.614,
+   0.3875,
+   0.1462
+  ]
+ },
+ {
+  "id": "tile_0141.png",
+  "src": "wellcome_yc2aure9.jpg",
+  "y": 54,
+  "x": 275,
+  "r": 7.07,
+  "score": 0.4343,
+  "mean": [
+   0.4636,
+   0.4038,
+   0.434
+  ]
+ },
+ {
+  "id": "tile_0142.png",
+  "src": "wellcome_n8qms7en.jpg",
+  "y": 209,
+  "x": 134,
+  "r": 25.46,
+  "score": 0.4338,
+  "mean": [
+   0.1836,
+   0.4819,
+   0.4822
+  ]
+ },
+ {
+  "id": "tile_0143.png",
+  "src": "wellcome_rs2bhqmt.jpg",
+  "y": 24,
+  "x": 52,
+  "r": 7.07,
+  "score": 0.4294,
+  "mean": [
+   0.5087,
+   0.4061,
+   0.2738
+  ]
+ },
+ {
+  "id": "tile_0144.png",
+  "src": "wellcome_f4h33nkx.jpg",
+  "y": 36,
+  "x": 156,
+  "r": 7.07,
+  "score": 0.4281,
+  "mean": [
+   0.4265,
+   0.4007,
+   0.5694
+  ]
+ },
+ {
+  "id": "tile_0145.png",
+  "src": "wellcome_fucdfwhh.jpg",
+  "y": 118,
+  "x": 238,
+  "r": 7.07,
+  "score": 0.4185,
+  "mean": [
+   0.6876,
+   0.2238,
+   0.5652
+  ]
+ },
+ {
+  "id": "tile_0146.png",
+  "src": "wellcome_cm3abczx.jpg",
+  "y": 59,
+  "x": 106,
+  "r": 7.07,
+  "score": 0.4142,
+  "mean": [
+   0.7979,
+   0.2494,
+   0.7982
+  ]
+ },
+ {
+  "id": "tile_0147.png",
+  "src": "wellcome_cxp6b7e6.jpg",
+  "y": 42,
+  "x": 36,
+  "r": 7.07,
+  "score": 0.4137,
+  "mean": [
+   0.7124,
+   0.1569,
+   0.1244
+  ]
+ },
+ {
+  "id": "tile_0148.png",
+  "src": "wellcome_xcattqwk.jpg",
+  "y": 304,
+  "x": 70,
+  "r": 7.07,
+  "score": 0.4119,
+  "mean": [
+   0.3972,
+   0.4289,
+   0.3656
+  ]
+ },
+ {
+  "id": "tile_0149.png",
+  "src": "wellcome_zh4z3vnh.jpg",
+  "y": 368,
+  "x": 352,
+  "r": 7.07,
+  "score": 0.4104,
+  "mean": [
+   0.6004,
+   0.3453,
+   0.6006
+  ]
+ },
+ {
+  "id": "tile_0150.png",
+  "src": "wellcome_vhywb6vw.jpg",
+  "y": 166,
+  "x": 255,
+  "r": 7.07,
+  "score": 0.4101,
+  "mean": [
+   0.5637,
+   0.3435,
+   0.6422
+  ]
+ },
+ {
+  "id": "tile_0151.png",
+  "src": "wellcome_bqh3dpbk.jpg",
+  "y": 60,
+  "x": 90,
+  "r": 7.07,
+  "score": 0.4071,
+  "mean": [
+   0.5997,
+   0.2325,
+   0.1278
+  ]
+ },
+ {
+  "id": "tile_0152.png",
+  "src": "wellcome_azsjb9fr.jpg",
+  "y": 112,
+  "x": 141,
+  "r": 9.9,
+  "score": 0.4065,
+  "mean": [
+   0.2528,
+   0.4127,
+   0.6524
+  ]
+ },
+ {
+  "id": "tile_0153.png",
+  "src": "wellcome_rhkhfm6q.jpg",
+  "y": 402,
+  "x": 371,
+  "r": 7.07,
+  "score": 0.4032,
+  "mean": [
+   0.2485,
+   0.4412,
+   0.4475
+  ]
+ },
+ {
+  "id": "tile_0154.png",
+  "src": "wellcome_ge8q29xn.jpg",
+  "y": 309,
+  "x": 181,
+  "r": 35.36,
+  "score": 0.4021,
+  "mean": [
+   0.1786,
+   0.5136,
+   0.1834
+  ]
+ },
+ {
+  "id": "tile_0155.png",
+  "src": "wellcome_s5jb3xe8.jpg",
+  "y": 269,
+  "x": 173,
+  "r": 9.9,
+  "score": 0.4009,
+  "mean": [
+   0.6042,
+   0.1041,
+   0.4012
+  ]
+ },
+ {
+  "id": "tile_0156.png",
+  "src": "wellcome_mhm7whv2.jpg",
+  "y": 218,
+  "x": 272,
+  "r": 35.36,
+  "score": 0.3988,
+  "mean": [
+   0.3861,
+   0.4153,
+   0.5416
+  ]
+ },
+ {
+  "id": "tile_0157.png",
+  "src": "wellcome_rqvacupq.jpg",
+  "y": 194,
+  "x": 177,
+  "r": 35.36,
+  "score": 0.3981,
+  "mean": [
+   0.327,
+   0.4471,
+   0.1646
+  ]
+ },
+ {
+  "id": "tile_0158.png",
+  "src": "wellcome_p353u352.jpg",
+  "y": 233,
+  "x": 205,
+  "r": 7.07,
+  "score": 0.3973,
+  "mean": [
+   0.4903,
+   0.3978,
+   0.3981
+  ]
+ },
+ {
+  "id": "tile_0159.png",
+  "src": "wellcome_pfnu5kbk.jpg",
+  "y": 11,
+  "x": 261,
+  "r": 7.07,
+  "score": 0.3953,
+  "mean": [
+   0.7012,
+   0.2634,
+   0.1425
+  ]
+ },
+ {
+  "id": "tile_0160.png",
+  "src": "wellcome_hwhqvbcz.jpg",
+  "y": 190,
+  "x": 64,
+  "r": 18.38,
+  "score": 0.3941,
+  "mean": [
+   0.7618,
+   0.2754,
+   0.5085
+  ]
+ },
+ {
+  "id": "tile_0161.png",
+  "src": "wellcome_bwmy43h7.jpg",
+  "y": 74,
+  "x": 208,
+  "r": 7.07,
+  "score": 0.3906,
+  "mean": [
+   0.2558,
+   0.3045,
+   0.8136
+  ]
+ },
+ {
+  "id": "tile_0162.png",
+  "src": "wellcome_u557js48.jpg",
+  "y": 41,
+  "x": 45,
+  "r": 7.07,
+  "score": 0.3896,
+  "mean": [
+   0.5156,
+   0.3937,
+   0.3792
+  ]
+ },
+ {
+  "id": "tile_0163.png",
+  "src": "wellcome_wvg6xhax.jpg",
+  "y": 347,
+  "x": 39,
+  "r": 7.07,
+  "score": 0.3895,
+  "mean": [
+   0.6732,
+   0.1086,
+   0.1129
+  ]
+ },
+ {
+  "id": "tile_0164.png",
+  "src": "wellcome_gehysgcw.jpg",
+  "y": 364,
+  "x": 341,
+  "r": 9.9,
+  "score": 0.3854,
+  "mean": [
+   0.5987,
+   0.0965,
+   0.2587
+  ]
+ },
+ {
+  "id": "tile_0165.png",
+  "src": "wellcome_zzg9wrrx.jpg",
+  "y": 250,
+  "x": 140,
+  "r": 25.46,
+  "score": 0.3832,
+  "mean": [
+   0.3694,
+   0.1505,
+   0.4014
+  ]
+ },
+ {
+  "id": "tile_0166.png",
+  "src": "wellcome_eh4g8hxr.jpg",
+  "y": 237,
+  "x": 212,
+  "r": 7.07,
+  "score": 0.3768,
+  "mean": [
+   0.5697,
+   0.386,
+   0.2988
+  ]
+ },
+ {
+  "id": "tile_0167.png",
+  "src": "wellcome_tnpk3vr3.jpg",
+  "y": 27,
+  "x": 38,
+  "r": 7.07,
+  "score": 0.3742,
+  "mean": [
+   0.7159,
+   0.131,
+   0.6959
+  ]
+ },
+ {
+  "id": "tile_0168.png",
+  "src": "wellcome_k3td362x.jpg",
+  "y": 158,
+  "x": 352,
+  "r": 7.07,
+  "score": 0.3738,
+  "mean": [
+   0.6808,
+   0.3543,
+   0.273
+  ]
+ },
+ {
+  "id": "tile_0169.png",
+  "src": "wellcome_by88t75p.jpg",
+  "y": 52,
+  "x": 371,
+  "r": 13.44,
+  "score": 0.3731,
+  "mean": [
+   0.5913,
+   0.3013,
+   0.5731
+  ]
+ },
+ {
+  "id": "tile_0170.png",
+  "src": "wellcome_hq7uzu6k.jpg",
+  "y": 93,
+  "x": 144,
+  "r": 13.44,
+  "score": 0.3676,
+  "mean": [
+   0.3942,
+   0.2714,
+   0.6638
+  ]
+ },
+ {
+  "id": "tile_0171.png",
+  "src": "wellcome_rsx4a3pm.jpg",
+  "y": 154,
+  "x": 64,
+  "r": 18.38,
+  "score": 0.3649,
+  "mean": [
+   0.3251,
+   0.4704,
+   0.1744
+  ]
+ },
+ {
+  "id": "tile_0172.png",
+  "src": "wellcome_ch4rprfr.jpg",
+  "y": 196,
+  "x": 137,
+  "r": 9.9,
+  "score": 0.3629,
+  "mean": [
+   0.155,
+   0.3978,
+   0.7002
+  ]
+ },
+ {
+  "id": "tile_0173.png",
+  "src": "wellcome_y9auef9g.jpg",
+  "y": 135,
+  "x": 83,
+  "r": 9.9,
+  "score": 0.3619,
+  "mean": [
+   0.4601,
+   0.4326,
+   0.1547
+  ]
+ },
+ {
+  "id": "tile_0174.png",
+  "src": "wellcome_ttucprwr.jpg",
+  "y": 370,
+  "x": 292,
+  "r": 18.38,
+  "score": 0.3619,
+  "mean": [
+   0.2651,
+   0.4489,
+   0.5609
+  ]
+ },
+ {
+  "id": "tile_0175.png",
+  "src": "wellcome_m5jk4jg7.jpg",
+  "y": 341,
+  "x": 320,
+  "r": 7.07,
+  "score": 0.3618,
+  "mean": [
+   0.4365,
+   0.4193,
+   0.3567
+  ]
+ },
+ {
+  "id": "tile_0176.png",
+  "src": "wellcome_n39y7fh9.jpg",
+  "y": 329,
+  "x": 198,
+  "r": 35.36,
+  "score": 0.3616,
+  "mean": [
+   0.1724,
+   0.5043,
+   0.2924
+  ]
+ },
+ {
+  "id": "tile_0177.png",
+  "src": "wellcome_znq4k4t8.jpg",
+  "y": 39,
+  "x": 300,
+  "r": 7.07,
+  "score": 0.36,
+  "mean": [
+   0.7608,
+   0.3275,
+   0.2346
+  ]
+ },
+ {
+  "id": "tile_0178.png",
+  "src": "wellcome_wed7gbdm.jpg",
+  "y": 148,
+  "x": 99,
+  "r": 35.36,
+  "score": 0.3596,
+  "mean": [
+   0.3701,
+   0.4364,
+   0.359
+  ]
+ },
+ {
+  "id": "tile_0179.png",
+  "src": "wellcome_uktbgrhp.jpg",
+  "y": 55,
+  "x": 280,
+  "r": 35.36,
+  "score": 0.3594,
+  "mean": [
+   0.4542,
+   0.3615,
+   0.7574
+  ]
+ },
+ {
+  "id": "tile_0180.png",
+  "src": "wellcome_y2wpxrtf.jpg",
+  "y": 206,
+  "x": 227,
+  "r": 25.46,
+  "score": 0.3593,
+  "mean": [
+   0.5038,
+   0.4188,
+   0.1634
+  ]
+ },
+ {
+  "id": "tile_0181.png",
+  "src": "wellcome_pfgepr8j.jpg",
+  "y": 264,
+  "x": 305,
+  "r": 18.38,
+  "score": 0.359,
+  "mean": [
+   0.1185,
+   0.2752,
+   0.5515
+  ]
+ },
+ {
+  "id": "tile_0182.png",
+  "src": "wellcome_d68evupq.jpg",
+  "y": 398,
+  "x": 295,
+  "r": 7.07,
+  "score": 0.3587,
+  "mean": [
+   0.4581,
+   0.4081,
+   0.4078
+  ]
+ },
+ {
+  "id": "tile_0183.png",
+  "src": "wellcome_r7fz8n2f.jpg",
+  "y": 125,
+  "x": 269,
+  "r": 7.07,
+  "score": 0.3578,
+  "mean": [
+   0.3696,
+   0.4322,
+   0.4188
+  ]
+ },
+ {
+  "id": "tile_0184.png",
+  "src": "wellcome_d6nqp6xz.jpg",
+  "y": 255,
+  "x": 85,
+  "r": 7.07,
+  "score": 0.3551,
+  "mean": [
+   0.6552,
+   0.1172,
+   0.5511
+  ]
+ },
+ {
+  "id": "tile_0185.png",
+  "src": "wellcome_wh8jv5ff.jpg",
+  "y": 241,
+  "x": 215,
+  "r": 35.36,
+  "score": 0.3528,
+  "mean": [
+   0.5115,
+   0.39,
+   0.4132
+  ]
+ },
+ {
+  "id": "tile_0186.png",
+  "src": "wellcome_qt4sq29h.jpg",
+  "y": 252,
+  "x": 390,
+  "r": 7.07,
+  "score": 0.3525,
+  "mean": [
+   0.2651,
+   0.1575,
+   0.0975
+  ]
+ },
+ {
+  "id": "tile_0187.png",
+  "src": "wellcome_gxja5ebb.jpg",
+  "y": 140,
+  "x": 365,
+  "r": 9.9,
+  "score": 0.3507,
+  "mean": [
+   0.4941,
+   0.4061,
+   0.3112
+  ]
+ },
+ {
+  "id": "tile_0188.png",
+  "src": "wellcome_sjzepqta.jpg",
+  "y": 312,
+  "x": 121,
+  "r": 25.46,
+  "score": 0.3487,
+  "mean": [
+   0.515,
+   0.4155,
+   0.1613
+  ]
+ },
+ {
+  "id": "tile_0189.png",
+  "src": "wellcome_y78t4zxe.jpg",
+  "y": 218,
+  "x": 396,
+  "r": 7.07,
+  "score": 0.3418,
+  "mean": [
+   0.4938,
+   0.4027,
+   0.3528
+  ]
+ },
+ {
+  "id": "tile_0190.png",
+  "src": "wellcome_jvctg77e.jpg",
+  "y": 329,
+  "x": 348,
+  "r": 7.07,
+  "score": 0.3398,
+  "mean": [
+   0.2308,
+   0.2275,
+   0.3069
+  ]
+ },
+ {
+  "id": "tile_0191.png",
+  "src": "wellcome_fq9m2fvj.jpg",
+  "y": 212,
+  "x": 372,
+  "r": 7.07,
+  "score": 0.3365,
+  "mean": [
+   0.3802,
+   0.4327,
+   0.3915
+  ]
+ },
+ {
+  "id": "tile_0192.png",
+  "src": "wellcome_qqvfvrrh.jpg",
+  "y": 166,
+  "x": 149,
+  "r": 35.36,
+  "score": 0.3357,
+  "mean": [
+   0.2826,
+   0.4338,
+   0.6353
+  ]
+ },
+ {
+  "id": "tile_0193.png",
+  "src": "wellcome_wtp9s6z9.jpg",
+  "y": 147,
+  "x": 332,
+  "r": 7.07,
+  "score": 0.3325,
+  "mean": [
+   0.4163,
+   0.2303,
+   0.6004
+  ]
+ },
+ {
+  "id": "tile_0194.png",
+  "src": "wellcome_ea85qhuv.jpg",
+  "y": 407,
+  "x": 160,
+  "r": 7.07,
+  "score": 0.3321,
+  "mean": [
+   0.6594,
+   0.3061,
+   0.4204
+  ]
+ },
+ {
+  "id": "tile_0195.png",
+  "src": "wellcome_etdfdukq.jpg",
+  "y": 48,
+  "x": 169,
+  "r": 7.07,
+  "score": 0.3311,
+  "mean": [
+   0.0955,
+   0.1634,
+   0.6731
+  ]
+ },
+ {
+  "id": "tile_0196.png",
+  "src": "wellcome_w4prugwp.jpg",
+  "y": 349,
+  "x": 262,
+  "r": 7.07,
+  "score": 0.3263,
+  "mean": [
+   0.7299,
+   0.3383,
+   0.284
+  ]
+ },
+ {
+  "id": "tile_0197.png",
+  "src": "wellcome_ty5gtrw2.jpg",
+  "y": 235,
+  "x": 275,
+  "r": 7.07,
+  "score": 0.3224,
+  "mean": [
+   0.7508,
+   0.1336,
+   0.136
+  ]
+ },
+ {
+  "id": "tile_0198.png",
+  "src": "wellcome_fbunvm66.jpg",
+  "y": 166,
+  "x": 263,
+  "r": 7.07,
+  "score": 0.3209,
+  "mean": [
+   0.3765,
+   0.3878,
+   0.3866
+  ]
+ },
+ {
+  "id": "tile_0199.png",
+  "src": "wellcome_sy848wav.jpg",
+  "y": 329,
+  "x": 399,
+  "r": 7.07,
+  "score": 0.3176,
+  "mean": [
+   0.7198,
+   0.184,
+   0.1302
+  ]
+ },
+ {
+  "id": "tile_0200.png",
+  "src": "wellcome_hkr5p4wx.jpg",
+  "y": 246,
+  "x": 74,
+  "r": 35.36,
+  "score": 0.3172,
+  "mean": [
+   0.7029,
+   0.3476,
+   0.1563
+  ]
+ },
+ {
+  "id": "tile_0201.png",
+  "src": "wellcome_bnuxdhhr.jpg",
+  "y": 153,
+  "x": 290,
+  "r": 7.07,
+  "score": 0.3143,
+  "mean": [
+   0.7132,
+   0.3358,
+   0.3383
+  ]
+ },
+ {
+  "id": "tile_0202.png",
+  "src": "wellcome_nkknrnez.jpg",
+  "y": 81,
+  "x": 187,
+  "r": 7.07,
+  "score": 0.3139,
+  "mean": [
+   0.4685,
+   0.436,
+   0.3583
+  ]
+ },
+ {
+  "id": "tile_0203.png",
+  "src": "wellcome_av58wbfb.jpg",
+  "y": 76,
+  "x": 75,
+  "r": 7.07,
+  "score": 0.3119,
+  "mean": [
+   0.4292,
+   0.3851,
+   0.5886
+  ]
+ },
+ {
+  "id": "tile_0204.png",
+  "src": "wellcome_rxvhfhgq.jpg",
+  "y": 64,
+  "x": 193,
+  "r": 35.36,
+  "score": 0.311,
+  "mean": [
+   0.3948,
+   0.3996,
+   0.6342
+  ]
+ },
+ {
+  "id": "tile_0205.png",
+  "src": "wellcome_vv989gep.jpg",
+  "y": 341,
+  "x": 320,
+  "r": 7.07,
+  "score": 0.3086,
+  "mean": [
+   0.5028,
+   0.3928,
+   0.4225
+  ]
+ },
+ {
+  "id": "tile_0206.png",
+  "src": "wellcome_zup2u78t.jpg",
+  "y": 110,
+  "x": 244,
+  "r": 7.07,
+  "score": 0.3075,
+  "mean": [
+   0.4071,
+   0.4189,
+   0.4355
+  ]
+ },
+ {
+  "id": "tile_0207.png",
+  "src": "wellcome_f5ukpwhm.jpg",
+  "y": 190,
+  "x": 219,
+  "r": 7.07,
+  "score": 0.3058,
+  "mean": [
+   0.4809,
+   0.4203,
+   0.2565
+  ]
+ },
+ {
+  "id": "tile_0208.png",
+  "src": "wellcome_fvakhb7h.jpg",
+  "y": 150,
+  "x": 318,
+  "r": 7.07,
+  "score": 0.3042,
+  "mean": [
+   0.3804,
+   0.2593,
+   0.1713
+  ]
+ },
+ {
+  "id": "tile_0209.png",
+  "src": "wellcome_qutz4urb.jpg",
+  "y": 141,
+  "x": 139,
+  "r": 35.36,
+  "score": 0.3028,
+  "mean": [
+   0.3659,
+   0.4121,
+   0.5946
+  ]
+ },
+ {
+  "id": "tile_0210.png",
+  "src": "wellcome_gy8x3mu9.jpg",
+  "y": 328,
+  "x": 153,
+  "r": 7.07,
+  "score": 0.3001,
+  "mean": [
+   0.449,
+   0.2758,
+   0.7063
+  ]
+ },
+ {
+  "id": "tile_0211.png",
+  "src": "wellcome_e4sgvtu9.jpg",
+  "y": 242,
+  "x": 62,
+  "r": 7.07,
+  "score": 0.2956,
+  "mean": [
+   0.2752,
+   0.1667,
+   0.0688
+  ]
+ },
+ {
+  "id": "tile_0212.png",
+  "src": "wellcome_ef227xea.jpg",
+  "y": 45,
+  "x": 203,
+  "r": 7.07,
+  "score": 0.2926,
+  "mean": [
+   0.3672,
+   0.3721,
+   0.4582
+  ]
+ },
+ {
+  "id": "tile_0213.png",
+  "src": "wellcome_fnj7shgw.jpg",
+  "y": 116,
+  "x": 245,
+  "r": 13.44,
+  "score": 0.2921,
+  "mean": [
+   0.136,
+   0.5103,
+   0.342
+  ]
+ },
+ {
+  "id": "tile_0214.png",
+  "src": "wellcome_v29k3xff.jpg",
+  "y": 150,
+  "x": 317,
+  "r": 7.07,
+  "score": 0.2906,
+  "mean": [
+   0.3102,
+   0.2841,
+   0.2188
+  ]
+ },
+ {
+  "id": "tile_0215.png",
+  "src": "wellcome_egdtym9n.jpg",
+  "y": 353,
+  "x": 398,
+  "r": 13.44,
+  "score": 0.2869,
+  "mean": [
+   0.335,
+   0.4382,
+   0.4686
+  ]
+ },
+ {
+  "id": "tile_0216.png",
+  "src": "wellcome_ak568x42.jpg",
+  "y": 266,
+  "x": 282,
+  "r": 7.07,
+  "score": 0.2864,
+  "mean": [
+   0.8444,
+   0.2301,
+   0.1719
+  ]
+ },
+ {
+  "id": "tile_0217.png",
+  "src": "wellcome_g2s3vdma.jpg",
+  "y": 331,
+  "x": 289,
+  "r": 7.07,
+  "score": 0.286,
+  "mean": [
+   0.2354,
+   0.4558,
+   0.5764
+  ]
+ },
+ {
+  "id": "tile_0218.png",
+  "src": "wellcome_f9nta9ae.jpg",
+  "y": 36,
+  "x": 392,
+  "r": 13.44,
+  "score": 0.2846,
+  "mean": [
+   0.3486,
+   0.446,
+   0.3569
+  ]
+ },
+ {
+  "id": "tile_0219.png",
+  "src": "wellcome_fy83qt2y.jpg",
+  "y": 224,
+  "x": 191,
+  "r": 13.44,
+  "score": 0.2832,
+  "mean": [
+   0.5532,
+   0.3501,
+   0.6968
+  ]
+ },
+ {
+  "id": "tile_0220.png",
+  "src": "wellcome_v5g4a247.jpg",
+  "y": 286,
+  "x": 16,
+  "r": 7.07,
+  "score": 0.2823,
+  "mean": [
+   0.3505,
+   0.4183,
+   0.6276
+  ]
+ },
+ {
+  "id": "tile_0221.png",
+  "src": "wellcome_g5cag4jy.jpg",
+  "y": 314,
+  "x": 185,
+  "r": 7.07,
+  "score": 0.2821,
+  "mean": [
+   0.3242,
+   0.3242,
+   0.3242
+  ]
+ },
+ {
+  "id": "tile_0222.png",
+  "src": "wellcome_fdawx9jg.jpg",
+  "y": 110,
+  "x": 168,
+  "r": 7.07,
+  "score": 0.2817,
+  "mean": [
+   0.3849,
+   0.3849,
+   0.3849
+  ]
+ },
+ {
+  "id": "tile_0223.png",
+  "src": "wellcome_bms3fdky.jpg",
+  "y": 150,
+  "x": 318,
+  "r": 7.07,
+  "score": 0.2796,
+  "mean": [
+   0.3785,
+   0.2485,
+   0.1948
+  ]
+ },
+ {
+  "id": "tile_0224.png",
+  "src": "wellcome_gqpe7pr7.jpg",
+  "y": 110,
+  "x": 262,
+  "r": 13.44,
+  "score": 0.2791,
+  "mean": [
+   0.3356,
+   0.1275,
+   0.1001
+  ]
+ },
+ {
+  "id": "tile_0225.png",
+  "src": "wellcome_q65pkzg9.jpg",
+  "y": 310,
+  "x": 109,
+  "r": 7.07,
+  "score": 0.279,
+  "mean": [
+   0.5266,
+   0.367,
+   0.6064
+  ]
+ },
+ {
+  "id": "tile_0226.png",
+  "src": "wellcome_kb22xbwr.jpg",
+  "y": 159,
+  "x": 371,
+  "r": 7.07,
+  "score": 0.2753,
+  "mean": [
+   0.5289,
+   0.3728,
+   0.5438
+  ]
+ },
+ {
+  "id": "tile_0227.png",
+  "src": "wellcome_my2cx6za.jpg",
+  "y": 212,
+  "x": 106,
+  "r": 13.44,
+  "score": 0.2745,
+  "mean": [
+   0.4041,
+   0.4463,
+   0.1837
+  ]
+ },
+ {
+  "id": "tile_0228.png",
+  "src": "wellcome_fesmjy63.jpg",
+  "y": 196,
+  "x": 346,
+  "r": 7.07,
+  "score": 0.2737,
+  "mean": [
+   0.7002,
+   0.3583,
+   0.1734
+  ]
+ },
+ {
+  "id": "tile_0229.png",
+  "src": "wellcome_xwnkeszz.jpg",
+  "y": 317,
+  "x": 365,
+  "r": 13.44,
+  "score": 0.2731,
+  "mean": [
+   0.5778,
+   0.1074,
+   0.5712
+  ]
+ },
+ {
+  "id": "tile_0230.png",
+  "src": "wellcome_bbu6wenm.jpg",
+  "y": 363,
+  "x": 354,
+  "r": 7.07,
+  "score": 0.2726,
+  "mean": [
+   0.5288,
+   0.1321,
+   0.1002
+  ]
+ },
+ {
+  "id": "tile_0231.png",
+  "src": "wellcome_kweh9997.jpg",
+  "y": 31,
+  "x": 376,
+  "r": 7.07,
+  "score": 0.2709,
+  "mean": [
+   0.3818,
+   0.4381,
+   0.329
+  ]
+ },
+ {
+  "id": "tile_0232.png",
+  "src": "wellcome_zb6nvfhm.jpg",
+  "y": 308,
+  "x": 142,
+  "r": 7.07,
+  "score": 0.2702,
+  "mean": [
+   0.5022,
+   0.4041,
+   0.3049
+  ]
+ },
+ {
+  "id": "tile_0233.png",
+  "src": "wellcome_mcs84bns.jpg",
+  "y": 257,
+  "x": 294,
+  "r": 7.07,
+  "score": 0.2696,
+  "mean": [
+   0.2619,
+   0.469,
+   0.3776
+  ]
+ },
+ {
+  "id": "tile_0234.png",
+  "src": "wellcome_trbv6mtd.jpg",
+  "y": 162,
+  "x": 245,
+  "r": 13.44,
+  "score": 0.2694,
+  "mean": [
+   0.6432,
+   0.3185,
+   0.5253
+  ]
+ },
+ {
+  "id": "tile_0235.png",
+  "src": "wellcome_zg92eeag.jpg",
+  "y": 232,
+  "x": 220,
+  "r": 9.9,
+  "score": 0.267,
+  "mean": [
+   0.4051,
+   0.4209,
+   0.3737
+  ]
+ },
+ {
+  "id": "tile_0236.png",
+  "src": "wellcome_tnd3qbu8.jpg",
+  "y": 199,
+  "x": 75,
+  "r": 7.07,
+  "score": 0.2647,
+  "mean": [
+   0.2303,
+   0.4741,
+   0.42
+  ]
+ },
+ {
+  "id": "tile_0237.png",
+  "src": "wellcome_nkgak8gj.jpg",
+  "y": 239,
+  "x": 224,
+  "r": 35.36,
+  "score": 0.2647,
+  "mean": [
+   0.2627,
+   0.3965,
+   0.6243
+  ]
+ },
+ {
+  "id": "tile_0238.png",
+  "src": "wellcome_heqnfwwu.jpg",
+  "y": 266,
+  "x": 245,
+  "r": 35.36,
+  "score": 0.2621,
+  "mean": [
+   0.6298,
+   0.3646,
+   0.333
+  ]
+ },
+ {
+  "id": "tile_0239.png",
+  "src": "wellcome_nwwxkxms.jpg",
+  "y": 61,
+  "x": 340,
+  "r": 25.46,
+  "score": 0.2618,
+  "mean": [
+   0.4601,
+   0.4218,
+   0.2881
+  ]
+ },
+ {
+  "id": "tile_0240.png",
+  "src": "wellcome_hp9w6w7y.jpg",
+  "y": 244,
+  "x": 83,
+  "r": 9.9,
+  "score": 0.2606,
+  "mean": [
+   0.1111,
+   0.5002,
+   0.5121
+  ]
+ },
+ {
+  "id": "tile_0241.png",
+  "src": "wellcome_sfpy4zzt.jpg",
+  "y": 106,
+  "x": 306,
+  "r": 35.36,
+  "score": 0.2564,
+  "mean": [
+   0.0992,
+   0.2207,
+   0.555
+  ]
+ },
+ {
+  "id": "tile_0242.png",
+  "src": "wellcome_eqnwprsb.jpg",
+  "y": 234,
+  "x": 256,
+  "r": 7.07,
+  "score": 0.2557,
+  "mean": [
+   0.7222,
+   0.2288,
+   0.1428
+  ]
+ },
+ {
+  "id": "tile_0243.png",
+  "src": "wellcome_xnbmh5d7.jpg",
+  "y": 182,
+  "x": 19,
+  "r": 7.07,
+  "score": 0.2554,
+  "mean": [
+   0.3954,
+   0.4126,
+   0.4053
+  ]
+ },
+ {
+  "id": "tile_0244.png",
+  "src": "wellcome_hkf2h79v.jpg",
+  "y": 365,
+  "x": 165,
+  "r": 7.07,
+  "score": 0.254,
+  "mean": [
+   0.417,
+   0.417,
+   0.417
+  ]
+ },
+ {
+  "id": "tile_0245.png",
+  "src": "wellcome_zgg6ra8p.jpg",
+  "y": 149,
+  "x": 318,
+  "r": 7.07,
+  "score": 0.2516,
+  "mean": [
+   0.3471,
+   0.3011,
+   0.3453
+  ]
+ },
+ {
+  "id": "tile_0246.png",
+  "src": "wellcome_z48acrse.jpg",
+  "y": 317,
+  "x": 102,
+  "r": 9.9,
+  "score": 0.2506,
+  "mean": [
+   0.4856,
+   0.4516,
+   0.3927
+  ]
+ },
+ {
+  "id": "tile_0247.png",
+  "src": "wellcome_fqankzae.jpg",
+  "y": 273,
+  "x": 200,
+  "r": 7.07,
+  "score": 0.2497,
+  "mean": [
+   0.4554,
+   0.4104,
+   0.3899
+  ]
+ },
+ {
+  "id": "tile_0248.png",
+  "src": "wellcome_kde6rtb8.jpg",
+  "y": 280,
+  "x": 20,
+  "r": 7.07,
+  "score": 0.2478,
+  "mean": [
+   0.3934,
+   0.4393,
+   0.2843
+  ]
+ },
+ {
+  "id": "tile_0249.png",
+  "src": "wellcome_zx6tn75k.jpg",
+  "y": 360,
+  "x": 75,
+  "r": 25.46,
+  "score": 0.2424,
+  "mean": [
+   0.6732,
+   0.2388,
+   0.1342
+  ]
+ },
+ {
+  "id": "tile_0250.png",
+  "src": "wellcome_sdxxjsd7.jpg",
+  "y": 174,
+  "x": 338,
+  "r": 7.07,
+  "score": 0.2416,
+  "mean": [
+   0.4418,
+   0.4097,
+   0.4425
+  ]
+ },
+ {
+  "id": "tile_0251.png",
+  "src": "wellcome_kachz2aq.jpg",
+  "y": 44,
+  "x": 298,
+  "r": 9.9,
+  "score": 0.2415,
+  "mean": [
+   0.4823,
+   0.4653,
+   0.406
+  ]
+ },
+ {
+  "id": "tile_0252.png",
+  "src": "wellcome_jg6h4557.jpg",
+  "y": 23,
+  "x": 317,
+  "r": 13.44,
+  "score": 0.2381,
+  "mean": [
+   0.4666,
+   0.4301,
+   0.3658
+  ]
+ },
+ {
+  "id": "tile_0253.png",
+  "src": "wellcome_s9knw3hg.jpg",
+  "y": 25,
+  "x": 51,
+  "r": 7.07,
+  "score": 0.2353,
+  "mean": [
+   0.4185,
+   0.4185,
+   0.4185
+  ]
+ },
+ {
+  "id": "tile_0254.png",
+  "src": "wellcome_qmcvqp29.jpg",
+  "y": 350,
+  "x": 313,
+  "r": 7.07,
+  "score": 0.2348,
+  "mean": [
+   0.4174,
+   0.4174,
+   0.4174
+  ]
+ },
+ {
+  "id": "tile_0255.png",
+  "src": "wellcome_wvd9mtny.jpg",
+  "y": 380,
+  "x": 201,
+  "r": 7.07,
+  "score": 0.2336,
+  "mean": [
+   0.4167,
+   0.4167,
+   0.4167
+  ]
+ },
+ {
+  "id": "tile_0256.png",
+  "src": "wellcome_spdwsxf4.jpg",
+  "y": 67,
+  "x": 102,
+  "r": 7.07,
+  "score": 0.2329,
+  "mean": [
+   0.4756,
+   0.4246,
+   0.4156
+  ]
+ },
+ {
+  "id": "tile_0257.png",
+  "src": "wellcome_vjh2pn2u.jpg",
+  "y": 304,
+  "x": 36,
+  "r": 9.9,
+  "score": 0.2293,
+  "mean": [
+   0.3928,
+   0.4259,
+   0.4206
+  ]
+ },
+ {
+  "id": "tile_0258.png",
+  "src": "wellcome_t6jjfmmv.jpg",
+  "y": 45,
+  "x": 196,
+  "r": 7.07,
+  "score": 0.229,
+  "mean": [
+   0.2166,
+   0.2374,
+   0.2261
+  ]
+ },
+ {
+  "id": "tile_0259.png",
+  "src": "wellcome_aepr3fxe.jpg",
+  "y": 231,
+  "x": 198,
+  "r": 13.44,
+  "score": 0.2288,
+  "mean": [
+   0.6266,
+   0.2949,
+   0.8555
+  ]
+ },
+ {
+  "id": "tile_0260.png",
+  "src": "wellcome_gm2p2zc3.jpg",
+  "y": 392,
+  "x": 376,
+  "r": 7.07,
+  "score": 0.2261,
+  "mean": [
+   0.4184,
+   0.4184,
+   0.4184
+  ]
+ },
+ {
+  "id": "tile_0261.png",
+  "src": "wellcome_ax2wqk56.jpg",
+  "y": 69,
+  "x": 113,
+  "r": 7.07,
+  "score": 0.2235,
+  "mean": [
+   0.4706,
+   0.433,
+   0.3403
+  ]
+ },
+ {
+  "id": "tile_0262.png",
+  "src": "wellcome_fy2mdaxf.jpg",
+  "y": 122,
+  "x": 239,
+  "r": 13.44,
+  "score": 0.2228,
+  "mean": [
+   0.55,
+   0.4059,
+   0.1548
+  ]
+ },
+ {
+  "id": "tile_0263.png",
+  "src": "wellcome_u6r4d94u.jpg",
+  "y": 246,
+  "x": 25,
+  "r": 9.9,
+  "score": 0.2208,
+  "mean": [
+   0.4536,
+   0.4592,
+   0.3652
+  ]
+ },
+ {
+  "id": "tile_0264.png",
+  "src": "wellcome_g75vpya3.jpg",
+  "y": 53,
+  "x": 391,
+  "r": 7.07,
+  "score": 0.219,
+  "mean": [
+   0.407,
+   0.423,
+   0.4091
+  ]
+ },
+ {
+  "id": "tile_0265.png",
+  "src": "wellcome_axz4gu4p.jpg",
+  "y": 81,
+  "x": 301,
+  "r": 7.07,
+  "score": 0.2131,
+  "mean": [
+   0.387,
+   0.4108,
+   0.5819
+  ]
+ },
+ {
+  "id": "tile_0266.png",
+  "src": "wellcome_yap8bp25.jpg",
+  "y": 261,
+  "x": 162,
+  "r": 7.07,
+  "score": 0.2105,
+  "mean": [
+   0.3726,
+   0.3726,
+   0.3726
+  ]
+ },
+ {
+  "id": "tile_0267.png",
+  "src": "wellcome_mxw4uudk.jpg",
+  "y": 188,
+  "x": 358,
+  "r": 35.36,
+  "score": 0.2091,
+  "mean": [
+   0.1767,
+   0.4823,
+   0.498
+  ]
+ },
+ {
+  "id": "tile_0268.png",
+  "src": "wellcome_jgegeymk.jpg",
+  "y": 393,
+  "x": 220,
+  "r": 7.07,
+  "score": 0.2082,
+  "mean": [
+   0.4931,
+   0.4632,
+   0.4108
+  ]
+ },
+ {
+  "id": "tile_0269.png",
+  "src": "wellcome_jqhvmvx2.jpg",
+  "y": 252,
+  "x": 187,
+  "r": 9.9,
+  "score": 0.2051,
+  "mean": [
+   0.1877,
+   0.0669,
+   0.1487
+  ]
+ },
+ {
+  "id": "tile_0270.png",
+  "src": "wellcome_k97ajbsb.jpg",
+  "y": 298,
+  "x": 308,
+  "r": 13.44,
+  "score": 0.2049,
+  "mean": [
+   0.377,
+   0.2021,
+   0.1465
+  ]
+ },
+ {
+  "id": "tile_0271.png",
+  "src": "wellcome_nh2uvcwd.jpg",
+  "y": 256,
+  "x": 173,
+  "r": 7.07,
+  "score": 0.2046,
+  "mean": [
+   0.128,
+   0.0893,
+   0.6991
+  ]
+ },
+ {
+  "id": "tile_0272.png",
+  "src": "wellcome_tsmjjbak.jpg",
+  "y": 207,
+  "x": 58,
+  "r": 25.46,
+  "score": 0.2034,
+  "mean": [
+   0.1541,
+   0.5007,
+   0.3786
+  ]
+ },
+ {
+  "id": "tile_0273.png",
+  "src": "wellcome_c7yg6zaa.jpg",
+  "y": 56,
+  "x": 142,
+  "r": 35.36,
+  "score": 0.2001,
+  "mean": [
+   0.4727,
+   0.3934,
+   0.5054
+  ]
+ },
+ {
+  "id": "tile_0274.png",
+  "src": "wellcome_ubs8pf8a.jpg",
+  "y": 37,
+  "x": 349,
+  "r": 13.44,
+  "score": 0.2,
+  "mean": [
+   0.5041,
+   0.4034,
+   0.4427
+  ]
+ },
+ {
+  "id": "tile_0275.png",
+  "src": "wellcome_ywasgweg.jpg",
+  "y": 203,
+  "x": 171,
+  "r": 7.07,
+  "score": 0.1998,
+  "mean": [
+   0.3394,
+   0.3394,
+   0.3394
+  ]
+ },
+ {
+  "id": "tile_0276.png",
+  "src": "wellcome_y3gvetj4.jpg",
+  "y": 386,
+  "x": 182,
+  "r": 7.07,
+  "score": 0.1994,
+  "mean": [
+   0.2433,
+   0.2466,
+   0.2369
+  ]
+ },
+ {
+  "id": "tile_0277.png",
+  "src": "wellcome_jsygwmtf.jpg",
+  "y": 187,
+  "x": 39,
+  "r": 18.38,
+  "score": 0.1977,
+  "mean": [
+   0.1747,
+   0.4571,
+   0.7229
+  ]
+ },
+ {
+  "id": "tile_0278.png",
+  "src": "wellcome_heh3hngq.jpg",
+  "y": 79,
+  "x": 180,
+  "r": 7.07,
+  "score": 0.1964,
+  "mean": [
+   0.4792,
+   0.4792,
+   0.4792
+  ]
+ },
+ {
+  "id": "tile_0279.png",
+  "src": "wellcome_dnjqxm4w.jpg",
+  "y": 96,
+  "x": 407,
+  "r": 7.07,
+  "score": 0.1944,
+  "mean": [
+   0.488,
+   0.4524,
+   0.385
+  ]
+ },
+ {
+  "id": "tile_0280.png",
+  "src": "wellcome_h96tqka4.jpg",
+  "y": 262,
+  "x": 191,
+  "r": 7.07,
+  "score": 0.1934,
+  "mean": [
+   0.452,
+   0.4033,
+   0.4608
+  ]
+ },
+ {
+  "id": "tile_0281.png",
+  "src": "wellcome_xk99j8rs.jpg",
+  "y": 79,
+  "x": 311,
+  "r": 7.07,
+  "score": 0.1929,
+  "mean": [
+   0.4047,
+   0.4047,
+   0.4047
+  ]
+ },
+ {
+  "id": "tile_0282.png",
+  "src": "wellcome_x926xwgk.jpg",
+  "y": 60,
+  "x": 227,
+  "r": 7.07,
+  "score": 0.1864,
+  "mean": [
+   0.2796,
+   0.3972,
+   0.7939
+  ]
+ },
+ {
+  "id": "tile_0283.png",
+  "src": "wellcome_w6kbhwxe.jpg",
+  "y": 100,
+  "x": 17,
+  "r": 7.07,
+  "score": 0.1855,
+  "mean": [
+   0.4183,
+   0.4183,
+   0.4183
+  ]
+ },
+ {
+  "id": "tile_0284.png",
+  "src": "wellcome_awds6a9a.jpg",
+  "y": 317,
+  "x": 105,
+  "r": 7.07,
+  "score": 0.1813,
+  "mean": [
+   0.0958,
+   0.0425,
+   0.5242
+  ]
+ },
+ {
+  "id": "tile_0285.png",
+  "src": "wellcome_hxyhh63c.jpg",
+  "y": 324,
+  "x": 403,
+  "r": 7.07,
+  "score": 0.1803,
+  "mean": [
+   0.4171,
+   0.4437,
+   0.4543
+  ]
+ },
+ {
+  "id": "tile_0286.png",
+  "src": "wellcome_umgapwdc.jpg",
+  "y": 94,
+  "x": 297,
+  "r": 13.44,
+  "score": 0.1775,
+  "mean": [
+   0.544,
+   0.3868,
+   0.36
+  ]
+ },
+ {
+  "id": "tile_0287.png",
+  "src": "wellcome_sg5a4ve8.jpg",
+  "y": 94,
+  "x": 285,
+  "r": 7.07,
+  "score": 0.171,
+  "mean": [
+   0.5471,
+   0.3967,
+   0.2458
+  ]
+ },
+ {
+  "id": "tile_0288.png",
+  "src": "wellcome_zyyj4frj.jpg",
+  "y": 190,
+  "x": 87,
+  "r": 7.07,
+  "score": 0.1708,
+  "mean": [
+   0.4184,
+   0.4184,
+   0.4184
+  ]
+ },
+ {
+  "id": "tile_0289.png",
+  "src": "wellcome_h3twq4r8.jpg",
+  "y": 81,
+  "x": 119,
+  "r": 7.07,
+  "score": 0.1681,
+  "mean": [
+   0.4181,
+   0.4181,
+   0.4181
+  ]
+ },
+ {
+  "id": "tile_0290.png",
+  "src": "wellcome_myaq7au4.jpg",
+  "y": 21,
+  "x": 154,
+  "r": 9.9,
+  "score": 0.1676,
+  "mean": [
+   0.418,
+   0.4161,
+   0.4431
+  ]
+ },
+ {
+  "id": "tile_0291.png",
+  "src": "wellcome_c3dhyw79.jpg",
+  "y": 87,
+  "x": 223,
+  "r": 9.9,
+  "score": 0.1675,
+  "mean": [
+   0.1033,
+   0.1471,
+   0.6977
+  ]
+ },
+ {
+  "id": "tile_0292.png",
+  "src": "wellcome_zhmbpkh2.jpg",
+  "y": 226,
+  "x": 231,
+  "r": 7.07,
+  "score": 0.1653,
+  "mean": [
+   0.327,
+   0.327,
+   0.327
+  ]
+ },
+ {
+  "id": "tile_0293.png",
+  "src": "wellcome_c4ajh5r4.jpg",
+  "y": 107,
+  "x": 54,
+  "r": 7.07,
+  "score": 0.1636,
+  "mean": [
+   0.4176,
+   0.4176,
+   0.4176
+  ]
+ },
+ {
+  "id": "tile_0294.png",
+  "src": "wellcome_uhwnyv7k.jpg",
+  "y": 353,
+  "x": 70,
+  "r": 25.46,
+  "score": 0.1619,
+  "mean": [
+   0.1185,
+   0.2612,
+   0.0961
+  ]
+ },
+ {
+  "id": "tile_0295.png",
+  "src": "wellcome_kgz765mj.jpg",
+  "y": 150,
+  "x": 370,
+  "r": 18.38,
+  "score": 0.161,
+  "mean": [
+   0.5547,
+   0.3588,
+   0.6054
+  ]
+ },
+ {
+  "id": "tile_0296.png",
+  "src": "wellcome_apsber4d.jpg",
+  "y": 69,
+  "x": 311,
+  "r": 7.07,
+  "score": 0.16,
+  "mean": [
+   0.4069,
+   0.4069,
+   0.4069
+  ]
+ },
+ {
+  "id": "tile_0297.png",
+  "src": "wellcome_c49q9wfe.jpg",
+  "y": 16,
+  "x": 328,
+  "r": 9.9,
+  "score": 0.1591,
+  "mean": [
+   0.4898,
+   0.4612,
+   0.4057
+  ]
+ },
+ {
+  "id": "tile_0298.png",
+  "src": "wellcome_y6r9nw4b.jpg",
+  "y": 154,
+  "x": 280,
+  "r": 35.36,
+  "score": 0.1579,
+  "mean": [
+   0.4655,
+   0.419,
+   0.2742
+  ]
+ },
+ {
+  "id": "tile_0299.png",
+  "src": "wellcome_ymg6wx6x.jpg",
+  "y": 308,
+  "x": 150,
+  "r": 35.36,
+  "score": 0.1572,
+  "mean": [
+   0.4049,
+   0.4224,
+   0.4183
+  ]
+ },
+ {
+  "id": "tile_0300.png",
+  "src": "wellcome_e3crukms.jpg",
+  "y": 314,
+  "x": 145,
+  "r": 7.07,
+  "score": 0.1548,
+  "mean": [
+   0.4173,
+   0.4173,
+   0.4173
+  ]
+ },
+ {
+  "id": "tile_0301.png",
+  "src": "wellcome_w5v5zte7.jpg",
+  "y": 196,
+  "x": 117,
+  "r": 7.07,
+  "score": 0.1546,
+  "mean": [
+   0.4327,
+   0.4327,
+   0.4327
+  ]
+ },
+ {
+  "id": "tile_0302.png",
+  "src": "wellcome_grvhjax2.jpg",
+  "y": 308,
+  "x": 110,
+  "r": 7.07,
+  "score": 0.1512,
+  "mean": [
+   0.2528,
+   0.2528,
+   0.2528
+  ]
+ },
+ {
+  "id": "tile_0303.png",
+  "src": "wellcome_rhyw6h34.jpg",
+  "y": 323,
+  "x": 324,
+  "r": 18.38,
+  "score": 0.1511,
+  "mean": [
+   0.4869,
+   0.4555,
+   0.3269
+  ]
+ },
+ {
+  "id": "tile_0304.png",
+  "src": "wellcome_dtx7sm8w.jpg",
+  "y": 110,
+  "x": 297,
+  "r": 35.36,
+  "score": 0.1502,
+  "mean": [
+   0.576,
+   0.3734,
+   0.3989
+  ]
+ },
+ {
+  "id": "tile_0305.png",
+  "src": "wellcome_ebe4ktzy.jpg",
+  "y": 248,
+  "x": 67,
+  "r": 9.9,
+  "score": 0.1491,
+  "mean": [
+   0.0561,
+   0.0383,
+   0.5067
+  ]
+ },
+ {
+  "id": "tile_0306.png",
+  "src": "wellcome_j89dr4yg.jpg",
+  "y": 268,
+  "x": 334,
+  "r": 9.9,
+  "score": 0.1473,
+  "mean": [
+   0.4185,
+   0.4185,
+   0.4185
+  ]
+ },
+ {
+  "id": "tile_0307.png",
+  "src": "wellcome_n3fy7h4u.jpg",
+  "y": 389,
+  "x": 237,
+  "r": 7.07,
+  "score": 0.147,
+  "mean": [
+   0.4542,
+   0.4542,
+   0.4542
+  ]
+ },
+ {
+  "id": "tile_0308.png",
+  "src": "wellcome_he2k6vsn.jpg",
+  "y": 206,
+  "x": 326,
+  "r": 7.07,
+  "score": 0.1467,
+  "mean": [
+   0.4906,
+   0.4624,
+   0.3887
+  ]
+ },
+ {
+  "id": "tile_0309.png",
+  "src": "wellcome_qqfbmuj8.jpg",
+  "y": 115,
+  "x": 173,
+  "r": 7.07,
+  "score": 0.145,
+  "mean": [
+   0.4099,
+   0.4099,
+   0.4099
+  ]
+ },
+ {
+  "id": "tile_0310.png",
+  "src": "wellcome_tuv86jcn.jpg",
+  "y": 313,
+  "x": 408,
+  "r": 7.07,
+  "score": 0.1438,
+  "mean": [
+   0.2725,
+   0.2725,
+   0.2725
+  ]
+ },
+ {
+  "id": "tile_0311.png",
+  "src": "wellcome_thvaddcp.jpg",
+  "y": 189,
+  "x": 199,
+  "r": 7.07,
+  "score": 0.1423,
+  "mean": [
+   0.4347,
+   0.4347,
+   0.4347
+  ]
+ },
+ {
+  "id": "tile_0312.png",
+  "src": "wellcome_hd47mt6k.jpg",
+  "y": 149,
+  "x": 177,
+  "r": 9.9,
+  "score": 0.1418,
+  "mean": [
+   0.1374,
+   0.0492,
+   0.561
+  ]
+ },
+ {
+  "id": "tile_0313.png",
+  "src": "wellcome_b7ccm6jv.jpg",
+  "y": 211,
+  "x": 315,
+  "r": 9.9,
+  "score": 0.1407,
+  "mean": [
+   0.3429,
+   0.3429,
+   0.3429
+  ]
+ },
+ {
+  "id": "tile_0314.png",
+  "src": "wellcome_a6azavr9.jpg",
+  "y": 303,
+  "x": 241,
+  "r": 25.46,
+  "score": 0.1373,
+  "mean": [
+   0.0395,
+   0.0354,
+   0.514
+  ]
+ },
+ {
+  "id": "tile_0315.png",
+  "src": "wellcome_yyfketsn.jpg",
+  "y": 136,
+  "x": 233,
+  "r": 7.07,
+  "score": 0.1346,
+  "mean": [
+   0.3102,
+   0.3102,
+   0.3102
+  ]
+ },
+ {
+  "id": "tile_0316.png",
+  "src": "wellcome_x866t4f4.jpg",
+  "y": 67,
+  "x": 285,
+  "r": 7.07,
+  "score": 0.1338,
+  "mean": [
+   0.3684,
+   0.4311,
+   0.4397
+  ]
+ },
+ {
+  "id": "tile_0317.png",
+  "src": "wellcome_c8f4nm9u.jpg",
+  "y": 161,
+  "x": 203,
+  "r": 9.9,
+  "score": 0.1326,
+  "mean": [
+   0.4184,
+   0.4184,
+   0.4184
+  ]
+ },
+ {
+  "id": "tile_0318.png",
+  "src": "wellcome_tqxfvync.jpg",
+  "y": 20,
+  "x": 371,
+  "r": 9.9,
+  "score": 0.1322,
+  "mean": [
+   0.525,
+   0.3913,
+   0.372
+  ]
+ },
+ {
+  "id": "tile_0319.png",
+  "src": "wellcome_bftb3ffv.jpg",
+  "y": 253,
+  "x": 356,
+  "r": 13.44,
+  "score": 0.1305,
+  "mean": [
+   0.4376,
+   0.4376,
+   0.4376
+  ]
+ }
+]

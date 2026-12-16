@@ -1,0 +1,4052 @@
+[
+ {
+  "id": "galaxy/galaxy_0467.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0467.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.437
+ },
+ {
+  "id": "river/river_0405.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0405.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.952
+ },
+ {
+  "id": "galaxy/galaxy_0420.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0420.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.708
+ },
+ {
+  "id": "river/river_0496.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0496.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.336
+ },
+ {
+  "id": "river/river_0026.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0026.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.53
+ },
+ {
+  "id": "river/river_0334.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0334.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.975
+ },
+ {
+  "id": "cell_new/wellcome_ty5gtrw2.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ty5gtrw2.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.805
+ },
+ {
+  "id": "river/river_0124.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0124.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.977
+ },
+ {
+  "id": "river/river_0228.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0228.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.737
+ },
+ {
+  "id": "galaxy/galaxy_0482.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0482.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.755
+ },
+ {
+  "id": "galaxy/galaxy_0365.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0365.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.811
+ },
+ {
+  "id": "river/river_0208.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0208.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.334
+ },
+ {
+  "id": "supplement/macro_link/6f6c2ec8283c.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/6f6c2ec8283c.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA15415",
+  "credit": "JPL"
+ },
+ {
+  "id": "river/river_0307.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0307.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.445
+ },
+ {
+  "id": "galaxy/galaxy_0081.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0081.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.419
+ },
+ {
+  "id": "river/river_0258.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0258.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.971
+ },
+ {
+  "id": "cell_new/wellcome_tcuuvmf8.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_tcuuvmf8.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.751
+ },
+ {
+  "id": "cell_new/wellcome_my2cx6za.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_my2cx6za.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.877
+ },
+ {
+  "id": "cell_new/wellcome_hxyhh63c.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_hxyhh63c.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.909
+ },
+ {
+  "id": "cell_new/wellcome_c4ajh5r4.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_c4ajh5r4.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.854
+ },
+ {
+  "id": "river/river_0198.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0198.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.95
+ },
+ {
+  "id": "galaxy/galaxy_0371.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0371.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.727
+ },
+ {
+  "id": "cell_new/wellcome_uktbgrhp.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_uktbgrhp.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.643
+ },
+ {
+  "id": "cell _original/cell_0003.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0003.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.771
+ },
+ {
+  "id": "cell_new/wellcome_s5jb3xe8.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_s5jb3xe8.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.574
+ },
+ {
+  "id": "galaxy/galaxy_0269.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0269.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.445
+ },
+ {
+  "id": "river/river_0244.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0244.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.982
+ },
+ {
+  "id": "river/river_0221.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0221.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.36
+ },
+ {
+  "id": "river/river_0215.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0215.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.982
+ },
+ {
+  "id": "cell_new/wellcome_nwwxkxms.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_nwwxkxms.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.883
+ },
+ {
+  "id": "galaxy/galaxy_0476.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0476.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.783
+ },
+ {
+  "id": "cell _original/cell_0304.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0304.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.757
+ },
+ {
+  "id": "river/river_0300.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0300.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.952
+ },
+ {
+  "id": "galaxy/galaxy_0417.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0417.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.907
+ },
+ {
+  "id": "cell _original/cell_0055.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0055.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.899
+ },
+ {
+  "id": "cell_new/wellcome_j3bdsuct.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_j3bdsuct.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.721
+ },
+ {
+  "id": "galaxy/galaxy_0403.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0403.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.292
+ },
+ {
+  "id": "galaxy/galaxy_0329.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0329.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.747
+ },
+ {
+  "id": "river/river_0011.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0011.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.955
+ },
+ {
+  "id": "cell _original/cell_0450.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0450.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.772
+ },
+ {
+  "id": "galaxy/galaxy_0267.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0267.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.653
+ },
+ {
+  "id": "galaxy/galaxy_0480.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0480.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.682
+ },
+ {
+  "id": "supplement/meso_node/e5ebe4fc0d4b.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/e5ebe4fc0d4b.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Midway_Atoll_-_Aerial_photo_on_Sept._1,_2016.jpg",
+  "credit": "Wikimedia Commons Public domain"
+ },
+ {
+  "id": "river/river_0076.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0076.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.356
+ },
+ {
+  "id": "river/river_0495.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0495.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.946
+ },
+ {
+  "id": "galaxy/galaxy_0128.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0128.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.729
+ },
+ {
+  "id": "galaxy/galaxy_0397.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0397.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.343
+ },
+ {
+  "id": "cell _original/cell_0291.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0291.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.583
+ },
+ {
+  "id": "galaxy/galaxy_0198.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0198.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.361
+ },
+ {
+  "id": "cell _original/cell_0129.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0129.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.831
+ },
+ {
+  "id": "river/river_0421.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0421.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.944
+ },
+ {
+  "id": "galaxy/galaxy_0186.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0186.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.678
+ },
+ {
+  "id": "river/river_0156.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0156.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.941
+ },
+ {
+  "id": "galaxy/galaxy_0340.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0340.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.678
+ },
+ {
+  "id": "cell_new/wellcome_qny5s4jn.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_qny5s4jn.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.84
+ },
+ {
+  "id": "cell_new/wellcome_myaq7au4.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_myaq7au4.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.738
+ },
+ {
+  "id": "cell_new/wellcome_bdq6afdx.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bdq6afdx.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.595
+ },
+ {
+  "id": "cell _original/cell_0398.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0398.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.746
+ },
+ {
+  "id": "galaxy/galaxy_0363.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0363.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.678
+ },
+ {
+  "id": "galaxy/galaxy_0325.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0325.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.473
+ },
+ {
+  "id": "galaxy/galaxy_0276.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0276.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.855
+ },
+ {
+  "id": "galaxy/galaxy_0272.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0272.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.273
+ },
+ {
+  "id": "river/river_0146.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0146.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.487
+ },
+ {
+  "id": "cell_new/wellcome_fvakhb7h.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_fvakhb7h.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.653
+ },
+ {
+  "id": "river/river_0029.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0029.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.321
+ },
+ {
+  "id": "cell_new/wellcome_ynyxbr77.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ynyxbr77.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.641
+ },
+ {
+  "id": "galaxy/galaxy_0449.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0449.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.319
+ },
+ {
+  "id": "cell_new/wellcome_p9wkwr94.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_p9wkwr94.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.803
+ },
+ {
+  "id": "supplement/macro_link/218f035e6b99.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/218f035e6b99.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000848",
+  "credit": "GSFC"
+ },
+ {
+  "id": "galaxy/galaxy_0341.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0341.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.297
+ },
+ {
+  "id": "galaxy/galaxy_0014.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0014.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.863
+ },
+ {
+  "id": "cell_new/wellcome_pyf4tt6d.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_pyf4tt6d.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.567
+ },
+ {
+  "id": "supplement/meso_node/4e0c33833348.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/4e0c33833348.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/iss040e019257",
+  "credit": "JSC"
+ },
+ {
+  "id": "supplement/macro_link/15f2359d67c1.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/15f2359d67c1.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA04213",
+  "credit": "JPL"
+ },
+ {
+  "id": "cell_new/wellcome_qqvfvrrh.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_qqvfvrrh.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.736
+ },
+ {
+  "id": "supplement/meso_node/3a09743f4187.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/3a09743f4187.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA23567",
+  "credit": "JPL"
+ },
+ {
+  "id": "river/river_0326.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0326.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.375
+ },
+ {
+  "id": "galaxy/galaxy_0247.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0247.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.698
+ },
+ {
+  "id": "river/river_0426.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0426.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.98
+ },
+ {
+  "id": "supplement/meso_node/3221e3936163.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/3221e3936163.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_Oregon_aerial_with_sun_and_clouds.jpg",
+  "credit": "Wikimedia Commons CC BY-SA 4.0"
+ },
+ {
+  "id": "cell_new/wellcome_w3suv9z9.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_w3suv9z9.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.76
+ },
+ {
+  "id": "galaxy/galaxy_0293.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0293.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.285
+ },
+ {
+  "id": "cell_new/wellcome_bzuvkcrr.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bzuvkcrr.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.962
+ },
+ {
+  "id": "cell_new/wellcome_c7yg6zaa.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_c7yg6zaa.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.593
+ },
+ {
+  "id": "cell_new/wellcome_tx3t62wk.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_tx3t62wk.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.881
+ },
+ {
+  "id": "galaxy/galaxy_0162.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0162.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.648
+ },
+ {
+  "id": "cell _original/cell_0177.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0177.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.672
+ },
+ {
+  "id": "river/river_0233.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0233.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.987
+ },
+ {
+  "id": "river/river_0281.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0281.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.978
+ },
+ {
+  "id": "cell_new/wellcome_ednjsqtg.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ednjsqtg.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.826
+ },
+ {
+  "id": "river/river_0224.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0224.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.94
+ },
+ {
+  "id": "river/river_0177.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0177.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.408
+ },
+ {
+  "id": "river/river_0340.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0340.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.78
+ },
+ {
+  "id": "galaxy/galaxy_0451.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0451.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.477
+ },
+ {
+  "id": "cell_new/wellcome_cgusqkk3.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_cgusqkk3.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.824
+ },
+ {
+  "id": "supplement/meso_node/6a91f7e18423.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/6a91f7e18423.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Circular_Fields_near_San_Acacio_Colorado_(49806536066).jpg",
+  "credit": "Wikimedia Commons CC BY-SA 2.0"
+ },
+ {
+  "id": "cell _original/cell_0185.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0185.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.935
+ },
+ {
+  "id": "cell_new/wellcome_f9nta9ae.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_f9nta9ae.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.733
+ },
+ {
+  "id": "supplement/macro_link/c496232cdc80.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/c496232cdc80.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001886",
+  "credit": "GSFC"
+ },
+ {
+  "id": "galaxy/galaxy_0159.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0159.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.335
+ },
+ {
+  "id": "galaxy/galaxy_0402.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0402.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.806
+ },
+ {
+  "id": "supplement/meso_node/a50b0b05558e.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/a50b0b05558e.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole.jpg",
+  "credit": "Wikimedia Commons Public domain"
+ },
+ {
+  "id": "river/river_0419.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0419.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.945
+ },
+ {
+  "id": "cell _original/cell_0131.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0131.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.855
+ },
+ {
+  "id": "galaxy/galaxy_0271.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0271.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.521
+ },
+ {
+  "id": "cell _original/cell_0215.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0215.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.831
+ },
+ {
+  "id": "galaxy/galaxy_0152.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0152.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.3
+ },
+ {
+  "id": "cell_new/wellcome_rxvhfhgq.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_rxvhfhgq.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.741
+ },
+ {
+  "id": "supplement/macro_link/e02d8dc087e0.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/e02d8dc087e0.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA04217",
+  "credit": "JPL"
+ },
+ {
+  "id": "galaxy/galaxy_0181.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0181.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.355
+ },
+ {
+  "id": "cell_new/wellcome_dcx6skr6.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_dcx6skr6.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.596
+ },
+ {
+  "id": "river/river_0324.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0324.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.982
+ },
+ {
+  "id": "supplement/macro_link/95aafeacd7e9.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/95aafeacd7e9.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:M31-_NASA%27s_Chandra_Reveals_Origin_of_Key_Cosmic_Explosions_(2010-type1a_-).tiff",
+  "credit": "Wikimedia Commons Public domain"
+ },
+ {
+  "id": "cell _original/cell_0184.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0184.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.716
+ },
+ {
+  "id": "galaxy/galaxy_0179.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0179.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.657
+ },
+ {
+  "id": "river/river_0070.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0070.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.976
+ },
+ {
+  "id": "galaxy/galaxy_0127.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0127.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.358
+ },
+ {
+  "id": "cell_new/wellcome_jaktcssa.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_jaktcssa.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.902
+ },
+ {
+  "id": "cell_new/wellcome_a6azavr9.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_a6azavr9.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.622
+ },
+ {
+  "id": "galaxy/galaxy_0133.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0133.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.754
+ },
+ {
+  "id": "cell_new/wellcome_rhyw6h34.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_rhyw6h34.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.766
+ },
+ {
+  "id": "cell _original/cell_0325.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0325.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.911
+ },
+ {
+  "id": "cell_new/wellcome_thvaddcp.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_thvaddcp.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.92
+ },
+ {
+  "id": "river/river_0385.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0385.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.978
+ },
+ {
+  "id": "galaxy/galaxy_0285.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0285.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.619
+ },
+ {
+  "id": "cell_new/wellcome_kquyvfjt.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_kquyvfjt.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.735
+ },
+ {
+  "id": "galaxy/galaxy_0488.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0488.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.491
+ },
+ {
+  "id": "river/river_0477.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0477.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.954
+ },
+ {
+  "id": "galaxy/galaxy_0215.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0215.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.86
+ },
+ {
+  "id": "galaxy/galaxy_0063.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0063.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.696
+ },
+ {
+  "id": "supplement/meso_node/4fc33bed73c7.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/4fc33bed73c7.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA08673",
+  "credit": "JPL"
+ },
+ {
+  "id": "supplement/meso_node/f41dfc74ea12.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/f41dfc74ea12.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Starr_990630-0938_Spit_Island_(Midway_Atoll),_aerial_view_1999.jpg",
+  "credit": "Wikimedia Commons CC BY 3.0"
+ },
+ {
+  "id": "galaxy/galaxy_0448.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0448.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.332
+ },
+ {
+  "id": "supplement/macro_link/6fe434eada2f.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/6fe434eada2f.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/9126011",
+  "credit": "MSFC"
+ },
+ {
+  "id": "galaxy/galaxy_0342.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0342.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.351
+ },
+ {
+  "id": "river/river_0374.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0374.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.494
+ },
+ {
+  "id": "galaxy/galaxy_0368.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0368.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.617
+ },
+ {
+  "id": "cell _original/cell_0078.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0078.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.653
+ },
+ {
+  "id": "galaxy/galaxy_0442.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0442.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.382
+ },
+ {
+  "id": "galaxy/galaxy_0334.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0334.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.727
+ },
+ {
+  "id": "galaxy/galaxy_0155.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0155.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.643
+ },
+ {
+  "id": "galaxy/galaxy_0415.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0415.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.802
+ },
+ {
+  "id": "river/river_0280.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0280.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.321
+ },
+ {
+  "id": "river/river_0489.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0489.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.966
+ },
+ {
+  "id": "cell_new/wellcome_apsber4d.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_apsber4d.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.652
+ },
+ {
+  "id": "cell_new/wellcome_hp9w6w7y.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_hp9w6w7y.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.72
+ },
+ {
+  "id": "river/river_0358.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0358.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.964
+ },
+ {
+  "id": "galaxy/galaxy_0258.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0258.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.853
+ },
+ {
+  "id": "river/river_0079.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0079.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.947
+ },
+ {
+  "id": "supplement/meso_node/5715edb210af.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/5715edb210af.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Sand_Island,_Midway_Atoll,_on_2_August_1942_(80-G-451089).jpg",
+  "credit": "Wikimedia Commons Public domain"
+ },
+ {
+  "id": "river/river_0294.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0294.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.329
+ },
+ {
+  "id": "river/river_0150.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0150.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.948
+ },
+ {
+  "id": "cell _original/cell_0152.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0152.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.844
+ },
+ {
+  "id": "galaxy/galaxy_0001.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0001.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.785
+ },
+ {
+  "id": "galaxy/galaxy_0062.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0062.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.644
+ },
+ {
+  "id": "river/river_0142.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0142.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.367
+ },
+ {
+  "id": "river/river_0483.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0483.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.953
+ },
+ {
+  "id": "galaxy/galaxy_0286.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0286.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.826
+ },
+ {
+  "id": "river/river_0304.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0304.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.967
+ },
+ {
+  "id": "river/river_0260.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0260.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.958
+ },
+ {
+  "id": "cell _original/cell_0303.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0303.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.813
+ },
+ {
+  "id": "cell_new/wellcome_jusu83ht.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_jusu83ht.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.775
+ },
+ {
+  "id": "cell_new/wellcome_kxujjvs4.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_kxujjvs4.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.965
+ },
+ {
+  "id": "galaxy/galaxy_0151.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0151.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.657
+ },
+ {
+  "id": "galaxy/galaxy_0355.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0355.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.688
+ },
+ {
+  "id": "cell_new/wellcome_fz592ffq.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_fz592ffq.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.847
+ },
+ {
+  "id": "river/river_0398.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0398.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.981
+ },
+ {
+  "id": "river/river_0425.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0425.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.416
+ },
+ {
+  "id": "river/river_0391.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0391.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.956
+ },
+ {
+  "id": "supplement/meso_node/7c17adc5110a.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/7c17adc5110a.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA19080",
+  "credit": "JPL"
+ },
+ {
+  "id": "river/river_0469.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0469.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.958
+ },
+ {
+  "id": "galaxy/galaxy_0071.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0071.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.742
+ },
+ {
+  "id": "cell_new/wellcome_g75vpya3.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_g75vpya3.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.791
+ },
+ {
+  "id": "cell_new/wellcome_n4shmffn.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_n4shmffn.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.887
+ },
+ {
+  "id": "river/river_0239.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0239.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.349
+ },
+ {
+  "id": "galaxy/galaxy_0078.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0078.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.661
+ },
+ {
+  "id": "galaxy/galaxy_0183.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0183.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.886
+ },
+ {
+  "id": "cell_new/wellcome_fxa5zk96.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_fxa5zk96.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.866
+ },
+ {
+  "id": "river/river_0116.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0116.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.955
+ },
+ {
+  "id": "cell_new/wellcome_qt4sq29h.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_qt4sq29h.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.897
+ },
+ {
+  "id": "cell_new/wellcome_bcs56kq3.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bcs56kq3.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.813
+ },
+ {
+  "id": "cell_new/wellcome_s359akaf.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_s359akaf.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.723
+ },
+ {
+  "id": "cell_new/wellcome_bftb3ffv.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bftb3ffv.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.972
+ },
+ {
+  "id": "river/river_0375.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0375.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.73
+ },
+ {
+  "id": "galaxy/galaxy_0425.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0425.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.697
+ },
+ {
+  "id": "galaxy/galaxy_0134.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0134.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.7
+ },
+ {
+  "id": "river/river_0126.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0126.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.961
+ },
+ {
+  "id": "cell _original/cell_0282.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0282.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.794
+ },
+ {
+  "id": "galaxy/galaxy_0487.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0487.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.752
+ },
+ {
+  "id": "cell _original/cell_0153.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0153.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.744
+ },
+ {
+  "id": "supplement/macro_link/7fe36b4e09cb.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/7fe36b4e09cb.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA07899",
+  "credit": "JPL"
+ },
+ {
+  "id": "river/river_0424.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0424.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.524
+ },
+ {
+  "id": "cell_new/wellcome_qqfbmuj8.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_qqfbmuj8.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.762
+ },
+ {
+  "id": "galaxy/galaxy_0492.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0492.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.739
+ },
+ {
+  "id": "galaxy/galaxy_0017.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0017.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.502
+ },
+ {
+  "id": "river/river_0479.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0479.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.33
+ },
+ {
+  "id": "river/river_0485.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0485.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.818
+ },
+ {
+  "id": "supplement/meso_node/21b2207602b8.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/21b2207602b8.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/iss071e111610",
+  "credit": "JSC"
+ },
+ {
+  "id": "river/river_0289.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0289.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.986
+ },
+ {
+  "id": "supplement/meso_node/04b91a7862f2.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/04b91a7862f2.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Crater-lake-reduced.jpg",
+  "credit": "Wikimedia Commons CC BY-SA 2.0"
+ },
+ {
+  "id": "river/river_0451.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0451.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.978
+ },
+ {
+  "id": "cell _original/cell_0079.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0079.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.623
+ },
+ {
+  "id": "cell_new/wellcome_k97ajbsb.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_k97ajbsb.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.805
+ },
+ {
+  "id": "cell_new/wellcome_bms3fdky.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bms3fdky.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.668
+ },
+ {
+  "id": "cell _original/cell_0268.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0268.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.755
+ },
+ {
+  "id": "cell _original/cell_0125.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0125.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.754
+ },
+ {
+  "id": "galaxy/galaxy_0464.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0464.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.652
+ },
+ {
+  "id": "cell_new/wellcome_hwhqvbcz.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_hwhqvbcz.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.79
+ },
+ {
+  "id": "supplement/meso_node/583d3be2c4ee.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/583d3be2c4ee.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/iss038e023651",
+  "credit": "JSC"
+ },
+ {
+  "id": "river/river_0464.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0464.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.989
+ },
+ {
+  "id": "cell_new/wellcome_gy8x3mu9.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_gy8x3mu9.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.926
+ },
+ {
+  "id": "river/river_0094.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0094.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.976
+ },
+ {
+  "id": "cell_new/wellcome_zg92eeag.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_zg92eeag.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.586
+ },
+ {
+  "id": "river/river_0487.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0487.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.951
+ },
+ {
+  "id": "galaxy/galaxy_0264.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0264.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.792
+ },
+ {
+  "id": "cell _original/cell_0331.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0331.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.79
+ },
+ {
+  "id": "cell _original/cell_0346.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0346.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.693
+ },
+ {
+  "id": "galaxy/galaxy_0190.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0190.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.915
+ },
+ {
+  "id": "cell _original/cell_0172.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0172.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.816
+ },
+ {
+  "id": "river/river_0040.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0040.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.392
+ },
+ {
+  "id": "galaxy/galaxy_0270.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0270.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.663
+ },
+ {
+  "id": "river/river_0074.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0074.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.945
+ },
+ {
+  "id": "galaxy/galaxy_0390.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0390.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.56
+ },
+ {
+  "id": "cell _original/cell_0360.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0360.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.723
+ },
+ {
+  "id": "river/river_0007.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0007.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.413
+ },
+ {
+  "id": "river/river_0382.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0382.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.957
+ },
+ {
+  "id": "supplement/meso_node/a9a64c82b067.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/a9a64c82b067.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA19237",
+  "credit": "JPL"
+ },
+ {
+  "id": "supplement/meso_node/d806b00d611d.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/d806b00d611d.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_Dernekamp_--_2014_--_2691.jpg",
+  "credit": "Wikimedia Commons CC BY-SA 4.0"
+ },
+ {
+  "id": "cell_new/wellcome_dtx7sm8w.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_dtx7sm8w.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.872
+ },
+ {
+  "id": "galaxy/galaxy_0056.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0056.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.845
+ },
+ {
+  "id": "cell_new/wellcome_sjzepqta.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_sjzepqta.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.832
+ },
+ {
+  "id": "galaxy/galaxy_0224.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0224.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.774
+ },
+ {
+  "id": "river/river_0231.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0231.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.393
+ },
+ {
+  "id": "cell_new/wellcome_ckuerk9n.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ckuerk9n.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.859
+ },
+ {
+  "id": "cell_new/wellcome_tjenq4tp.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_tjenq4tp.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.82
+ },
+ {
+  "id": "supplement/macro_link/7960ebb5b5dd.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/7960ebb5b5dd.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e002173",
+  "credit": "GSFC"
+ },
+ {
+  "id": "galaxy/galaxy_0497.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0497.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.373
+ },
+ {
+  "id": "galaxy/galaxy_0432.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0432.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.369
+ },
+ {
+  "id": "cell _original/cell_0366.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0366.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.908
+ },
+ {
+  "id": "cell _original/cell_0426.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0426.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.804
+ },
+ {
+  "id": "supplement/macro_link/2067268e67dd.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/2067268e67dd.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001292",
+  "credit": "GSFC"
+ },
+ {
+  "id": "river/river_0009.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0009.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.383
+ },
+ {
+  "id": "cell_new/wellcome_zgg6ra8p.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_zgg6ra8p.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.804
+ },
+ {
+  "id": "cell _original/cell_0478.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0478.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.737
+ },
+ {
+  "id": "galaxy/galaxy_0338.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0338.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.323
+ },
+ {
+  "id": "cell_new/wellcome_yyfketsn.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_yyfketsn.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.858
+ },
+ {
+  "id": "river/river_0367.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0367.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.942
+ },
+ {
+  "id": "river/river_0218.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0218.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.948
+ },
+ {
+  "id": "cell _original/cell_0218.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0218.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.751
+ },
+ {
+  "id": "supplement/meso_node/cb7107984ed8.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/cb7107984ed8.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA26281",
+  "credit": "JPL"
+ },
+ {
+  "id": "galaxy/galaxy_0036.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0036.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.805
+ },
+ {
+  "id": "river/river_0220.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0220.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.956
+ },
+ {
+  "id": "cell _original/cell_0058.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0058.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.933
+ },
+ {
+  "id": "supplement/meso_node/9d88503a7378.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/9d88503a7378.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_-_Flickr_-_Simaron.jpg",
+  "credit": "Wikimedia Commons CC BY-SA 2.0"
+ },
+ {
+  "id": "cell _original/cell_0137.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0137.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.82
+ },
+ {
+  "id": "galaxy/galaxy_0346.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0346.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.873
+ },
+ {
+  "id": "cell_new/wellcome_nvr9btwj.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_nvr9btwj.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.863
+ },
+ {
+  "id": "cell_new/wellcome_j8dgppn9.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_j8dgppn9.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.789
+ },
+ {
+  "id": "river/river_0152.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0152.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.976
+ },
+ {
+  "id": "river/river_0342.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0342.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.663
+ },
+ {
+  "id": "river/river_0492.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0492.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.46
+ },
+ {
+  "id": "cell_new/wellcome_hbrx6hus.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_hbrx6hus.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.63
+ },
+ {
+  "id": "galaxy/galaxy_0356.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0356.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.395
+ },
+ {
+  "id": "cell_new/wellcome_v29k3xff.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_v29k3xff.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.655
+ },
+ {
+  "id": "galaxy/galaxy_0153.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0153.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.657
+ },
+ {
+  "id": "cell _original/cell_0013.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0013.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.793
+ },
+ {
+  "id": "cell_new/wellcome_h96tqka4.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_h96tqka4.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.853
+ },
+ {
+  "id": "river/river_0418.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0418.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.317
+ },
+ {
+  "id": "river/river_0338.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0338.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.502
+ },
+ {
+  "id": "galaxy/galaxy_0040.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0040.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.308
+ },
+ {
+  "id": "cell_new/wellcome_r7fz8n2f.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_r7fz8n2f.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.837
+ },
+ {
+  "id": "cell_new/wellcome_xx5j3m6g.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_xx5j3m6g.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.908
+ },
+ {
+  "id": "river/river_0160.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0160.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.36
+ },
+ {
+  "id": "supplement/meso_node/5aea39bba38a.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/5aea39bba38a.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_(2644204284).jpg",
+  "credit": "Wikimedia Commons CC BY-SA 2.0"
+ },
+ {
+  "id": "galaxy/galaxy_0246.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0246.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.785
+ },
+ {
+  "id": "river/river_0471.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0471.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.381
+ },
+ {
+  "id": "cell_new/wellcome_zyyj4frj.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_zyyj4frj.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.774
+ },
+ {
+  "id": "cell_new/wellcome_ajcemz93.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ajcemz93.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.793
+ },
+ {
+  "id": "galaxy/galaxy_0359.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0359.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.657
+ },
+ {
+  "id": "supplement/meso_node/0be412c51964.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/0be412c51964.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Starr-150324-0355-aerial_view-Kauai_(25146779332).jpg",
+  "credit": "Wikimedia Commons CC BY 3.0 us"
+ },
+ {
+  "id": "supplement/meso_node/14cde26cb782.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/14cde26cb782.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Madrid,_a%C3%A9reas_1988_02.jpg",
+  "credit": "Wikimedia Commons CC BY-SA 4.0"
+ },
+ {
+  "id": "supplement/meso_node/6d7cdd3059e3.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/6d7cdd3059e3.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000109",
+  "credit": "GSFC"
+ },
+ {
+  "id": "galaxy/galaxy_0237.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0237.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.463
+ },
+ {
+  "id": "river/river_0190.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0190.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.352
+ },
+ {
+  "id": "supplement/macro_link/2ef88033ac59.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/2ef88033ac59.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:M31-_NASA%27s_Chandra_Reveals_Origin_of_Key_Cosmic_Explosions_(2010-type1a_-_1680).jpg",
+  "credit": "Wikimedia Commons Public domain"
+ },
+ {
+  "id": "river/river_0455.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0455.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.337
+ },
+ {
+  "id": "galaxy/galaxy_0452.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0452.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.734
+ },
+ {
+  "id": "river/river_0312.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0312.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.958
+ },
+ {
+  "id": "cell _original/cell_0324.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0324.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.951
+ },
+ {
+  "id": "supplement/meso_node/507290e5304d.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/507290e5304d.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA22606",
+  "credit": "JPL"
+ },
+ {
+  "id": "river/river_0331.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0331.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.383
+ },
+ {
+  "id": "galaxy/galaxy_0436.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0436.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.324
+ },
+ {
+  "id": "river/river_0468.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0468.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.379
+ },
+ {
+  "id": "cell _original/cell_0266.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0266.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.662
+ },
+ {
+  "id": "river/river_0325.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0325.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.971
+ },
+ {
+  "id": "galaxy/galaxy_0418.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0418.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.883
+ },
+ {
+  "id": "supplement/meso_node/ecb63e4becc3.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/ecb63e4becc3.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA18507",
+  "credit": "JPL"
+ },
+ {
+  "id": "galaxy/galaxy_0207.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0207.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.295
+ },
+ {
+  "id": "river/river_0462.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0462.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.943
+ },
+ {
+  "id": "cell_new/wellcome_zzg9wrrx.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_zzg9wrrx.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.744
+ },
+ {
+  "id": "galaxy/galaxy_0261.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0261.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.667
+ },
+ {
+  "id": "cell_new/wellcome_spvnevw5.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_spvnevw5.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.618
+ },
+ {
+  "id": "cell_new/wellcome_f7c7c3xt.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_f7c7c3xt.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.739
+ },
+ {
+  "id": "galaxy/galaxy_0077.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0077.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.981
+ },
+ {
+  "id": "cell_new/wellcome_nueypq3r.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_nueypq3r.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.6
+ },
+ {
+  "id": "galaxy/galaxy_0013.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0013.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.303
+ },
+ {
+  "id": "galaxy/galaxy_0010.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0010.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.769
+ },
+ {
+  "id": "river/river_0369.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0369.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.968
+ },
+ {
+  "id": "galaxy/galaxy_0439.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0439.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.335
+ },
+ {
+  "id": "supplement/meso_node/e8c617a037ab.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/e8c617a037ab.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/ARC-1990-A90-3005",
+  "credit": "ARC"
+ },
+ {
+  "id": "supplement/meso_node/6f6e6f1a2173.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/6f6e6f1a2173.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA08457",
+  "credit": "JPL"
+ },
+ {
+  "id": "cell _original/cell_0064.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0064.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.892
+ },
+ {
+  "id": "cell _original/cell_0167.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0167.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.844
+ },
+ {
+  "id": "supplement/meso_node/9e343b1cadac.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/9e343b1cadac.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/STS099-749-063",
+  "credit": "JSC"
+ },
+ {
+  "id": "cell_new/wellcome_bnwx6h6f.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bnwx6h6f.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.66
+ },
+ {
+  "id": "galaxy/galaxy_0182.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0182.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.509
+ },
+ {
+  "id": "galaxy/galaxy_0167.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0167.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.925
+ },
+ {
+  "id": "galaxy/galaxy_0440.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0440.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.281
+ },
+ {
+  "id": "river/river_0098.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0098.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.864
+ },
+ {
+  "id": "galaxy/galaxy_0196.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0196.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.708
+ },
+ {
+  "id": "supplement/meso_node/d980fa574458.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/d980fa574458.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA26261",
+  "credit": "JPL"
+ },
+ {
+  "id": "supplement/meso_node/8c45c76bf651.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/8c45c76bf651.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/s66-44887",
+  "credit": "JSC"
+ },
+ {
+  "id": "river/river_0055.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0055.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.391
+ },
+ {
+  "id": "cell _original/cell_0476.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0476.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.75
+ },
+ {
+  "id": "river/river_0004.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0004.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.32
+ },
+ {
+  "id": "galaxy/galaxy_0189.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0189.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.492
+ },
+ {
+  "id": "cell_new/wellcome_y3gvetj4.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_y3gvetj4.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.902
+ },
+ {
+  "id": "cell_new/wellcome_bwhxpvt6.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bwhxpvt6.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.85
+ },
+ {
+  "id": "galaxy/galaxy_0248.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0248.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.582
+ },
+ {
+  "id": "cell_new/wellcome_f3pkzdhy.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_f3pkzdhy.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.702
+ },
+ {
+  "id": "river/river_0443.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0443.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.322
+ },
+ {
+  "id": "supplement/macro_link/e6df2393b2f1.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/e6df2393b2f1.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001708",
+  "credit": "GSFC"
+ },
+ {
+  "id": "river/river_0343.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0343.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.4
+ },
+ {
+  "id": "cell_new/wellcome_x866t4f4.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_x866t4f4.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.92
+ },
+ {
+  "id": "river/river_0230.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0230.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.317
+ },
+ {
+  "id": "galaxy/galaxy_0483.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0483.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.521
+ },
+ {
+  "id": "supplement/meso_node/c641c686e085.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/c641c686e085.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_twin_crater_lakes_Kyema_and_Kamweru_found_in_Rubirizi_district_Western_Uganda.jpg",
+  "credit": "Wikimedia Commons CC BY-SA 4.0"
+ },
+ {
+  "id": "river/river_0217.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0217.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.979
+ },
+ {
+  "id": "galaxy/galaxy_0288.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0288.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.969
+ },
+ {
+  "id": "river/river_0130.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0130.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.948
+ },
+ {
+  "id": "river/river_0301.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0301.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.331
+ },
+ {
+  "id": "galaxy/galaxy_0344.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0344.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.937
+ },
+ {
+  "id": "river/river_0204.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0204.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.965
+ },
+ {
+  "id": "cell _original/cell_0046.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0046.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.639
+ },
+ {
+  "id": "river/river_0241.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0241.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.548
+ },
+ {
+  "id": "galaxy/galaxy_0405.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0405.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.788
+ },
+ {
+  "id": "supplement/macro_link/6805d0847b4e.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/6805d0847b4e.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001876",
+  "credit": "GSFC"
+ },
+ {
+  "id": "cell _original/cell_0211.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0211.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.798
+ },
+ {
+  "id": "cell _original/cell_0384.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0384.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.581
+ },
+ {
+  "id": "galaxy/galaxy_0478.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0478.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.729
+ },
+ {
+  "id": "cell_new/wellcome_tnd3qbu8.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_tnd3qbu8.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.895
+ },
+ {
+  "id": "river/river_0415.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0415.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.375
+ },
+ {
+  "id": "river/river_0147.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0147.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.991
+ },
+ {
+  "id": "galaxy/galaxy_0019.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0019.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.51
+ },
+ {
+  "id": "cell _original/cell_0191.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0191.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.732
+ },
+ {
+  "id": "cell _original/cell_0350.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0350.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.743
+ },
+ {
+  "id": "galaxy/galaxy_0108.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0108.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.334
+ },
+ {
+  "id": "galaxy/galaxy_0018.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0018.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.343
+ },
+ {
+  "id": "river/river_0308.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0308.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.517
+ },
+ {
+  "id": "river/river_0392.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0392.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.966
+ },
+ {
+  "id": "cell _original/cell_0228.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0228.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.715
+ },
+ {
+  "id": "supplement/meso_node/f436295bda4c.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/f436295bda4c.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_Crater_Lake_(cropped).jpg",
+  "credit": "Wikimedia Commons Public domain"
+ },
+ {
+  "id": "supplement/meso_node/51c46f359c2d.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/51c46f359c2d.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA24172",
+  "credit": "JPL"
+ },
+ {
+  "id": "galaxy/galaxy_0471.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0471.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.372
+ },
+ {
+  "id": "river/river_0303.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0303.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.402
+ },
+ {
+  "id": "supplement/macro_link/847453db9354.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/847453db9354.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA20912",
+  "credit": "JPL"
+ },
+ {
+  "id": "supplement/macro_link/4491903b57ae.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/4491903b57ae.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000883",
+  "credit": "GSFC"
+ },
+ {
+  "id": "supplement/meso_node/01863afccb80.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/01863afccb80.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_from_plane_2015_-_Oregon.jpg",
+  "credit": "Wikimedia Commons CC BY-SA 4.0"
+ },
+ {
+  "id": "galaxy/galaxy_0116.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0116.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.604
+ },
+ {
+  "id": "cell_new/wellcome_c627k5nq.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_c627k5nq.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.807
+ },
+ {
+  "id": "supplement/meso_node/ae162bb6ee92.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/ae162bb6ee92.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA21518",
+  "credit": "JPL"
+ },
+ {
+  "id": "river/river_0223.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0223.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.425
+ },
+ {
+  "id": "river/river_0077.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0077.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.405
+ },
+ {
+  "id": "river/river_0346.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0346.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.39
+ },
+ {
+  "id": "cell_new/wellcome_etdfdukq.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_etdfdukq.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.747
+ },
+ {
+  "id": "river/river_0067.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0067.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.943
+ },
+ {
+  "id": "galaxy/galaxy_0489.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0489.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.768
+ },
+ {
+  "id": "supplement/meso_node/00c42de8dd1e.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/00c42de8dd1e.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_(20378675351).jpg",
+  "credit": "Wikimedia Commons CC BY-SA 2.0"
+ },
+ {
+  "id": "river/river_0207.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0207.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.95
+ },
+ {
+  "id": "cell_new/wellcome_jpv6x5pm.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_jpv6x5pm.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.75
+ },
+ {
+  "id": "river/river_0010.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0010.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.328
+ },
+ {
+  "id": "cell_new/wellcome_qmcvqp29.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_qmcvqp29.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.771
+ },
+ {
+  "id": "supplement/meso_node/ca0d55e9a958.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/ca0d55e9a958.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Datteln,_Ahsen,_Baggersee_--_2014_--_8900.jpg",
+  "credit": "Wikimedia Commons CC BY-SA 4.0"
+ },
+ {
+  "id": "cell _original/cell_0018.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0018.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.723
+ },
+ {
+  "id": "galaxy/galaxy_0241.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0241.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.428
+ },
+ {
+  "id": "cell_new/wellcome_hj8khw6j.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_hj8khw6j.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.597
+ },
+ {
+  "id": "river/river_0191.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0191.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.973
+ },
+ {
+  "id": "cell_new/wellcome_fq9m2fvj.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_fq9m2fvj.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.586
+ },
+ {
+  "id": "river/river_0243.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0243.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.956
+ },
+ {
+  "id": "galaxy/galaxy_0275.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0275.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.427
+ },
+ {
+  "id": "galaxy/galaxy_0391.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0391.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.695
+ },
+ {
+  "id": "supplement/meso_node/567fdbe57be4.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/567fdbe57be4.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_photo_of_Okama,_the_crater_lake_of_Mt._Za%C5%8D_in_1976.jpg",
+  "credit": "Wikimedia Commons Attribution"
+ },
+ {
+  "id": "cell _original/cell_0047.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0047.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.788
+ },
+ {
+  "id": "galaxy/galaxy_0360.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0360.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.747
+ },
+ {
+  "id": "cell _original/cell_0380.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0380.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.757
+ },
+ {
+  "id": "cell _original/cell_0016.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0016.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.779
+ },
+ {
+  "id": "cell _original/cell_0298.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0298.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.871
+ },
+ {
+  "id": "cell_new/wellcome_v5g4a247.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_v5g4a247.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.744
+ },
+ {
+  "id": "supplement/meso_node/8b5d395be40a.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/8b5d395be40a.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Concentric_Circle_Farmland_(50902375916).jpg",
+  "credit": "Wikimedia Commons CC BY-SA 2.0"
+ },
+ {
+  "id": "cell_new/wellcome_wh8jv5ff.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_wh8jv5ff.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.89
+ },
+ {
+  "id": "cell _original/cell_0258.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0258.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.615
+ },
+ {
+  "id": "cell _original/cell_0040.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0040.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.574
+ },
+ {
+  "id": "galaxy/galaxy_0092.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0092.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.752
+ },
+ {
+  "id": "cell _original/cell_0031.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0031.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.69
+ },
+ {
+  "id": "cell_new/wellcome_bm3esaej.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bm3esaej.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.881
+ },
+ {
+  "id": "cell_new/wellcome_rq2r97ra.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_rq2r97ra.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.888
+ },
+ {
+  "id": "cell _original/cell_0192.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0192.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.733
+ },
+ {
+  "id": "supplement/meso_node/239c90fc4516.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/239c90fc4516.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/0300007",
+  "credit": "MSFC"
+ },
+ {
+  "id": "supplement/meso_node/13112bf8296f.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/13112bf8296f.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_a_vegetated_coral_atoll,_Admiralty_Islands.jpg",
+  "credit": "Wikimedia Commons CC BY-SA 2.0"
+ },
+ {
+  "id": "cell_new/wellcome_w6kbhwxe.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_w6kbhwxe.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.751
+ },
+ {
+  "id": "cell_new/wellcome_htjcrrup.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_htjcrrup.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.742
+ },
+ {
+  "id": "galaxy/galaxy_0243.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0243.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.306
+ },
+ {
+  "id": "supplement/meso_node/65297683940e.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/65297683940e.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Kreisf%C3%B6rmige_Luzernefelder_Kalahari.jpg",
+  "credit": "Wikimedia Commons CC BY-SA 4.0"
+ },
+ {
+  "id": "river/river_0214.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0214.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.37
+ },
+ {
+  "id": "galaxy/galaxy_0031.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0031.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.743
+ },
+ {
+  "id": "supplement/macro_link/d9bf5649ed9e.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/d9bf5649ed9e.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000719",
+  "credit": "GSFC"
+ },
+ {
+  "id": "cell_new/wellcome_ks76etxh.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ks76etxh.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.599
+ },
+ {
+  "id": "galaxy/galaxy_0058.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0058.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.268
+ },
+ {
+  "id": "supplement/meso_node/a58e5290b2fa.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/a58e5290b2fa.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Dell_City,_Texas_(29994634276).jpg",
+  "credit": "Wikimedia Commons CC BY-SA 2.0"
+ },
+ {
+  "id": "cell_new/wellcome_kfk7hs8a.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_kfk7hs8a.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.831
+ },
+ {
+  "id": "river/river_0373.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0373.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.703
+ },
+ {
+  "id": "galaxy/galaxy_0396.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0396.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.855
+ },
+ {
+  "id": "supplement/macro_link/518499dc37a7.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/518499dc37a7.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001893",
+  "credit": "GSFC"
+ },
+ {
+  "id": "galaxy/galaxy_0082.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0082.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.737
+ },
+ {
+  "id": "cell_new/wellcome_heh3hngq.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_heh3hngq.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.899
+ },
+ {
+  "id": "cell _original/cell_0440.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0440.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.942
+ },
+ {
+  "id": "galaxy/galaxy_0400.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0400.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.311
+ },
+ {
+  "id": "supplement/macro_link/f22392034c9f.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/f22392034c9f.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA04922",
+  "credit": "JPL"
+ },
+ {
+  "id": "galaxy/galaxy_0424.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0424.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.486
+ },
+ {
+  "id": "supplement/meso_node/5d2e96b33e8f.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/5d2e96b33e8f.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Guriadhoo-2019-aerial-view-Luka-Peternel.jpg",
+  "credit": "Wikimedia Commons CC BY-SA 4.0"
+ },
+ {
+  "id": "galaxy/galaxy_0412.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0412.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.527
+ },
+ {
+  "id": "supplement/meso_node/8ba6ed529974.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/8ba6ed529974.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA25404",
+  "credit": "JPL"
+ },
+ {
+  "id": "supplement/meso_node/47594713a1f9.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/47594713a1f9.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/iss013e54243",
+  "credit": "JSC"
+ },
+ {
+  "id": "cell _original/cell_0496.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0496.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.762
+ },
+ {
+  "id": "supplement/meso_node/4dd912a5e4dc.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/4dd912a5e4dc.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000110",
+  "credit": "GSFC"
+ },
+ {
+  "id": "supplement/meso_node/7cdff6b808a2.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/7cdff6b808a2.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/iss042e007131",
+  "credit": "JSC"
+ },
+ {
+  "id": "cell _original/cell_0052.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0052.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.666
+ },
+ {
+  "id": "cell_new/wellcome_u6r4d94u.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_u6r4d94u.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.858
+ },
+ {
+  "id": "river/river_0087.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0087.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.323
+ },
+ {
+  "id": "cell _original/cell_0203.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0203.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.777
+ },
+ {
+  "id": "river/river_0238.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0238.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.97
+ },
+ {
+  "id": "cell _original/cell_0241.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0241.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.777
+ },
+ {
+  "id": "cell _original/cell_0335.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0335.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.727
+ },
+ {
+  "id": "galaxy/galaxy_0135.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0135.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.325
+ },
+ {
+  "id": "galaxy/galaxy_0163.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0163.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.754
+ },
+ {
+  "id": "river/river_0135.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0135.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.411
+ },
+ {
+  "id": "river/river_0161.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0161.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.954
+ },
+ {
+  "id": "supplement/meso_node/f92b685c8d81.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/f92b685c8d81.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Datteln,_Ahsen,_Baggersee_--_2014_--_8898.jpg",
+  "credit": "Wikimedia Commons CC BY-SA 4.0"
+ },
+ {
+  "id": "supplement/meso_node/9e3acf7f2c84.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/9e3acf7f2c84.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Crater_Lake_National_Park,_OR_2006_(6539569261).jpg",
+  "credit": "Wikimedia Commons CC BY-SA 2.0"
+ },
+ {
+  "id": "galaxy/galaxy_0463.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0463.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.52
+ },
+ {
+  "id": "supplement/macro_link/03d1aed64fcc.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/03d1aed64fcc.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/ARC-1983-AC83-0768-2",
+  "credit": "ARC"
+ },
+ {
+  "id": "river/river_0404.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0404.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.504
+ },
+ {
+  "id": "galaxy/galaxy_0080.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0080.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.314
+ },
+ {
+  "id": "river/river_0138.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0138.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.952
+ },
+ {
+  "id": "supplement/meso_node/496a88c6d31a.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/496a88c6d31a.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Datteln,_Ahsen,_Baggersee_--_2014_--_8899.jpg",
+  "credit": "Wikimedia Commons CC BY-SA 4.0"
+ },
+ {
+  "id": "supplement/macro_link/a374d727e9a7.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/a374d727e9a7.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA21073",
+  "credit": "JPL"
+ },
+ {
+  "id": "cell_new/wellcome_pfgepr8j.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_pfgepr8j.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.755
+ },
+ {
+  "id": "cell _original/cell_0087.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0087.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.752
+ },
+ {
+  "id": "cell _original/cell_0206.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0206.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.741
+ },
+ {
+  "id": "supplement/meso_node/37c6ceae739c.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/37c6ceae739c.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA25276",
+  "credit": "JPL"
+ },
+ {
+  "id": "galaxy/galaxy_0068.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0068.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.311
+ },
+ {
+  "id": "galaxy/galaxy_0067.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0067.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.35
+ },
+ {
+  "id": "supplement/meso_node/179a1b47de59.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/179a1b47de59.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA05334",
+  "credit": "JPL"
+ },
+ {
+  "id": "cell _original/cell_0498.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0498.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.838
+ },
+ {
+  "id": "galaxy/galaxy_0429.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0429.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.724
+ },
+ {
+  "id": "river/river_0252.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0252.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.952
+ },
+ {
+  "id": "cell _original/cell_0307.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0307.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.59
+ },
+ {
+  "id": "galaxy/galaxy_0242.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0242.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.284
+ },
+ {
+  "id": "cell_new/wellcome_wvg6xhax.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_wvg6xhax.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.671
+ },
+ {
+  "id": "cell_new/wellcome_j89dr4yg.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_j89dr4yg.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.837
+ },
+ {
+  "id": "supplement/macro_link/b66c0f616131.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/b66c0f616131.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000097",
+  "credit": "GSFC"
+ },
+ {
+  "id": "cell_new/wellcome_grvhjax2.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_grvhjax2.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.805
+ },
+ {
+  "id": "cell_new/wellcome_jxp92242.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_jxp92242.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.728
+ },
+ {
+  "id": "galaxy/galaxy_0378.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0378.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.92
+ },
+ {
+  "id": "river/river_0001.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0001.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.432
+ },
+ {
+  "id": "river/river_0250.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0250.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.422
+ },
+ {
+  "id": "river/river_0411.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0411.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.969
+ },
+ {
+  "id": "galaxy/galaxy_0301.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0301.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.817
+ },
+ {
+  "id": "galaxy/galaxy_0470.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0470.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.272
+ },
+ {
+  "id": "cell_new/wellcome_ab5yty56.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ab5yty56.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.744
+ },
+ {
+  "id": "cell_new/wellcome_f2gnhktn.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_f2gnhktn.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.69
+ },
+ {
+  "id": "cell _original/cell_0020.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0020.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.598
+ },
+ {
+  "id": "supplement/meso_node/c1f5e1c16a7a.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/c1f5e1c16a7a.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Bill_Harrop%27s_Balloon_Safaris,_Hartbeespoort,_North_West,_South_Africa_(20345628800).jpg",
+  "credit": "Wikimedia Commons CC BY 2.0"
+ },
+ {
+  "id": "river/river_0024.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0024.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.956
+ },
+ {
+  "id": "cell _original/cell_0139.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0139.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.751
+ },
+ {
+  "id": "galaxy/galaxy_0140.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0140.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.764
+ },
+ {
+  "id": "galaxy/galaxy_0106.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0106.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.669
+ },
+ {
+  "id": "cell_new/wellcome_ycxway26.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ycxway26.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.851
+ },
+ {
+  "id": "supplement/meso_node/629bc9ab97ed.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/629bc9ab97ed.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_Midway_Atoll_on_24_November_1941_(80-G-451086).jpg",
+  "credit": "Wikimedia Commons Public domain"
+ },
+ {
+  "id": "galaxy/galaxy_0331.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0331.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.849
+ },
+ {
+  "id": "river/river_0127.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0127.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.49
+ },
+ {
+  "id": "cell _original/cell_0226.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0226.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.797
+ },
+ {
+  "id": "river/river_0478.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0478.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.374
+ },
+ {
+  "id": "cell_new/wellcome_w4prugwp.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_w4prugwp.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.694
+ },
+ {
+  "id": "river/river_0450.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0450.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.446
+ },
+ {
+  "id": "cell_new/wellcome_xkrqjbvv.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_xkrqjbvv.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.85
+ },
+ {
+  "id": "river/river_0278.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0278.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.975
+ },
+ {
+  "id": "river/river_0159.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0159.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.981
+ },
+ {
+  "id": "cell_new/wellcome_regnnngx.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_regnnngx.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.814
+ },
+ {
+  "id": "galaxy/galaxy_0034.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0034.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.686
+ },
+ {
+  "id": "cell _original/cell_0101.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0101.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.734
+ },
+ {
+  "id": "supplement/meso_node/f796559400aa.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/f796559400aa.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Halemaumau_crater_lake_on_August_6,_2020.jpg",
+  "credit": "Wikimedia Commons Public domain"
+ },
+ {
+  "id": "cell_new/wellcome_mhm7whv2.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_mhm7whv2.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.775
+ },
+ {
+  "id": "river/river_0284.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0284.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.35
+ },
+ {
+  "id": "supplement/macro_link/f0229caa0464.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/f0229caa0464.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA17556",
+  "credit": "JPL"
+ },
+ {
+  "id": "galaxy/galaxy_0052.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0052.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.731
+ },
+ {
+  "id": "cell_new/wellcome_zvd5uj97.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_zvd5uj97.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.613
+ },
+ {
+  "id": "supplement/meso_node/4c7bbf4943d0.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/4c7bbf4943d0.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/iss072e094988",
+  "credit": "JSC"
+ },
+ {
+  "id": "galaxy/galaxy_0008.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0008.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.66
+ },
+ {
+  "id": "river/river_0155.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0155.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.958
+ },
+ {
+  "id": "river/river_0293.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0293.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.969
+ },
+ {
+  "id": "river/river_0113.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0113.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.94
+ },
+ {
+  "id": "cell_new/wellcome_tsmjjbak.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_tsmjjbak.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.831
+ },
+ {
+  "id": "river/river_0166.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0166.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.376
+ },
+ {
+  "id": "galaxy/galaxy_0244.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0244.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": 0.606
+ },
+ {
+  "id": "cell_new/wellcome_vzb5cb4y.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_vzb5cb4y.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.894
+ },
+ {
+  "id": "supplement/macro_link/0e90cd9dea90.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/0e90cd9dea90.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA13168",
+  "credit": "JPL"
+ },
+ {
+  "id": "river/river_0279.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0279.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.388
+ },
+ {
+  "id": "supplement/macro_link/e67e6d3e7c42.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/e67e6d3e7c42.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001618",
+  "credit": "GSFC"
+ },
+ {
+  "id": "supplement/macro_link/ce15ba49ac8c.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/ce15ba49ac8c.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA23127",
+  "credit": "JPL"
+ },
+ {
+  "id": "river/river_0200.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0200.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.961
+ },
+ {
+  "id": "cell_new/wellcome_z5dkfvzt.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_z5dkfvzt.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.816
+ },
+ {
+  "id": "cell _original/cell_0237.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0237.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.942
+ },
+ {
+  "id": "river/river_0488.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0488.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.509
+ },
+ {
+  "id": "river/river_0196.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0196.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.397
+ },
+ {
+  "id": "river/river_0134.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0134.jpg",
+  "scale": "meso",
+  "prior": "link",
+  "prior_p": 0.954
+ },
+ {
+  "id": "galaxy/galaxy_0057.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0057.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.912
+ },
+ {
+  "id": "cell_new/wellcome_evskk7ee.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_evskk7ee.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.799
+ },
+ {
+  "id": "cell _original/cell_0319.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0319.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.721
+ },
+ {
+  "id": "cell _original/cell_0289.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0289.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.876
+ },
+ {
+  "id": "river/river_0154.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0154.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.345
+ },
+ {
+  "id": "river/river_0066.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0066.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.316
+ },
+ {
+  "id": "cell_new/wellcome_grtn9kfm.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_grtn9kfm.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.97
+ },
+ {
+  "id": "supplement/meso_node/04138cfe95c6.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/meso_node/04138cfe95c6.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": null,
+  "source": "wiki",
+  "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Midway_Atoll_in_1953.jpg",
+  "credit": "Wikimedia Commons Public domain"
+ },
+ {
+  "id": "galaxy/galaxy_0422.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0422.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.657
+ },
+ {
+  "id": "supplement/macro_link/6a4c0fc99a7c.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/6a4c0fc99a7c.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/PIA04923",
+  "credit": "JPL"
+ },
+ {
+  "id": "supplement/macro_link/865645d1728b.jpg",
+  "path": "/Users/wxz/code/course/qa/final/data/semantic/supplement/macro_link/865645d1728b.jpg",
+  "scale": "macro",
+  "prior": "link",
+  "prior_p": null,
+  "source": "nasa",
+  "page": "https://images.nasa.gov/details/0700064",
+  "credit": "MSFC"
+ },
+ {
+  "id": "cell _original/cell_0271.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0271.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.798
+ },
+ {
+  "id": "galaxy/galaxy_0100.jpg",
+  "path": "/Users/wxz/Downloads/topography/galaxy/galaxy_0100.jpg",
+  "scale": "macro",
+  "prior": "node",
+  "prior_p": 0.85
+ },
+ {
+  "id": "cell_new/wellcome_ge8q29xn.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ge8q29xn.jpg",
+  "scale": "micro",
+  "prior": "link",
+  "prior_p": 0.682
+ },
+ {
+  "id": "river/river_0268.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0268.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.911
+ },
+ {
+  "id": "cell _original/cell_0248.jpg",
+  "path": "/Users/wxz/Downloads/topography/cell _original/cell_0248.jpg",
+  "scale": "micro",
+  "prior": "node",
+  "prior_p": 0.871
+ },
+ {
+  "id": "river/river_0348.jpg",
+  "path": "/Users/wxz/Downloads/topography/river/river_0348.jpg",
+  "scale": "meso",
+  "prior": "node",
+  "prior_p": 0.324
+ }
+]

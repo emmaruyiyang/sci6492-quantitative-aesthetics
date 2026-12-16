@@ -17,7 +17,7 @@
 
 import { hashStr, mulberry32, gaussian, makeNoise1D } from './rng.js';
 import { fields, sampleField, sampleColor, galaxyLocal, densityAt, galaxyUV } from './fields.js';
-import { cellTileCount, cellTileMeans } from './cells.js';
+import { cellTileCount, cellTileMeans, cellRoles } from './cells.js';
 // The river's brush is a baked cell chunk, so this level has to know how
 // many variants the atlas holds. Impostor.js imports nothing from here.
 import { VARIANTS as PATCH_VARIANTS } from './impostor.js';
@@ -708,7 +708,7 @@ function buildRiverPatches(i) {
     pos[k * 3 + 2] = (origins[j * 3 + 2] - oz) / RIVER_UNIT;
     size[k] = sz;
     const h = (i * 2654435761 ^ (j + 1) * 40503) >>> 0;
-    const v = h % PATCH_VARIANTS;
+    const v = cellChunkVariant(i, j, h);
     // v * 8 + orient, at most 95: exact in float32, same packing the
     // impostor layer uses for its own variant/orient pair.
     aux[k] = v * 8 + ((h >>> 7) % 8);
@@ -731,7 +731,7 @@ function buildRiver(i) {
   // river's warmth correlated -0.90 with the galaxy's.
   const hueShift = -(nodeWarmth(i) - 0.5) * 2 * RIVER_HUE_SWING;
   const spColor = sp.color.map((c) => hueRotateRGB(c, hueShift));
-  const pal = RIVER_CELLS ? cellPalette(i) : null;
+  const pal = RIVER_CELLS ? cellPalette(i, rolesOn() ? ROLE_LINK : ROLE_ANY) : null;
   const rnd = mulberry32(hashStr('river-fill:' + i));
   const others = nodeHalfEdges(i);
 
@@ -889,11 +889,103 @@ export function getCellOrigins(nodeId) {
   for (let k = 0; k < list.length; k++) {
     origins[k * 3] = list[k][0]; origins[k * 3 + 1] = list[k][1]; origins[k * 3 + 2] = list[k][2];
   }
-  got = { origins, count: list.length };
+  got = { origins, count: list.length, role: stationRoles(nodeId, origins, list.length) };
   cellOriginCache.set(nodeId, got);
   // each entry is now up to ~1200 stations, so the cache has to be smaller
   if (cellOriginCache.size > 48) cellOriginCache.delete(cellOriginCache.keys().next().value);
   return got;
+}
+
+/* ------------------------------------------------------------------ */
+/* Roles: the node/link classifier's bias, made spatial                */
+/* ------------------------------------------------------------------ */
+//
+// cells.json may carry roles[] (WORLDS.md): the classifier's reading of each
+// fragment as a NODE of a network or a LINK of one. The piece uses that
+// reading literally. Along the flow the river is woven out of LINK
+// fragments; where channels meet - a confluence, or the outlet a basin
+// drains to - the tissue is NODE fragments.
+//
+// It has to be decided per cell-chunk STATION, not per scale: since P8 a
+// river mark is the baked picture of the very cell chunk that replaces it
+// (the hand-off is an identity), so whatever tissue the cell level grows at
+// a station is what the river level shows there. A station is a node
+// station if it lies inside its node's hub zone and the node is a hub.
+//
+// Without roles every station is ROLE_ANY and nothing below changes V8.
+export const ROLE_ANY = 0;
+export const ROLE_NODE = 1;
+export const ROLE_LINK = 2;
+// A role subset smaller than this is too few photographs for a tissue to
+// have a hue window in; fall back to the whole atlas for that role.
+const ROLE_MIN_TILES = 12;
+// Hub zone radius, in absolute units: a few chunk spans, growing with the
+// channel so a trunk confluence reads as a pool and not as a dot.
+const HUB_R0 = 2.6;
+const HUB_K = 2.2;
+
+export function rolesOn() { return !!cellRoles(); }
+
+let roleSets = null;
+export function roleTiles(role) {
+  if (!roleSets) {
+    const n = Math.max(1, cellTileCount());
+    const all = [];
+    for (let i = 0; i < n; i++) all.push(i);
+    const R = cellRoles();
+    const node = [], link = [];
+    if (R) for (let i = 0; i < n; i++) (R.isLink[i] ? link : node).push(i);
+    roleSets = {
+      [ROLE_ANY]: all,
+      [ROLE_NODE]: node.length >= ROLE_MIN_TILES ? node : all,
+      [ROLE_LINK]: link.length >= ROLE_MIN_TILES ? link : all,
+    };
+    if (R && (node.length < ROLE_MIN_TILES || link.length < ROLE_MIN_TILES)) {
+      console.warn(`[roles] ${node.length} node / ${link.length} link tiles; ` +
+                   `a subset under ${ROLE_MIN_TILES} falls back to all tiles`);
+    }
+  }
+  return roleSets[role] || roleSets[ROLE_ANY];
+}
+
+export function isHubNode(i) {
+  const g = getRiverGraph();
+  return g.children[i].length >= 2 || g.parent[i] < 0;
+}
+
+function stationRoles(nodeId, origins, count) {
+  if (!rolesOn()) return null;
+  const g = getRiverGraph();
+  const out = new Uint8Array(count).fill(ROLE_LINK);
+  if (!isHubNode(nodeId)) return out;
+  const x = g.pos[nodeId * 3], y = g.pos[nodeId * 3 + 1];
+  const r = HUB_R0 + HUB_K * g.hw[nodeId];
+  const r2 = r * r;
+  for (let k = 0; k < count; k++) {
+    const dx = origins[k * 3] - x, dy = origins[k * 3 + 1] - y;
+    if (dx * dx + dy * dy < r2) out[k] = ROLE_NODE;
+  }
+  return out;
+}
+
+export function stationRole(node, j) {
+  if (!rolesOn() || node >= VARIANT_NODE) return ROLE_ANY;
+  const { role } = getCellOrigins(node);
+  return role && j >= 0 && j < role.length ? role[j] : ROLE_ANY;
+}
+
+// The 12 baked stand-ins split by role: even = node tissue, odd = link.
+export function variantRole(v) {
+  if (!rolesOn()) return ROLE_ANY;
+  return (v & 1) ? ROLE_LINK : ROLE_NODE;
+}
+
+// Which stand-in a cell chunk gets. cascade.js (impostors) and the river's
+// patches MUST agree on this, or the hand-off stops being an identity.
+export function cellChunkVariant(node, j, h) {
+  if (!rolesOn()) return h % PATCH_VARIANTS;
+  const half = PATCH_VARIANTS >> 1;
+  return ((h % half) << 1) | (stationRole(node, j) === ROLE_LINK ? 1 : 0);
 }
 
 /* ------------------------------------------------------------------ */
@@ -913,31 +1005,44 @@ const PALETTE = 6;
 // grey, so EVERY tissue averaged to the same grey and the whole cell level
 // read as colourless haze wherever chunks overlapped. A tissue is one kind
 // of cell, so a palette is a window on the hue circle, not a lottery.
-let hueOrder = null;
-function tilesByHue() {
-  if (hueOrder) return hueOrder;
+//
+// Since the worlds (WORLDS.md) a tissue is also a ROLE. The classifier has
+// read every tile as a NODE of a network or a LINK of one; the hue logic
+// below is unchanged, it just runs inside the subset of tiles that share the
+// tissue's role (see ROLE_* below). With no roles in cells.json the subset
+// is the whole atlas and every number here is V8's.
+const hueOrders = new Map();
+function tilesByHue(role = ROLE_ANY) {
+  let got = hueOrders.get(role);
+  if (got) return got;
   const M = cellTileMeans();
-  const n = M ? M.length : 1;
-  const idx = [];
-  for (let i = 0; i < n; i++) idx.push(i);
-  let hue = new Array(n).fill(0);
+  const idx = roleTiles(role).slice();
+  let hue = new Array(M ? M.length : 1).fill(0);
   if (M) {
     hue = M.map(([r, g, b]) =>
       Math.atan2(Math.sqrt(3) * (g - b), 2 * r - g - b));
     idx.sort((a, b) => hue[a] - hue[b]);
   }
-  hueOrder = { order: idx, hue };
-  return hueOrder;
+  got = { order: idx, hue };
+  hueOrders.set(role, got);
+  return got;
 }
 
-const HUE_WINDOW = 15;        // tiles, out of 100, that count as "same tissue"
-const HUE_JITTER = 6;         // how far a tissue may drift off the galaxy's hue
+// V8 used a window of 15 tiles and a jitter of 6 out of an atlas of 100.
+// Kept as FRACTIONS of whatever the palette is drawn from, so a 144-tile
+// atlas, or a 60-tile link subset of one, is the same width on the hue
+// circle - and 100 tiles still gives exactly 15 and 6.
+const HUE_WINDOW_FRAC = 0.15;   // share of the tiles that count as "same tissue"
+const HUE_JITTER_FRAC = 0.06;   // how far a tissue may drift off the galaxy's hue
 const paletteCache = new Map();
-export function cellPalette(node) {
-  let p = paletteCache.get(node);
+export function cellPalette(node, role = ROLE_ANY) {
+  const key = node * 4 + role;
+  let p = paletteCache.get(key);
   if (p) return p;
-  const { order, hue } = tilesByHue();
+  const { order, hue } = tilesByHue(role);
   const TILES = order.length;
+  const HUE_WINDOW = Math.max(3, Math.round(HUE_WINDOW_FRAC * TILES));
+  const HUE_JITTER = Math.round(HUE_JITTER_FRAC * TILES);
   const prnd = mulberry32(hashStr('tissue:' + node));
 
   // WHICH window is no longer a lottery either: it is where this place sits
@@ -961,7 +1066,7 @@ export function cellPalette(node) {
     seen.add(t);
     p.push(t);
   }
-  paletteCache.set(node, p);
+  paletteCache.set(key, p);
   if (paletteCache.size > 4096) paletteCache.delete(paletteCache.keys().next().value);
   return p;
 }
@@ -972,16 +1077,21 @@ export function cellPalette(node) {
 // go the same average beige, and a node's colour would pop into existence as
 // you zoomed in. The sprite carries paletteMean(node)/paletteMean(variant)
 // as a tint instead, which costs three floats and makes the two paths agree.
-let atlasMean = null;
-export function paletteMean(node) {
+// With roles, the strangers come out of the role's subset, so "the whole
+// atlas" here means the whole subset.
+const subsetMeans = new Map();
+export function paletteMean(node, role = ROLE_ANY) {
   const M = cellTileMeans();
   if (!M) return [1, 1, 1];
+  let atlasMean = subsetMeans.get(role);
   if (!atlasMean) {
+    const sub = roleTiles(role);
     atlasMean = [0, 0, 0];
-    for (const m of M) { atlasMean[0] += m[0]; atlasMean[1] += m[1]; atlasMean[2] += m[2]; }
-    for (let k = 0; k < 3; k++) atlasMean[k] /= M.length;
+    for (const t of sub) { atlasMean[0] += M[t][0]; atlasMean[1] += M[t][1]; atlasMean[2] += M[t][2]; }
+    for (let k = 0; k < 3; k++) atlasMean[k] /= sub.length;
+    subsetMeans.set(role, atlasMean);
   }
-  const pal = cellPalette(node);
+  const pal = cellPalette(node, role);
   const out = [0, 0, 0];
   for (const t of pal) { out[0] += M[t][0]; out[1] += M[t][1]; out[2] += M[t][2]; }
   // 85% of the cells come from the palette, 15% from anywhere in the atlas
@@ -1000,7 +1110,10 @@ export function cellImpostorTint(node, v) {
   const k = node * 64 + v;
   let t = tintCache.get(k);
   if (t) return t;
-  const a = paletteMean(node), b = paletteMean(VARIANT_NODE + v);
+  // A stand-in is only ever chosen from the variants of its own role (see
+  // cellChunkVariant), so the role is the variant's.
+  const role = variantRole(v);
+  const a = paletteMean(node, role), b = paletteMean(VARIANT_NODE + v, role);
   t = [
     Math.min(2.6, Math.max(0.35, a[0] / Math.max(b[0], 1e-3))),
     Math.min(2.6, Math.max(0.35, a[1] / Math.max(b[1], 1e-3))),
@@ -1010,7 +1123,7 @@ export function cellImpostorTint(node, v) {
   return t;
 }
 
-function buildCell(node, id) {
+function buildCell(node, id, role = ROLE_ANY) {
   const rnd = mulberry32(hashStr('cell:' + node + ':' + id));
   const n = N_CELL_POINTS;
   const pos = new Float32Array(n * 3);
@@ -1018,7 +1131,8 @@ function buildCell(node, id) {
   const color = new Float32Array(n * 3);
   const aux = new Float32Array(n);
   const TILES = Math.max(1, cellTileCount());
-  const palette = cellPalette(node);
+  const palette = cellPalette(node, role);
+  const strangers = role === ROLE_ANY ? null : roleTiles(role);
 
   const G = 44;
   const grid = new Float32Array(G * G).fill(-1);
@@ -1070,7 +1184,8 @@ function buildCell(node, id) {
     // never just four stamps
     const tile = rnd() < 0.85
       ? palette[(rnd() * PALETTE) | 0]
-      : Math.min(TILES - 1, (rnd() * TILES) | 0);
+      : strangers ? strangers[Math.min(strangers.length - 1, (rnd() * strangers.length) | 0)]
+                  : Math.min(TILES - 1, (rnd() * TILES) | 0);
     const orient = (rnd() * 8) | 0;
     aux[i] = tile * 8 + orient;
     i++;
@@ -1134,7 +1249,7 @@ export function chunkKey(level, a, b) {
 export function buildChunk(level, a, b) {
   if (level === 2) return buildGalaxy();
   if (level === 1) return buildRiver(a);
-  return buildCell(a, b);
+  return buildCell(a, b, stationRole(a, b));
 }
 
 // Representative chunks for the impostor atlas. Fixed seeds, so the bake is
@@ -1273,7 +1388,7 @@ export function variantData(level, v, count) {
                        Math.floor((v + 0.5) / count * order.length));
     return buildRiver(order[k]);
   }
-  return buildCell(VARIANT_NODE + v, 0);
+  return buildCell(VARIANT_NODE + v, 0, variantRole(v));
 }
 
 export function probeAnchor() {

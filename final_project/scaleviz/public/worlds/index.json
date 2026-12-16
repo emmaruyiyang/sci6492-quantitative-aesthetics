@@ -1,0 +1,29 @@
+{
+ "schema": "qa-final.worlds/1",
+ "worlds": [
+  {
+   "id": "default",
+   "label": "Default (V8)",
+   "member": null,
+   "blurb": "The original V8 assets; no model choices."
+  },
+  {
+   "id": "xiaozao",
+   "label": "Xiaozao's world",
+   "member": "Xiaozao",
+   "blurb": "Xiaozao's taste model favours saturated red and orange fluorescence with ragged, irregular outlines, and turns away from grey electron and phase-contrast images."
+  },
+  {
+   "id": "hongyuyue",
+   "label": "Hongyu's world",
+   "member": "Hongyu",
+   "blurb": "Hongyu's taste model favours soft, glowing, saturated round cells, and dislikes textured grey sections - it is the taste that pulls hardest against the river's link tiles."
+  },
+  {
+   "id": "ruyi",
+   "label": "Ruyi's world",
+   "member": "Ruyi",
+   "blurb": "Ruyi's taste model favours smooth, solid, simple single bodies - even grey ones - and turns away from busy, striped tissue sections; her galaxy is chosen straight from her own answers, because no feature model could learn that taste."
+  }
+ ]
+}

@@ -1,0 +1,674 @@
+{
+ "xiaozao": {
+  "member": "Xiaozao",
+  "chosen": "river_0290.jpg",
+  "source_path": "/Users/wxz/Downloads/topography/river/river_0290.jpg",
+  "taste": 1.262,
+  "runners_up": [
+   "river_0211.jpg",
+   "river_0439.jpg",
+   "river_0153.jpg",
+   "river_0093.jpg"
+  ],
+  "ranking": [
+   {
+    "id": "river_0290.jpg",
+    "taste": 1.262
+   },
+   {
+    "id": "river_0211.jpg",
+    "taste": 1.244
+   },
+   {
+    "id": "river_0439.jpg",
+    "taste": 1.237
+   },
+   {
+    "id": "river_0153.jpg",
+    "taste": 1.208
+   },
+   {
+    "id": "river_0093.jpg",
+    "taste": 1.154
+   },
+   {
+    "id": "river_0063.jpg",
+    "taste": 1.146
+   },
+   {
+    "id": "river_0075.jpg",
+    "taste": 1.068
+   },
+   {
+    "id": "river_0269.jpg",
+    "taste": 1.041
+   },
+   {
+    "id": "river_0429.jpg",
+    "taste": 0.978
+   },
+   {
+    "id": "river_0094.jpg",
+    "taste": 0.971
+   },
+   {
+    "id": "river_0346.jpg",
+    "taste": 0.968
+   },
+   {
+    "id": "river_0003.jpg",
+    "taste": 0.939
+   },
+   {
+    "id": "river_0088.jpg",
+    "taste": 0.932
+   },
+   {
+    "id": "river_0244.jpg",
+    "taste": 0.902
+   },
+   {
+    "id": "river_0090.jpg",
+    "taste": 0.895
+   },
+   {
+    "id": "river_0245.jpg",
+    "taste": 0.792
+   },
+   {
+    "id": "river_0425.jpg",
+    "taste": 0.704
+   },
+   {
+    "id": "river_0394.jpg",
+    "taste": 0.702
+   },
+   {
+    "id": "river_0438.jpg",
+    "taste": 0.627
+   },
+   {
+    "id": "river_0295.jpg",
+    "taste": 0.543
+   },
+   {
+    "id": "river_0494.jpg",
+    "taste": 0.515
+   },
+   {
+    "id": "river_0005.jpg",
+    "taste": 0.456
+   },
+   {
+    "id": "river_0032.jpg",
+    "taste": 0.33
+   },
+   {
+    "id": "river_0276.jpg",
+    "taste": 0.208
+   },
+   {
+    "id": "river_0491.jpg",
+    "taste": 0.075
+   },
+   {
+    "id": "river_0301.jpg",
+    "taste": 0.05
+   },
+   {
+    "id": "river_0277.jpg",
+    "taste": -0.009
+   },
+   {
+    "id": "river_0225.jpg",
+    "taste": -0.015
+   },
+   {
+    "id": "river_0084.jpg",
+    "taste": -0.069
+   },
+   {
+    "id": "river_0080.jpg",
+    "taste": -0.137
+   },
+   {
+    "id": "river_0411.jpg",
+    "taste": -0.179
+   },
+   {
+    "id": "river_0315.jpg",
+    "taste": -0.199
+   },
+   {
+    "id": "river_0465.jpg",
+    "taste": -0.449
+   },
+   {
+    "id": "river_0037.jpg",
+    "taste": -0.726
+   },
+   {
+    "id": "river_0357.jpg",
+    "taste": -0.806
+   },
+   {
+    "id": "river_0316.jpg",
+    "taste": -1.084
+   },
+   {
+    "id": "river_0240.jpg",
+    "taste": -1.185
+   },
+   {
+    "id": "river_0017.jpg",
+    "taste": -1.216
+   },
+   {
+    "id": "river_0002.jpg",
+    "taste": -1.217
+   },
+   {
+    "id": "river_0306.jpg",
+    "taste": -1.328
+   },
+   {
+    "id": "river_0097.jpg",
+    "taste": -1.419
+   },
+   {
+    "id": "river_0195.jpg",
+    "taste": -1.427
+   },
+   {
+    "id": "river_0115.jpg",
+    "taste": -1.444
+   },
+   {
+    "id": "river_0401.jpg",
+    "taste": -1.505
+   },
+   {
+    "id": "river_0431.jpg",
+    "taste": -1.554
+   },
+   {
+    "id": "river_0247.jpg",
+    "taste": -1.557
+   },
+   {
+    "id": "river_0081.jpg",
+    "taste": -1.664
+   },
+   {
+    "id": "river_0355.jpg",
+    "taste": -1.754
+   }
+  ],
+  "model": {
+   "variant": "ensemble",
+   "cv_agreement": 0.8188093645484951,
+   "self_consistency": 0.75,
+   "ceiling": 0.8535533905932737,
+   "pairs": 120
+  },
+  "node_link_grid": {
+   "windows": 187,
+   "link_share": 0.9625668449197861,
+   "mean_p_link": 0.7824662009872152
+  }
+ },
+ "hongyuyue": {
+  "member": "Hongyu",
+  "chosen": "river_0269.jpg",
+  "source_path": "/Users/wxz/Downloads/topography/river/river_0269.jpg",
+  "taste": 1.633,
+  "runners_up": [
+   "river_0093.jpg",
+   "river_0032.jpg",
+   "river_0439.jpg",
+   "river_0003.jpg"
+  ],
+  "ranking": [
+   {
+    "id": "river_0269.jpg",
+    "taste": 1.633
+   },
+   {
+    "id": "river_0093.jpg",
+    "taste": 1.534
+   },
+   {
+    "id": "river_0032.jpg",
+    "taste": 1.47
+   },
+   {
+    "id": "river_0439.jpg",
+    "taste": 1.378
+   },
+   {
+    "id": "river_0003.jpg",
+    "taste": 1.323
+   },
+   {
+    "id": "river_0290.jpg",
+    "taste": 1.288
+   },
+   {
+    "id": "river_0075.jpg",
+    "taste": 1.219
+   },
+   {
+    "id": "river_0153.jpg",
+    "taste": 1.192
+   },
+   {
+    "id": "river_0090.jpg",
+    "taste": 1.153
+   },
+   {
+    "id": "river_0429.jpg",
+    "taste": 1.149
+   },
+   {
+    "id": "river_0063.jpg",
+    "taste": 1.133
+   },
+   {
+    "id": "river_0394.jpg",
+    "taste": 1.095
+   },
+   {
+    "id": "river_0005.jpg",
+    "taste": 0.912
+   },
+   {
+    "id": "river_0088.jpg",
+    "taste": 0.856
+   },
+   {
+    "id": "river_0094.jpg",
+    "taste": 0.814
+   },
+   {
+    "id": "river_0245.jpg",
+    "taste": 0.707
+   },
+   {
+    "id": "river_0425.jpg",
+    "taste": 0.581
+   },
+   {
+    "id": "river_0346.jpg",
+    "taste": 0.497
+   },
+   {
+    "id": "river_0295.jpg",
+    "taste": 0.472
+   },
+   {
+    "id": "river_0277.jpg",
+    "taste": 0.38
+   },
+   {
+    "id": "river_0244.jpg",
+    "taste": 0.299
+   },
+   {
+    "id": "river_0080.jpg",
+    "taste": 0.264
+   },
+   {
+    "id": "river_0494.jpg",
+    "taste": 0.104
+   },
+   {
+    "id": "river_0211.jpg",
+    "taste": 0.102
+   },
+   {
+    "id": "river_0276.jpg",
+    "taste": -0.12
+   },
+   {
+    "id": "river_0301.jpg",
+    "taste": -0.142
+   },
+   {
+    "id": "river_0084.jpg",
+    "taste": -0.157
+   },
+   {
+    "id": "river_0316.jpg",
+    "taste": -0.366
+   },
+   {
+    "id": "river_0438.jpg",
+    "taste": -0.513
+   },
+   {
+    "id": "river_0315.jpg",
+    "taste": -0.552
+   },
+   {
+    "id": "river_0097.jpg",
+    "taste": -0.572
+   },
+   {
+    "id": "river_0225.jpg",
+    "taste": -0.592
+   },
+   {
+    "id": "river_0465.jpg",
+    "taste": -0.826
+   },
+   {
+    "id": "river_0401.jpg",
+    "taste": -0.894
+   },
+   {
+    "id": "river_0431.jpg",
+    "taste": -0.943
+   },
+   {
+    "id": "river_0411.jpg",
+    "taste": -0.996
+   },
+   {
+    "id": "river_0115.jpg",
+    "taste": -1.009
+   },
+   {
+    "id": "river_0195.jpg",
+    "taste": -1.016
+   },
+   {
+    "id": "river_0357.jpg",
+    "taste": -1.104
+   },
+   {
+    "id": "river_0355.jpg",
+    "taste": -1.154
+   },
+   {
+    "id": "river_0017.jpg",
+    "taste": -1.17
+   },
+   {
+    "id": "river_0491.jpg",
+    "taste": -1.224
+   },
+   {
+    "id": "river_0037.jpg",
+    "taste": -1.24
+   },
+   {
+    "id": "river_0240.jpg",
+    "taste": -1.25
+   },
+   {
+    "id": "river_0247.jpg",
+    "taste": -1.257
+   },
+   {
+    "id": "river_0002.jpg",
+    "taste": -1.331
+   },
+   {
+    "id": "river_0306.jpg",
+    "taste": -1.483
+   },
+   {
+    "id": "river_0081.jpg",
+    "taste": -1.641
+   }
+  ],
+  "model": {
+   "variant": "dinov2_l14",
+   "cv_agreement": 0.8522588522588522,
+   "self_consistency": 0.6666666666666666,
+   "ceiling": 0.7886751345948129,
+   "pairs": 156
+  },
+  "node_link_grid": {
+   "windows": 187,
+   "link_share": 0.6149732620320856,
+   "mean_p_link": 0.5957024239647879
+  }
+ },
+ "ruyi": {
+  "member": "Ruyi",
+  "chosen": "river_0081.jpg",
+  "source_path": "/Users/wxz/Downloads/topography/river/river_0081.jpg",
+  "taste": 1.624,
+  "runners_up": [
+   "river_0247.jpg",
+   "river_0002.jpg",
+   "river_0240.jpg",
+   "river_0097.jpg"
+  ],
+  "ranking": [
+   {
+    "id": "river_0081.jpg",
+    "taste": 1.624
+   },
+   {
+    "id": "river_0247.jpg",
+    "taste": 1.443
+   },
+   {
+    "id": "river_0002.jpg",
+    "taste": 1.423
+   },
+   {
+    "id": "river_0240.jpg",
+    "taste": 1.411
+   },
+   {
+    "id": "river_0097.jpg",
+    "taste": 1.308
+   },
+   {
+    "id": "river_0195.jpg",
+    "taste": 1.286
+   },
+   {
+    "id": "river_0431.jpg",
+    "taste": 1.237
+   },
+   {
+    "id": "river_0115.jpg",
+    "taste": 1.22
+   },
+   {
+    "id": "river_0017.jpg",
+    "taste": 1.196
+   },
+   {
+    "id": "river_0355.jpg",
+    "taste": 1.167
+   },
+   {
+    "id": "river_0225.jpg",
+    "taste": 1.137
+   },
+   {
+    "id": "river_0357.jpg",
+    "taste": 1.109
+   },
+   {
+    "id": "river_0401.jpg",
+    "taste": 1.087
+   },
+   {
+    "id": "river_0465.jpg",
+    "taste": 0.93
+   },
+   {
+    "id": "river_0411.jpg",
+    "taste": 0.858
+   },
+   {
+    "id": "river_0277.jpg",
+    "taste": 0.701
+   },
+   {
+    "id": "river_0301.jpg",
+    "taste": 0.54
+   },
+   {
+    "id": "river_0037.jpg",
+    "taste": 0.535
+   },
+   {
+    "id": "river_0276.jpg",
+    "taste": 0.317
+   },
+   {
+    "id": "river_0080.jpg",
+    "taste": 0.203
+   },
+   {
+    "id": "river_0315.jpg",
+    "taste": 0.155
+   },
+   {
+    "id": "river_0306.jpg",
+    "taste": 0.138
+   },
+   {
+    "id": "river_0005.jpg",
+    "taste": 0.121
+   },
+   {
+    "id": "river_0084.jpg",
+    "taste": 0.044
+   },
+   {
+    "id": "river_0316.jpg",
+    "taste": -0.003
+   },
+   {
+    "id": "river_0090.jpg",
+    "taste": -0.147
+   },
+   {
+    "id": "river_0425.jpg",
+    "taste": -0.213
+   },
+   {
+    "id": "river_0438.jpg",
+    "taste": -0.289
+   },
+   {
+    "id": "river_0491.jpg",
+    "taste": -0.515
+   },
+   {
+    "id": "river_0153.jpg",
+    "taste": -0.525
+   },
+   {
+    "id": "river_0088.jpg",
+    "taste": -0.565
+   },
+   {
+    "id": "river_0245.jpg",
+    "taste": -0.637
+   },
+   {
+    "id": "river_0003.jpg",
+    "taste": -0.681
+   },
+   {
+    "id": "river_0075.jpg",
+    "taste": -0.713
+   },
+   {
+    "id": "river_0211.jpg",
+    "taste": -0.848
+   },
+   {
+    "id": "river_0063.jpg",
+    "taste": -0.972
+   },
+   {
+    "id": "river_0094.jpg",
+    "taste": -0.999
+   },
+   {
+    "id": "river_0346.jpg",
+    "taste": -1.007
+   },
+   {
+    "id": "river_0269.jpg",
+    "taste": -1.105
+   },
+   {
+    "id": "river_0295.jpg",
+    "taste": -1.112
+   },
+   {
+    "id": "river_0290.jpg",
+    "taste": -1.147
+   },
+   {
+    "id": "river_0032.jpg",
+    "taste": -1.165
+   },
+   {
+    "id": "river_0093.jpg",
+    "taste": -1.202
+   },
+   {
+    "id": "river_0494.jpg",
+    "taste": -1.275
+   },
+   {
+    "id": "river_0394.jpg",
+    "taste": -1.336
+   },
+   {
+    "id": "river_0429.jpg",
+    "taste": -1.525
+   },
+   {
+    "id": "river_0244.jpg",
+    "taste": -1.579
+   },
+   {
+    "id": "river_0439.jpg",
+    "taste": -1.628
+   }
+  ],
+  "model": {
+   "variant": "ensemble",
+   "cv_agreement": 0.8755217391304347,
+   "self_consistency": 0.9166666666666666,
+   "ceiling": 0.9564354645876384,
+   "pairs": 120
+  },
+  "node_link_grid": {
+   "windows": 220,
+   "link_share": 0.8636363636363636,
+   "mean_p_link": 0.6389592461732362
+  }
+ },
+ "_between_members": {
+  "between_members_spearman": {
+   "xiaozao~hongyuyue": 0.8573599652627008,
+   "xiaozao~ruyi": -0.8590968302214502,
+   "hongyuyue~ruyi": -0.8039513677811551
+  },
+  "cross_prediction": {
+   "xiaozao->xiaozao": 0.8188093645484951,
+   "xiaozao->hongyuyue": 0.8507462686567164,
+   "xiaozao->ruyi": 0.18333333333333332,
+   "hongyuyue->xiaozao": 0.8666666666666667,
+   "hongyuyue->hongyuyue": 0.8522588522588522,
+   "hongyuyue->ruyi": 0.14166666666666666,
+   "ruyi->xiaozao": 0.23333333333333334,
+   "ruyi->hongyuyue": 0.1791044776119403,
+   "ruyi->ruyi": 0.8755217391304347
+  }
+ }
+}

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Node, Link, Taste - results</title>
+<style>
+  :root { --bg:#0e0f12; --panel:#17191e; --line:#2a2d35; --text:#e8e6e1; --muted:#9a9890; --node:#e8923a; --link:#4fa3e0; --accent:#f0d878; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:15px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", sans-serif; }
+  header { padding:28px 32px 8px; }
+  h1 { margin:0 0 4px; font-size:26px; font-weight:600; }
+  h2 { font-size:19px; font-weight:600; margin:0 0 6px; }
+  h3 { font-size:15px; font-weight:600; margin:18px 0 6px; color:var(--accent); }
+  p { margin:6px 0; max-width:900px; }
+  .muted { color:var(--muted); }
+  nav { position:sticky; top:0; z-index:5; background:rgba(14,15,18,.94); border-bottom:1px solid var(--line); padding:10px 32px; display:flex; gap:18px; flex-wrap:wrap; }
+  nav a { color:var(--muted); text-decoration:none; font-size:14px; }
+  nav a:hover { color:var(--text); }
+  nav .open { margin-left:auto; color:var(--accent); }
+  section { padding:26px 32px; border-bottom:1px solid var(--line); }
+  .tabs { display:flex; gap:8px; margin:10px 0 16px; }
+  .tabs button { background:var(--panel); color:var(--text); border:1px solid var(--line); padding:7px 14px; border-radius:6px; cursor:pointer; font:inherit; }
+  .tabs button.on { border-color:var(--accent); color:var(--accent); }
+  .world { display:grid; grid-template-columns: minmax(0,1.3fr) minmax(0,1fr); gap:24px; }
+  @media (max-width: 1000px) { .world { grid-template-columns: 1fr; } }
+  .grid { display:grid; grid-template-columns:repeat(12, 1fr); gap:3px; }
+  .tile { aspect-ratio:1; background-repeat:no-repeat; border-radius:3px; cursor:pointer; outline:2px solid transparent; }
+  .tile.node { outline-color:rgba(232,146,58,.0); }
+  body.roles .tile.node { outline-color:var(--node); }
+  body.roles .tile.link { outline-color:var(--link); }
+  .tile.sel { outline:2px solid var(--accent) !important; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
+  .card img { width:100%; border-radius:4px; display:block; }
+  dl { display:grid; grid-template-columns:auto 1fr; gap:3px 14px; margin:6px 0; font-size:14px; }
+  dt { color:var(--muted); }
+  dd { margin:0; }
+  .chip { display:inline-block; padding:0 7px; border-radius:9px; font-size:12px; font-weight:600; color:#111; }
+  .chip.node { background:var(--node); } .chip.link { background:var(--link); }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .fig { margin:14px 0 22px; }
+  .fig img { width:100%; max-width:1300px; border-radius:6px; display:block; background:#000; }
+  .fig .cap { color:var(--muted); font-size:13.5px; margin-top:5px; max-width:1000px; }
+  table { border-collapse:collapse; font-size:14px; margin:8px 0; }
+  td, th { border-bottom:1px solid var(--line); padding:5px 14px 5px 0; text-align:left; }
+  th { color:var(--muted); font-weight:500; }
+  label.toggle { font-size:13.5px; color:var(--muted); cursor:pointer; user-select:none; }
+  .legend i { display:inline-block; width:10px; height:10px; border-radius:2px; margin:0 4px 0 10px; vertical-align:-1px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Node, Link, Taste - everything we made</h1>
+  <p class="muted">Hongyu Yue, Ruyi Yang, Xiaozao Wang - SCI 6492 Quantitative Aesthetics. One page to browse the three worlds and every model result. All data is read from <code>public/worlds/</code>; the figures come from <code>pipeline/report/</code>.</p>
+</header>
+<nav>
+  <a href="#worlds">Three worlds</a>
+  <a href="#taste">Taste models</a>
+  <a href="#classifier">Node/link classifier</a>
+  <a href="#rivers">Rivers</a>
+  <a href="#data">Datasets</a>
+  <a class="open" href="./" id="openZoom">Open the zoom &rarr;</a>
+</nav>
+
+<section id="worlds">
+  <h2>Three worlds</h2>
+  <p>Same pool of 520 fragments, same rules; each member's taste models pick the 144 fragments, the galaxy and the river. Click a fragment to see why it is there.</p>
+  <div class="tabs" id="tabs"></div>
+  <div class="world">
+    <div>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">
+        <span id="wsum" class="muted"></span>
+        <label class="toggle"><input type="checkbox" id="rolesBox"> show node / link<span class="legend"><i style="background:var(--node)"></i>node<i style="background:var(--link)"></i>link</span></label>
+      </div>
+      <div class="grid" id="grid"></div>
+      <div class="card" id="why" style="margin-top:12px"><span class="muted">Click a fragment.</span></div>
+    </div>
+    <div>
+      <div class="card"><h3 style="margin-top:0">Who</h3><p id="blurb"></p><div id="models"></div></div>
+      <div class="two" style="margin-top:14px">
+        <div class="card"><h3 style="margin-top:0">Galaxy</h3><img id="gimg" alt="chosen galaxy"><div id="ginfo"></div></div>
+        <div class="card"><h3 style="margin-top:0">River</h3><img id="rimg" alt="chosen river"><div id="rinfo"></div></div>
+      </div>
+      <div class="card" style="margin-top:14px"><h3 style="margin-top:0">River, read by the classifier</h3><img id="rov" alt="node/link map of the river"><p class="muted" style="font-size:13px">Each window of the photo tinted by P(link): red = link (channel), blue = node (island, bend, pool).</p></div>
+      <div class="card" style="margin-top:14px"><h3 style="margin-top:0">Five favourite rivers</h3><img id="rtop" alt="top five rivers"></div>
+    </div>
+  </div>
+  <div class="fig"><img src="results/figs/e5_worlds.jpg" alt="three worlds side by side"><div class="cap">The three worlds side by side. Any two share only 56 to 91 of their 144 fragments.</div></div>
+</section>
+
+<section id="taste">
+  <h2>Taste models (the RankNet chorus)</h2>
+  <p>Each of us answered pairwise questions ("which do you like more?"). One RankNet per person per set (cells, galaxy, river), on CLIP ViT-L/14 and DINOv2 ViT-L/14 features.</p>
+  <table id="tasteTable"><tr><th>member</th><th>set</th><th>model</th><th>accuracy on unseen pairs</th><th>self-consistency</th><th>pairs</th></tr></table>
+  <div class="fig"><img src="results/figs/d5_agreement.png" alt="agreement chart"><div class="cap">Model accuracy on unseen pairs (bars) against the ceiling implied by each person's own consistency on repeated questions.</div></div>
+  <h3>What each of us likes - top row liked, bottom row disliked</h3>
+  <div class="tabs" id="tasteSet"></div>
+  <div id="extremes"></div>
+  <div class="fig"><img src="results/figs/d6_quadrants.png" alt="taste x classifier"><div class="cap">Taste against the classifier's P(link): does anyone's taste lean towards nodes or links?</div></div>
+</section>
+
+<section id="classifier">
+  <h2>Node/link classifier (the bias)</h2>
+  <p>One person (Xiaozao) labelled 474 images of cells, rivers and galaxies as node or link. CLIP ViT-B/32 features + logistic regression. Held-out AUC 0.93; within each scale 0.89; scale alone 0.67.</p>
+  <div class="fig"><img src="results/figs/c3_test.png" alt="test results"><div class="cap">Test set: ROC, accuracy by scale, confusion matrix.</div></div>
+  <div class="fig"><img src="results/figs/c7_heatmaps.jpg" alt="network heatmaps"><div class="cap">Applied to real networks (object reference, never trained on): red = link, blue = node.</div></div>
+  <div class="fig"><img src="results/figs/c6_distributions.png" alt="P(link) by dataset"><div class="cap">P(link) on our own material: the round cell tiles are almost all nodes - which is why we cut thin fragments.</div></div>
+  <div class="two">
+    <div class="fig"><img src="results/figs/c6_extremes_cell_tiles.jpg" alt=""><div class="cap">Cell tiles, most node vs most link.</div></div>
+    <div class="fig"><img src="results/figs/c6_extremes_link_tiles.jpg" alt=""><div class="cap">Thin cuts, most node vs most link.</div></div>
+    <div class="fig"><img src="results/figs/c6_extremes_river.jpg" alt=""><div class="cap">Rivers.</div></div>
+    <div class="fig"><img src="results/figs/c6_extremes_galaxy.jpg" alt=""><div class="cap">Galaxies.</div></div>
+  </div>
+</section>
+
+<section id="rivers">
+  <h2>Rivers</h2>
+  <p>48 river candidates (one per visual cluster of 456 photos). Xiaozao and Hongyu prefer branching, braided networks; Ruyi prefers a single meander - her river model and theirs disagree almost completely (Spearman -0.86 / -0.80).</p>
+  <div class="fig"><img src="results/figs/river_overview.jpg" alt="three chosen rivers"><div class="cap">Each member's chosen river (top) and the classifier's node/link reading of it (bottom).</div></div>
+  <div class="fig"><img src="results/figs/d8_river_pool.jpg" alt="river pool"><div class="cap">The 48 candidates we ranked.</div></div>
+</section>
+
+<section id="data">
+  <h2>Datasets</h2>
+  <p>Components: ~1,600 found photos of cells, rivers and galaxies, cut into 320 round cell tiles and 200 thin link tiles. Semantic reference: 474 labelled images. Object reference: 77 network images (neurons, river and road networks, cosmic web), used only for checking.</p>
+  <div class="fig"><img src="results/figs/b3b_link_tiles.jpg" alt="link tiles"><div class="cap">The 200 thin fragments cut after the classifier showed our cell tiles were all nodes.</div></div>
+  <div class="two">
+    <div class="fig"><img src="results/figs/supplement_object_ref_micro.jpg" alt=""><div class="cap">Object reference - micro (neurons).</div></div>
+    <div class="fig"><img src="results/figs/supplement_object_ref_meso.jpg" alt=""><div class="cap">Object reference - meso (rivers, roads).</div></div>
+    <div class="fig"><img src="results/figs/supplement_object_ref_macro.jpg" alt=""><div class="cap">Object reference - macro (cosmic web).</div></div>
+  </div>
+</section>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const pct = (v) => (v == null ? '-' : Math.round(v * 100) + '%');
+const sgn = (v) => (v == null ? '-' : (v >= 0 ? '+' : '') + (+v).toFixed(2));
+const get = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+const cache = {};
+
+async function load(id) {
+  if (!cache[id]) {
+    const [cells, dec] = await Promise.all([get(`worlds/${id}/cells/cells.json`), get(`worlds/${id}/decisions.json`)]);
+    cache[id] = { cells, dec };
+  }
+  return cache[id];
+}
+
+let worlds = [], current = null;
+
+async function show(entry) {
+  current = entry.id;
+  document.querySelectorAll('#tabs button').forEach((b) => b.classList.toggle('on', b.dataset.id === entry.id));
+  $('openZoom').href = `./?world=${entry.id}`;
+  const { cells, dec } = await load(entry.id);
+  $('blurb').textContent = entry.blurb || '';
+  const sm = dec.summary || {};
+  $('wsum').textContent = `${sm.n_cells} fragments - ${sm.n_node} node, ${sm.n_link} link - from ${sm.distinct_sources} photos`;
+  const atlas = `worlds/${entry.id}/cells/cell_atlas.png`;
+  const n = cells.cols;
+  $('grid').innerHTML = dec.cells.map((c, i) => {
+    const col = c.tile % n, row = Math.floor(c.tile / n);
+    return `<div class="tile ${c.role}" data-i="${i}" title="${esc(c.id)}" style="background-image:url(${atlas});background-size:${n * 100}% ${cells.rows * 100}%;background-position:${(col / (n - 1)) * 100}% ${(row / (cells.rows - 1)) * 100}%"></div>`;
+  }).join('');
+  $('grid').onclick = (e) => {
+    const t = e.target.closest('.tile'); if (!t) return;
+    document.querySelectorAll('.tile.sel').forEach((x) => x.classList.remove('sel')); t.classList.add('sel');
+    const c = dec.cells[+t.dataset.i];
+    $('why').innerHTML = `<b>${esc(c.id)}</b> <span class="chip ${c.role}">${esc(c.role).toUpperCase()}</span>` +
+      `<dl><dt>from</dt><dd>${esc(c.source)}</dd><dt>kind</dt><dd>${esc(c.family)}</dd>` +
+      `<dt>taste</dt><dd>${sgn(c.taste)} - rank ${c.taste_rank} of ${c.of} overall, ${c.role_rank} of ${c.role_of} ${esc(c.role)}s</dd>` +
+      `<dt>P(link)</dt><dd>${(+c.p_link).toFixed(2)}</dd></dl><p>${esc(c.reason)}</p>`;
+  };
+  $('why').innerHTML = '<span class="muted">Click a fragment.</span>';
+  const m = dec.models || {};
+  const row = (k, lab) => m[k] ? `<dt>${lab}</dt><dd>${esc(m[k].backbone || m[k].name)}<br><span class="muted">accuracy ${pct(m[k].val_agreement)}, self-consistency ${pct(m[k].self_consistency)}, ${m[k].pairs} pairs</span></dd>` : '';
+  $('models').innerHTML = `<dl>${row('taste_cells', 'cells taste')}${row('taste_galaxy', 'galaxy taste')}${row('taste_river', 'river taste')}</dl>`;
+  const g = dec.galaxy || {};
+  $('gimg').src = `worlds/${entry.id}/${g.image || 'galaxy.jpg'}`;
+  $('ginfo').innerHTML = `<dl><dt>chosen</dt><dd>${esc(g.chosen)}</dd><dt>taste</dt><dd>${sgn(g.taste)}, #${g.rank} of ${g.of}</dd></dl><p class="muted" style="font-size:13px">${esc(g.reason)}</p>`;
+  const r = dec.river;
+  if (r) {
+    $('rimg').src = `worlds/${entry.id}/${r.image}`; $('rov').src = `worlds/${entry.id}/${r.node_link.overlay}`; $('rtop').src = `worlds/${entry.id}/${r.top5}`;
+    $('rinfo').innerHTML = `<dl><dt>chosen</dt><dd>${esc(r.chosen)}</dd><dt>taste</dt><dd>${sgn(r.taste)}, #${r.rank} of ${r.of}</dd><dt>node / link</dt><dd>${pct(1 - r.node_link.link_share)} / ${pct(r.node_link.link_share)} of windows</dd></dl>`;
+  }
+}
+
+function tasteTable() {
+  const rows = [];
+  for (const w of worlds) {
+    const m = (cache[w.id].dec || {}).models || {};
+    for (const [k, set] of [['taste_cells', 'cells'], ['taste_galaxy', 'galaxy'], ['taste_river', 'river']]) {
+      const o = m[k]; if (!o) continue;
+      rows.push(`<tr><td>${esc(w.member)}</td><td>${set}</td><td>${esc(o.backbone || o.name)}</td><td>${pct(o.val_agreement)}${o.learnable === false ? ' <span class="muted">(not learnable - ranked from answers)</span>' : ''}</td><td>${pct(o.self_consistency)}</td><td>${o.pairs ?? '-'}</td></tr>`);
+    }
+  }
+  $('tasteTable').insertAdjacentHTML('beforeend', rows.join(''));
+}
+
+function extremes(set) {
+  document.querySelectorAll('#tasteSet button').forEach((b) => b.classList.toggle('on', b.dataset.set === set));
+  $('extremes').innerHTML = worlds.map((w) => `<div class="fig"><img src="results/figs/extremes_${w.id}_${set}.jpg" alt=""><div class="cap">${esc(w.member)} - ${set}</div></div>`).join('');
+}
+
+(async () => {
+  const idx = await get('worlds/index.json');
+  worlds = idx.worlds.filter((w) => w.member);
+  $('tabs').innerHTML = worlds.map((w) => `<button data-id="${w.id}">${esc(w.label)}</button>`).join('');
+  $('tabs').onclick = (e) => { const b = e.target.closest('button'); if (b) show(worlds.find((w) => w.id === b.dataset.id)); };
+  $('rolesBox').onchange = (e) => document.body.classList.toggle('roles', e.target.checked);
+  $('tasteSet').innerHTML = ['cells', 'galaxy', 'river'].map((s) => `<button data-set="${s}">${s}</button>`).join('');
+  $('tasteSet').onclick = (e) => { const b = e.target.closest('button'); if (b) extremes(b.dataset.set); };
+  await Promise.all(worlds.map((w) => load(w.id)));
+  show(worlds[0]); tasteTable(); extremes('cells');
+})();
+</script>
+</body>
+</html>

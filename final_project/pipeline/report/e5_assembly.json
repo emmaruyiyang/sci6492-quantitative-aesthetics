@@ -1,0 +1,60 @@
+{
+ "worlds": {
+  "xiaozao": {
+   "n_cells": 144,
+   "n_link": 36,
+   "n_node": 108,
+   "pool": 520,
+   "link_quota": "36 of 144 tiles reserved for link-role tiles (river)",
+   "families": {
+    "round cell (B3)": 90,
+    "link-shaped cut (B3b)": 54
+   },
+   "mean_taste_rank": 101.15972222222223,
+   "distinct_sources": 125,
+   "galaxy": "galaxy_0486.jpg",
+   "link_candidates": 56,
+   "median_rank_node": 54.5,
+   "median_rank_link": 18.5
+  },
+  "hongyuyue": {
+   "n_cells": 144,
+   "n_link": 36,
+   "n_node": 108,
+   "pool": 520,
+   "link_quota": "36 of 144 tiles reserved for link-role tiles (river)",
+   "families": {
+    "round cell (B3)": 110,
+    "link-shaped cut (B3b)": 34
+   },
+   "mean_taste_rank": 111.17361111111111,
+   "distinct_sources": 138,
+   "galaxy": "galaxy_0484.jpg",
+   "link_candidates": 56,
+   "median_rank_node": 54.5,
+   "median_rank_link": 18.5
+  },
+  "ruyi": {
+   "n_cells": 144,
+   "n_link": 36,
+   "n_node": 108,
+   "pool": 520,
+   "link_quota": "36 of 144 tiles reserved for link-role tiles (river)",
+   "families": {
+    "round cell (B3)": 105,
+    "link-shaped cut (B3b)": 39
+   },
+   "mean_taste_rank": 91.85416666666667,
+   "distinct_sources": 136,
+   "galaxy": "galaxy_0491.jpg",
+   "link_candidates": 56,
+   "median_rank_node": 54.5,
+   "median_rank_link": 18.5
+  }
+ },
+ "overlap_tiles": {
+  "xiaozao~hongyuyue": 80,
+  "xiaozao~ruyi": 56,
+  "hongyuyue~ruyi": 91
+ }
+}

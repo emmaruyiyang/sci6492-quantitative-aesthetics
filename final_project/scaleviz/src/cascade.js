@@ -19,11 +19,11 @@
 
 import * as THREE from 'three';
 import { LEVELS, LEVEL_EXTENT, forEachChunk, chunkKey, buildChunk, variantData,
-         cellImpostorTint, riverVariant, riverImpostorGain,
+         cellImpostorTint, riverVariant, riverImpostorGain, cellChunkVariant,
          RIVER_CELLS, RIVER_PATCHES } from './content.js';
 import { bakeAtlas, ImpostorLayer, VARIANTS, tileForLevel,
          IMP_COLS, IMP_ROWS } from './impostor.js';
-import { cellAtlas, cellMeta, cellNormals, cellMeanLum } from './cells.js';
+import { cellAtlas, cellMeta, cellNormals, cellMeanLum, cellRoles } from './cells.js';
 
 const VERT = /* glsl */`
   attribute float size;
@@ -92,6 +92,27 @@ const FRAG = /* glsl */`
   varying float vPxSz;
 #endif
 
+#ifdef RIVER_PATCH
+  uniform float uTintMix;         // 0 in the node/link view (see setRoleView)
+#endif
+
+#ifdef CELL_ROLES
+  // The node/link view: every cell tinted by the classifier's reading of
+  // its photograph. R = p(link), G = 1 if the tile's role is "link".
+  uniform sampler2D uRoleTex;
+  uniform float uRoleView;
+  vec3 roleGrade(vec3 albedo, float t) {
+    vec4 rr = texture2D(uRoleTex, vec2((t + 0.5) / CELL_COUNT, 0.5));
+    float conf = rr.g > 0.5 ? rr.r : 1.0 - rr.r;     // 0.5 .. 1
+    float s = clamp((conf - 0.5) * 2.0, 0.0, 1.0);
+    vec3 warm = vec3(1.00, 0.50, 0.20);               // node
+    vec3 cool = vec3(0.22, 0.66, 1.00);               // link
+    vec3 rc = rr.g > 0.5 ? cool : warm;
+    float lum = dot(albedo, vec3(0.2126, 0.7152, 0.0722));
+    return mix(albedo, rc * (0.30 + 1.10 * lum), uRoleView * (0.45 + 0.55 * s));
+  }
+#endif
+
 #if defined(USE_CELL_TEX)
   uniform sampler2D uCells;
   uniform vec2 uCellTile;         // 1/COLS, 1/ROWS
@@ -134,7 +155,14 @@ const FRAG = /* glsl */`
     else if (q4 == 3.0) q = vec2(q.y, -q.x);
     p = q + 0.5;
     float cx = mod(t, CELL_COLS);
-    float cy = floor(t / CELL_COLS);
+    // The atlas is written row 0 at the TOP (tools/extract_cells.py) and
+    // loaded with flipY, which puts row 0 at the BOTTOM of uv space. Up to
+    // V8 this line read floor(t / CELL_COLS), so tile t drew the photograph
+    // of tile (rows-1-row)*cols+col: the hue palettes picked by cells.json
+    // means were not the photographs on screen, and nothing keyed by tile
+    // index (sources, decisions.json, roles) could be trusted. Flipping the
+    // row here keeps every sprite looking as it did and fixes the index.
+    float cy = CELL_ROWS - 1.0 - floor(t / CELL_COLS);
     vec2 uv = (vec2(cx, cy) + p) * uCellTile;
     vec4 tex = texture2D(uCells, uv);
     float a = tex.a * vAlpha * uOpacity;
@@ -157,6 +185,9 @@ const FRAG = /* glsl */`
     vec3 N = vec3(ns, sqrt(max(1.0 - dot(ns, ns), 0.01)));
     float lam = max(dot(N, LIGHT), 0.0);
     albedo *= AMBIENT + DIFFUSE * lam;
+  #endif
+  #ifdef CELL_ROLES
+    albedo = roleGrade(albedo, t);
   #endif
 
     gl_FragColor = vec4(albedo * a, a);   // premultiplied
@@ -201,7 +232,7 @@ const FRAG = /* glsl */`
     // much tile lands on screen, not in its grade.
     float pk = vAlpha * uOpacity * PATCH_GAIN;
     if (pt.a * pk < 0.003) discard;
-    gl_FragColor = vec4(pt.rgb * vTint, pt.a) * pk;
+    gl_FragColor = vec4(pt.rgb * mix(vec3(1.0), vTint, uTintMix), pt.a) * pk;
     return;
   #endif
 
@@ -235,7 +266,7 @@ const FRAG = /* glsl */`
     vec2 p = q + 0.5;
     if (p.x < 0.0 || p.x > 1.0 || p.y < 0.0 || p.y > 1.0) discard;
     float rcx = mod(t, CELL_COLS);
-    float rcy = floor(t / CELL_COLS);
+    float rcy = CELL_ROWS - 1.0 - floor(t / CELL_COLS);   // see MARK 0
     vec2 ruv = (vec2(rcx, rcy) + p) * uCellTile;
     vec4 rtex = texture2D(uCells, ruv);
     float ra = rtex.a * vAlpha * uOpacity;
@@ -468,6 +499,7 @@ export class ScaleCascade {
         defines.PATCH_GAIN = '1.0';
         // filled in below, once the level-0 atlas has been baked
         uniforms.uPatch = { value: null };
+        uniforms.uTintMix = { value: 1 };
         uniforms.uPatchTile = { value: new THREE.Vector2(1 / IMP_COLS, 1 / IMP_ROWS) };
         uniforms.uViewport = { value: new THREE.Vector2(1, 1) };
         uniforms.uViewportOrigin = { value: new THREE.Vector2(0, 0) };
@@ -475,8 +507,26 @@ export class ScaleCascade {
       if (useCells) {
         defines.USE_CELL_TEX = '';
         defines.CELL_COLS = cm.cols.toFixed(1);
+        defines.CELL_ROWS = cm.rows.toFixed(1);
         uniforms.uCells = { value: cellAtlas() };
         uniforms.uCellTile = { value: new THREE.Vector2(1 / cm.cols, 1 / cm.rows) };
+        const roles = cellRoles();
+        if (i === 0 && roles) {
+          const n = roles.isLink.length;
+          const px = new Uint8Array(n * 4);
+          for (let k = 0; k < n; k++) {
+            px[k * 4] = Math.round(roles.pLink[k] * 255);
+            px[k * 4 + 1] = roles.isLink[k] ? 255 : 0;
+            px[k * 4 + 3] = 255;
+          }
+          const rt = new THREE.DataTexture(px, n, 1, THREE.RGBAFormat);
+          rt.minFilter = rt.magFilter = THREE.NearestFilter;
+          rt.needsUpdate = true;
+          defines.CELL_ROLES = '';
+          defines.CELL_COUNT = n.toFixed(1);
+          uniforms.uRoleTex = { value: rt };
+          uniforms.uRoleView = { value: 0 };
+        }
         if (cellNormals()) {
           defines.CELL_NORMALS = '';
           uniforms.uCellNrm = { value: cellNormals() };
@@ -520,8 +570,52 @@ export class ScaleCascade {
       // does, or the level visibly changes character at the threshold.
       const layer = new ImpostorLayer(scene, atlas, IMPOSTOR_CAP, premult);
       layer.atlas = atlas;
+      // A second bake of the same variants with the node/link grade on, so
+      // the classifier's bias is visible through the stand-ins too: past
+      // the cell level everything on screen IS a stand-in, or (level 1) a
+      // stamp of one. Level 1 bakes against level 0's graded atlas.
+      layer.roleAtlas = null;
+      if (this.materials[0].uniforms.uRoleView) {
+        const m0 = this.materials[0].uniforms.uRoleView;
+        const patch = this.materials[1].uniforms.uPatch;
+        const tm = this.materials[1].uniforms.uTintMix;
+        m0.value = 1;
+        if (i === 1 && patch) patch.value = this.impostors[0].roleAtlas;
+        if (i === 1 && tm) tm.value = 0;
+        layer.roleAtlas = bakeAtlas(renderer, this.materials[i],
+                                    (v) => variantData(i, v, VARIANTS), LEVEL_EXTENT[i],
+                                    tileForLevel(i), premult);
+        m0.value = 0;
+        if (i === 1 && patch) patch.value = this.impostors[0].atlas;
+        if (i === 1 && tm) tm.value = 1;
+      }
       this.impostors.push(layer);
     }
+    this.roleView = false;
+  }
+
+  // The node/link view (key V). Cells are graded in the shader; stand-ins
+  // and river stamps swap to the graded bake and drop their per-tissue
+  // colour correction, which would otherwise re-tint the role colours.
+  hasRoles() { return !!this.materials[0].uniforms.uRoleView; }
+  setRoleView(on) {
+    if (!this.hasRoles()) return false;
+    on = !!on;
+    this.roleView = on;
+    this.materials[0].uniforms.uRoleView.value = on ? 1 : 0;
+    for (let i = 0; i < 2; i++) {
+      const imp = this.impostors[i];
+      if (!imp) continue;
+      imp.material.uniforms.uAtlas.value = on && imp.roleAtlas ? imp.roleAtlas : imp.atlas;
+      imp.material.uniforms.uTintMix.value = on ? 0 : 1;
+    }
+    const u1 = this.materials[1].uniforms;
+    if (u1.uPatch) u1.uPatch.value = on ? this.impostors[0].roleAtlas : this.impostors[0].atlas;
+    if (u1.uTintMix) u1.uTintMix.value = on ? 0 : 1;
+    // The galaxy is not made of fragments; step it back so the graded
+    // tissue is what reads.
+    this.materials[2].uniforms.uTint.value.setRGB(...LEVEL_TINT[2].map((c) => c * (on ? 0.35 : 1)));
+    return on;
   }
 
   acquire(key, level, a, b, budgetLeft) {
@@ -651,7 +745,7 @@ export class ScaleCascade {
           const h = (a * 2654435761 ^ (b + 1) * 40503) >>> 0;
           // Cells pick a stand-in by hash; rivers pick the one whose
           // drainage area matches theirs.
-          const v = li === 1 ? riverVariant(a, VARIANTS) : h % VARIANTS;
+          const v = li === 1 ? riverVariant(a, VARIANTS) : cellChunkVariant(a, b, h);
           // Cells: recolour the stand-in to this river's own tissue, so a
           // chunk does not change colour when it crosses the threshold.
           const tnt = li === 0 ? cellImpostorTint(a, v) : null;

@@ -65,26 +65,37 @@ function fromB64(b64) {
   return out;
 }
 
-async function bin(entry, base) {
+async function bin(entry, base, prefix = '') {
   if (entry.b64) return fromB64(entry.b64);
-  const url = asset(base, entry.file);
+  const url = asset(base, prefix + entry.file);
   const r = await fetch(url);
   if (!r.ok) throw new Error('missing field ' + url + ' (run tools/extract_fields.py)');
   return new Uint8Array(await r.arrayBuffer());
 }
 
-export async function loadFields(base = '/') {
-  const meta = await (await fetch(asset(base, 'fields/fields.json'))).json();
+// `prefix` is the world's folder ('worlds/<id>/', see world.js). Paths in
+// fields.json are relative to that folder, exactly as they were relative to
+// the site root in V8. No fields.json there -> the V8 one.
+export async function loadFields(base = '/', prefix = '') {
+  let meta = null;
+  if (prefix) {
+    try {
+      const r = await fetch(asset(base, prefix + 'fields/fields.json'));
+      if (r.ok) meta = await r.json();
+    } catch (e) { /* fall through to V8 */ }
+    if (!meta) prefix = '';
+  }
+  if (!meta) meta = await (await fetch(asset(base, 'fields/fields.json'))).json();
   const g = meta.galaxy, r = meta.river;
 
   const [diffuse, stars, color, mask, dist, spine] = await Promise.all([
-    bin(g.diffuse, base),
-    bin(g.stars, base),
-    bin(g.color, base),
-    bin(r.mask, base),
-    bin(r.dist, base),
+    bin(g.diffuse, base, prefix),
+    bin(g.stars, base, prefix),
+    bin(g.color, base, prefix),
+    bin(r.mask, base, prefix),
+    bin(r.dist, base, prefix),
     r.spine.data ? r.spine.data
-                 : (await fetch(asset(base, r.spine.file))).json(),
+                 : (await fetch(asset(base, prefix + r.spine.file))).json(),
   ]);
 
   // The galaxy reference is 1:2, so the long axis spans the chunk's local

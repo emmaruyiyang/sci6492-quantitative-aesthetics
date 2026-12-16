@@ -1,0 +1,41 @@
+{
+  "galaxy": {
+    "w": 370,
+    "h": 384,
+    "diffuse": {
+      "file": "fields/galaxy_diffuse.bin",
+      "bytes": 142080
+    },
+    "stars": {
+      "file": "fields/galaxy_stars.bin",
+      "bytes": 142080
+    },
+    "color": {
+      "w": 123,
+      "h": 128,
+      "file": "fields/galaxy_color.bin",
+      "bytes": 47232
+    },
+    "diffuseMean": 0.15675927698612213,
+    "starsMean": 0.03503621369600296
+  },
+  "river": {
+    "w": 144,
+    "h": 256,
+    "mask": {
+      "file": "fields/river_mask.bin",
+      "bytes": 36864
+    },
+    "dist": {
+      "file": "fields/river_dist.bin",
+      "bytes": 36864
+    },
+    "spine": {
+      "file": "fields/river_spine.json",
+      "n": 220
+    },
+    "sinuosity": 1.6937,
+    "curvRms": 0.11758,
+    "meanHalfWidth": 0.12048
+  }
+}

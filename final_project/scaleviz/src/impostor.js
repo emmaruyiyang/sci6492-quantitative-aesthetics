@@ -89,6 +89,7 @@ const IMP_FRAG = /* glsl */`
   uniform float uOpacity;
   uniform float uGain;
   uniform vec2 uTile;          // 1/COLS, 1/ROWS
+  uniform float uTintMix;      // 1 normally, 0 in the node/link view
   varying vec2 vUv;
   varying float vVariant;
   varying float vOrient;
@@ -120,10 +121,10 @@ const IMP_FRAG = /* glsl */`
     // it is standing in for", which is a coverage error, not a grade.
     float k = uOpacity * vFade * vGain;
     if (t.a * k < 0.003) discard;
-    gl_FragColor = vec4(t.rgb * uGain * vTint, t.a) * k;
+    gl_FragColor = vec4(t.rgb * uGain * mix(vec3(1.0), vTint, uTintMix), t.a) * k;
   #else
     if (t.a <= 0.001 && dot(t.rgb, t.rgb) <= 0.000001) discard;
-    gl_FragColor = vec4(t.rgb * uGain * vTint, 1.0) * uOpacity * vFade;
+    gl_FragColor = vec4(t.rgb * uGain * mix(vec3(1.0), vTint, uTintMix), 1.0) * uOpacity * vFade;
   #endif
   }
 `;
@@ -267,6 +268,7 @@ export class ImpostorLayer {
         uAtlas:   { value: atlas },
         uOpacity: { value: 1 },
         uGain:    { value: 1 },
+        uTintMix: { value: 1 },
         uMinPx:   { value: 1.0 },
         uTile:    { value: new THREE.Vector2(1 / COLS, 1 / ROWS) },
         uViewport: { value: new THREE.Vector2(1, 1) },

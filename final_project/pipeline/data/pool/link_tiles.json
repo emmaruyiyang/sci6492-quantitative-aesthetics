@@ -1,0 +1,3402 @@
+[
+ {
+  "id": "link_0000.png",
+  "score": 5.127684116363525,
+  "src": "cell_0006.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0006.jpg",
+  "y": 160,
+  "x": 224,
+  "side": 64,
+  "angle": 89.4,
+  "elongation": 14.64,
+  "coverage": 0.079,
+  "mean": [
+   0.3126,
+   0.4654,
+   0.258
+  ]
+ },
+ {
+  "id": "link_0001.png",
+  "score": 4.853707790374756,
+  "src": "cell_0155.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0155.jpg",
+  "y": 352,
+  "x": 192,
+  "side": 64,
+  "angle": 51.2,
+  "elongation": 9.69,
+  "coverage": 0.087,
+  "mean": [
+   0.3241,
+   0.4348,
+   0.3575
+  ]
+ },
+ {
+  "id": "link_0002.png",
+  "score": 4.849300384521484,
+  "src": "wellcome_p494aqjf.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_p494aqjf.jpg",
+  "y": 288,
+  "x": 224,
+  "side": 64,
+  "angle": 141.1,
+  "elongation": 8.36,
+  "coverage": 0.062,
+  "mean": [
+   0.1253,
+   0.5027,
+   0.4454
+  ]
+ },
+ {
+  "id": "link_0003.png",
+  "score": 4.742617130279541,
+  "src": "cell_0386.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0386.jpg",
+  "y": 96,
+  "x": 224,
+  "side": 64,
+  "angle": -156.7,
+  "elongation": 12.08,
+  "coverage": 0.127,
+  "mean": [
+   0.5161,
+   0.3926,
+   0.3762
+  ]
+ },
+ {
+  "id": "link_0004.png",
+  "score": 4.653589725494385,
+  "src": "wellcome_heh3hngq.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_heh3hngq.jpg",
+  "y": 160,
+  "x": 64,
+  "side": 64,
+  "angle": 123.2,
+  "elongation": 8.79,
+  "coverage": 0.143,
+  "mean": [
+   0.4292,
+   0.4292,
+   0.4292
+  ]
+ },
+ {
+  "id": "link_0005.png",
+  "score": 4.55561637878418,
+  "src": "cell_0301.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0301.jpg",
+  "y": 256,
+  "x": 160,
+  "side": 64,
+  "angle": 126.0,
+  "elongation": 7.9,
+  "coverage": 0.115,
+  "mean": [
+   0.401,
+   0.4145,
+   0.4536
+  ]
+ },
+ {
+  "id": "link_0006.png",
+  "score": 4.54619026184082,
+  "src": "cell_0038.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0038.jpg",
+  "y": 96,
+  "x": 96,
+  "side": 64,
+  "angle": 160.9,
+  "elongation": 10.96,
+  "coverage": 0.129,
+  "mean": [
+   0.4138,
+   0.4112,
+   0.4977
+  ]
+ },
+ {
+  "id": "link_0007.png",
+  "score": 4.368975639343262,
+  "src": "wellcome_xx5j3m6g.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_xx5j3m6g.jpg",
+  "y": 256,
+  "x": 96,
+  "side": 64,
+  "angle": 45.1,
+  "elongation": 10.04,
+  "coverage": 0.076,
+  "mean": [
+   0.1948,
+   0.5049,
+   0.1331
+  ]
+ },
+ {
+  "id": "link_0008.png",
+  "score": 4.302827835083008,
+  "src": "wellcome_nyannuut.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_nyannuut.jpg",
+  "y": 96,
+  "x": 64,
+  "side": 64,
+  "angle": -147.7,
+  "elongation": 7.55,
+  "coverage": 0.107,
+  "mean": [
+   0.4425,
+   0.4411,
+   0.122
+  ]
+ },
+ {
+  "id": "link_0009.png",
+  "score": 4.247579574584961,
+  "src": "cell_0268.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0268.jpg",
+  "y": 352,
+  "x": 128,
+  "side": 64,
+  "angle": -165.4,
+  "elongation": 10.64,
+  "coverage": 0.103,
+  "mean": [
+   0.4613,
+   0.3856,
+   0.574
+  ]
+ },
+ {
+  "id": "link_0010.png",
+  "score": 4.031870365142822,
+  "src": "cell_0093.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0093.jpg",
+  "y": 320,
+  "x": 256,
+  "side": 64,
+  "angle": 104.9,
+  "elongation": 12.67,
+  "coverage": 0.095,
+  "mean": [
+   0.4186,
+   0.4164,
+   0.4211
+  ]
+ },
+ {
+  "id": "link_0011.png",
+  "score": 3.8357231616973877,
+  "src": "cell_0153.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0153.jpg",
+  "y": 64,
+  "x": 256,
+  "side": 64,
+  "angle": 51.7,
+  "elongation": 8.44,
+  "coverage": 0.138,
+  "mean": [
+   0.3763,
+   0.4265,
+   0.4525
+  ]
+ },
+ {
+  "id": "link_0012.png",
+  "score": 3.746739625930786,
+  "src": "cell_0148.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0148.jpg",
+  "y": 288,
+  "x": 288,
+  "side": 64,
+  "angle": 74.6,
+  "elongation": 9.84,
+  "coverage": 0.115,
+  "mean": [
+   0.4037,
+   0.4211,
+   0.3994
+  ]
+ },
+ {
+  "id": "link_0013.png",
+  "score": 3.7395951747894287,
+  "src": "cell_0191.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0191.jpg",
+  "y": 352,
+  "x": 64,
+  "side": 64,
+  "angle": 155.5,
+  "elongation": 8.92,
+  "coverage": 0.143,
+  "mean": [
+   0.4106,
+   0.4442,
+   0.185
+  ]
+ },
+ {
+  "id": "link_0014.png",
+  "score": 3.727259397506714,
+  "src": "cell_0468.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0468.jpg",
+  "y": 96,
+  "x": 192,
+  "side": 64,
+  "angle": -147.2,
+  "elongation": 9.02,
+  "coverage": 0.066,
+  "mean": [
+   0.5176,
+   0.4056,
+   0.2426
+  ]
+ },
+ {
+  "id": "link_0015.png",
+  "score": 3.7191689014434814,
+  "src": "wellcome_fqankzae.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_fqankzae.jpg",
+  "y": 144,
+  "x": 96,
+  "side": 96,
+  "angle": 56.4,
+  "elongation": 7.64,
+  "coverage": 0.073,
+  "mean": [
+   0.4697,
+   0.4073,
+   0.3772
+  ]
+ },
+ {
+  "id": "link_0016.png",
+  "score": 3.6847128868103027,
+  "src": "wellcome_ybhnthrm.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ybhnthrm.jpg",
+  "y": 128,
+  "x": 64,
+  "side": 64,
+  "angle": 109.7,
+  "elongation": 11.53,
+  "coverage": 0.081,
+  "mean": [
+   0.6118,
+   0.3866,
+   0.1491
+  ]
+ },
+ {
+  "id": "link_0017.png",
+  "score": 3.6393043994903564,
+  "src": "wellcome_myaq7au4.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_myaq7au4.jpg",
+  "y": 64,
+  "x": 128,
+  "side": 64,
+  "angle": -148.5,
+  "elongation": 10.84,
+  "coverage": 0.109,
+  "mean": [
+   0.4197,
+   0.4169,
+   0.4457
+  ]
+ },
+ {
+  "id": "link_0018.png",
+  "score": 3.6116201877593994,
+  "src": "wellcome_qp8mva4t.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_qp8mva4t.jpg",
+  "y": 320,
+  "x": 192,
+  "side": 64,
+  "angle": 175.9,
+  "elongation": 9.4,
+  "coverage": 0.082,
+  "mean": [
+   0.1336,
+   0.4945,
+   0.4952
+  ]
+ },
+ {
+  "id": "link_0019.png",
+  "score": 3.5987353324890137,
+  "src": "cell_0217.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0217.jpg",
+  "y": 192,
+  "x": 96,
+  "side": 64,
+  "angle": 155.3,
+  "elongation": 14.72,
+  "coverage": 0.061,
+  "mean": [
+   0.3676,
+   0.4301,
+   0.4532
+  ]
+ },
+ {
+  "id": "link_0020.png",
+  "score": 3.551135301589966,
+  "src": "wellcome_gyvctkya.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_gyvctkya.jpg",
+  "y": 192,
+  "x": 256,
+  "side": 64,
+  "angle": -165.8,
+  "elongation": 7.14,
+  "coverage": 0.176,
+  "mean": [
+   0.2814,
+   0.4459,
+   0.5463
+  ]
+ },
+ {
+  "id": "link_0021.png",
+  "score": 3.3563389778137207,
+  "src": "cell_0077.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0077.jpg",
+  "y": 128,
+  "x": 320,
+  "side": 64,
+  "angle": 123.4,
+  "elongation": 9.44,
+  "coverage": 0.062,
+  "mean": [
+   0.2475,
+   0.3804,
+   0.8868
+  ]
+ },
+ {
+  "id": "link_0022.png",
+  "score": 3.296602964401245,
+  "src": "wellcome_w3suv9z9.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_w3suv9z9.jpg",
+  "y": 160,
+  "x": 320,
+  "side": 64,
+  "angle": 89.8,
+  "elongation": 6.82,
+  "coverage": 0.123,
+  "mean": [
+   0.5898,
+   0.3384,
+   0.6912
+  ]
+ },
+ {
+  "id": "link_0023.png",
+  "score": 3.2097456455230713,
+  "src": "cell_0016.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0016.jpg",
+  "y": 352,
+  "x": 64,
+  "side": 64,
+  "angle": 61.9,
+  "elongation": 11.28,
+  "coverage": 0.094,
+  "mean": [
+   0.2639,
+   0.4286,
+   0.6535
+  ]
+ },
+ {
+  "id": "link_0024.png",
+  "score": 3.2025959491729736,
+  "src": "wellcome_yc2aure9.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_yc2aure9.jpg",
+  "y": 160,
+  "x": 256,
+  "side": 64,
+  "angle": 119.3,
+  "elongation": 7.95,
+  "coverage": 0.068,
+  "mean": [
+   0.5313,
+   0.3828,
+   0.4387
+  ]
+ },
+ {
+  "id": "link_0025.png",
+  "score": 3.1320526599884033,
+  "src": "wellcome_dcx6skr6.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_dcx6skr6.jpg",
+  "y": 352,
+  "x": 96,
+  "side": 64,
+  "angle": 80.5,
+  "elongation": 9.25,
+  "coverage": 0.116,
+  "mean": [
+   0.4027,
+   0.4027,
+   0.4027
+  ]
+ },
+ {
+  "id": "link_0026.png",
+  "score": 3.130910873413086,
+  "src": "cell_0147.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0147.jpg",
+  "y": 288,
+  "x": 288,
+  "side": 64,
+  "angle": 70.4,
+  "elongation": 13.74,
+  "coverage": 0.071,
+  "mean": [
+   0.2083,
+   0.4666,
+   0.5512
+  ]
+ },
+ {
+  "id": "link_0027.png",
+  "score": 3.1223623752593994,
+  "src": "cell_0214.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0214.jpg",
+  "y": 256,
+  "x": 320,
+  "side": 64,
+  "angle": 96.3,
+  "elongation": 12.09,
+  "coverage": 0.107,
+  "mean": [
+   0.4645,
+   0.4038,
+   0.404
+  ]
+ },
+ {
+  "id": "link_0028.png",
+  "score": 3.1202194690704346,
+  "src": "cell_0115.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0115.jpg",
+  "y": 128,
+  "x": 320,
+  "side": 64,
+  "angle": 98.6,
+  "elongation": 13.03,
+  "coverage": 0.064,
+  "mean": [
+   0.4324,
+   0.4113,
+   0.4381
+  ]
+ },
+ {
+  "id": "link_0029.png",
+  "score": 3.119840621948242,
+  "src": "wellcome_z9xt5wpq.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_z9xt5wpq.jpg",
+  "y": 128,
+  "x": 288,
+  "side": 64,
+  "angle": 132.7,
+  "elongation": 12.86,
+  "coverage": 0.067,
+  "mean": [
+   0.5069,
+   0.4211,
+   0.1332
+  ]
+ },
+ {
+  "id": "link_0030.png",
+  "score": 3.1038658618927,
+  "src": "cell_0476.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0476.jpg",
+  "y": 224,
+  "x": 96,
+  "side": 64,
+  "angle": -153.0,
+  "elongation": 7.88,
+  "coverage": 0.113,
+  "mean": [
+   0.584,
+   0.3646,
+   0.4419
+  ]
+ },
+ {
+  "id": "link_0031.png",
+  "score": 3.0817153453826904,
+  "src": "cell_0295.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0295.jpg",
+  "y": 128,
+  "x": 96,
+  "side": 64,
+  "angle": 103.1,
+  "elongation": 7.26,
+  "coverage": 0.181,
+  "mean": [
+   0.6336,
+   0.3447,
+   0.4687
+  ]
+ },
+ {
+  "id": "link_0032.png",
+  "score": 3.0736982822418213,
+  "src": "wellcome_sdxxjsd7.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_sdxxjsd7.jpg",
+  "y": 64,
+  "x": 256,
+  "side": 64,
+  "angle": 149.7,
+  "elongation": 8.47,
+  "coverage": 0.091,
+  "mean": [
+   0.4353,
+   0.3867,
+   0.4353
+  ]
+ },
+ {
+  "id": "link_0033.png",
+  "score": 3.036777973175049,
+  "src": "cell_0331.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0331.jpg",
+  "y": 224,
+  "x": 160,
+  "side": 64,
+  "angle": 141.9,
+  "elongation": 8.5,
+  "coverage": 0.068,
+  "mean": [
+   0.3055,
+   0.4487,
+   0.4525
+  ]
+ },
+ {
+  "id": "link_0034.png",
+  "score": 2.971620559692383,
+  "src": "cell_0370.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0370.jpg",
+  "y": 352,
+  "x": 352,
+  "side": 64,
+  "angle": -157.9,
+  "elongation": 6.69,
+  "coverage": 0.11,
+  "mean": [
+   0.2821,
+   0.4662,
+   0.3464
+  ]
+ },
+ {
+  "id": "link_0035.png",
+  "score": 2.960223913192749,
+  "src": "wellcome_wed7gbdm.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_wed7gbdm.jpg",
+  "y": 128,
+  "x": 352,
+  "side": 64,
+  "angle": 73.3,
+  "elongation": 7.59,
+  "coverage": 0.078,
+  "mean": [
+   0.6467,
+   0.3708,
+   0.1493
+  ]
+ },
+ {
+  "id": "link_0036.png",
+  "score": 2.9576923847198486,
+  "src": "cell_0216.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0216.jpg",
+  "y": 64,
+  "x": 128,
+  "side": 64,
+  "angle": 179.6,
+  "elongation": 5.72,
+  "coverage": 0.205,
+  "mean": [
+   0.5896,
+   0.3468,
+   0.5092
+  ]
+ },
+ {
+  "id": "link_0037.png",
+  "score": 2.945126533508301,
+  "src": "cell_0026.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0026.jpg",
+  "y": 256,
+  "x": 256,
+  "side": 64,
+  "angle": 163.5,
+  "elongation": 12.96,
+  "coverage": 0.087,
+  "mean": [
+   0.4864,
+   0.3937,
+   0.4536
+  ]
+ },
+ {
+  "id": "link_0038.png",
+  "score": 2.822150945663452,
+  "src": "wellcome_g9wy3maf.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_g9wy3maf.jpg",
+  "y": 256,
+  "x": 192,
+  "side": 64,
+  "angle": 113.2,
+  "elongation": 11.71,
+  "coverage": 0.122,
+  "mean": [
+   0.3755,
+   0.4193,
+   0.4578
+  ]
+ },
+ {
+  "id": "link_0039.png",
+  "score": 2.8185133934020996,
+  "src": "wellcome_gtnahm5j.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_gtnahm5j.jpg",
+  "y": 256,
+  "x": 352,
+  "side": 64,
+  "angle": 58.8,
+  "elongation": 10.94,
+  "coverage": 0.061,
+  "mean": [
+   0.7117,
+   0.1717,
+   0.1526
+  ]
+ },
+ {
+  "id": "link_0040.png",
+  "score": 2.7557525634765625,
+  "src": "cell_0258.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0258.jpg",
+  "y": 320,
+  "x": 224,
+  "side": 64,
+  "angle": 89.0,
+  "elongation": 6.44,
+  "coverage": 0.193,
+  "mean": [
+   0.3664,
+   0.4292,
+   0.4652
+  ]
+ },
+ {
+  "id": "link_0041.png",
+  "score": 2.728867530822754,
+  "src": "cell_0320.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0320.jpg",
+  "y": 192,
+  "x": 64,
+  "side": 64,
+  "angle": 83.0,
+  "elongation": 9.56,
+  "coverage": 0.175,
+  "mean": [
+   0.3908,
+   0.3908,
+   0.3908
+  ]
+ },
+ {
+  "id": "link_0042.png",
+  "score": 2.716637372970581,
+  "src": "wellcome_bzuvkcrr.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bzuvkcrr.jpg",
+  "y": 192,
+  "x": 256,
+  "side": 128,
+  "angle": 122.6,
+  "elongation": 7.97,
+  "coverage": 0.132,
+  "mean": [
+   0.177,
+   0.5173,
+   0.14
+  ]
+ },
+ {
+  "id": "link_0043.png",
+  "score": 2.7043299674987793,
+  "src": "wellcome_eh4g8hxr.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_eh4g8hxr.jpg",
+  "y": 256,
+  "x": 192,
+  "side": 128,
+  "angle": -165.7,
+  "elongation": 12.26,
+  "coverage": 0.088,
+  "mean": [
+   0.5697,
+   0.3835,
+   0.3162
+  ]
+ },
+ {
+  "id": "link_0044.png",
+  "score": 2.6663167476654053,
+  "src": "wellcome_tksk4z6a.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_tksk4z6a.jpg",
+  "y": 352,
+  "x": 352,
+  "side": 64,
+  "angle": -173.0,
+  "elongation": 6.97,
+  "coverage": 0.097,
+  "mean": [
+   0.3796,
+   0.4252,
+   0.4351
+  ]
+ },
+ {
+  "id": "link_0045.png",
+  "score": 2.644864559173584,
+  "src": "wellcome_fdawx9jg.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_fdawx9jg.jpg",
+  "y": 352,
+  "x": 192,
+  "side": 64,
+  "angle": 94.5,
+  "elongation": 6.4,
+  "coverage": 0.106,
+  "mean": [
+   0.4082,
+   0.4082,
+   0.4082
+  ]
+ },
+ {
+  "id": "link_0046.png",
+  "score": 2.636958360671997,
+  "src": "wellcome_yz47vq6k.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_yz47vq6k.jpg",
+  "y": 128,
+  "x": 224,
+  "side": 64,
+  "angle": 150.2,
+  "elongation": 5.45,
+  "coverage": 0.073,
+  "mean": [
+   0.769,
+   0.2789,
+   0.1563
+  ]
+ },
+ {
+  "id": "link_0047.png",
+  "score": 2.612604856491089,
+  "src": "cell_0171.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0171.jpg",
+  "y": 128,
+  "x": 128,
+  "side": 64,
+  "angle": 94.5,
+  "elongation": 4.75,
+  "coverage": 0.185,
+  "mean": [
+   0.1844,
+   0.4225,
+   0.78
+  ]
+ },
+ {
+  "id": "link_0048.png",
+  "score": 2.5790247917175293,
+  "src": "cell_0440.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0440.jpg",
+  "y": 288,
+  "x": 160,
+  "side": 64,
+  "angle": 88.3,
+  "elongation": 16.62,
+  "coverage": 0.105,
+  "mean": [
+   0.3824,
+   0.4067,
+   0.5706
+  ]
+ },
+ {
+  "id": "link_0049.png",
+  "score": 2.5135700702667236,
+  "src": "cell_0165.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0165.jpg",
+  "y": 160,
+  "x": 64,
+  "side": 64,
+  "angle": 140.1,
+  "elongation": 7.99,
+  "coverage": 0.162,
+  "mean": [
+   0.561,
+   0.3446,
+   0.622
+  ]
+ },
+ {
+  "id": "link_0050.png",
+  "score": 2.504631519317627,
+  "src": "wellcome_bnwx6h6f.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bnwx6h6f.jpg",
+  "y": 256,
+  "x": 288,
+  "side": 64,
+  "angle": 49.6,
+  "elongation": 7.69,
+  "coverage": 0.134,
+  "mean": [
+   0.5226,
+   0.3326,
+   0.1448
+  ]
+ },
+ {
+  "id": "link_0051.png",
+  "score": 2.4920389652252197,
+  "src": "cell_0497.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0497.jpg",
+  "y": 192,
+  "x": 256,
+  "side": 64,
+  "angle": -153.6,
+  "elongation": 7.73,
+  "coverage": 0.147,
+  "mean": [
+   0.2942,
+   0.1831,
+   0.2131
+  ]
+ },
+ {
+  "id": "link_0052.png",
+  "score": 2.491189479827881,
+  "src": "wellcome_jjncwhsq.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_jjncwhsq.jpg",
+  "y": 144,
+  "x": 192,
+  "side": 96,
+  "angle": 83.0,
+  "elongation": 7.6,
+  "coverage": 0.168,
+  "mean": [
+   0.2065,
+   0.5095,
+   0.1391
+  ]
+ },
+ {
+  "id": "link_0053.png",
+  "score": 2.489762306213379,
+  "src": "cell_0322.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0322.jpg",
+  "y": 96,
+  "x": 96,
+  "side": 96,
+  "angle": 176.4,
+  "elongation": 5.55,
+  "coverage": 0.112,
+  "mean": [
+   0.531,
+   0.3894,
+   0.3709
+  ]
+ },
+ {
+  "id": "link_0054.png",
+  "score": 2.4540438652038574,
+  "src": "wellcome_m5jk4jg7.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_m5jk4jg7.jpg",
+  "y": 192,
+  "x": 256,
+  "side": 128,
+  "angle": 136.0,
+  "elongation": 10.85,
+  "coverage": 0.078,
+  "mean": [
+   0.4378,
+   0.4191,
+   0.3501
+  ]
+ },
+ {
+  "id": "link_0055.png",
+  "score": 2.446558952331543,
+  "src": "cell_0185.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0185.jpg",
+  "y": 320,
+  "x": 352,
+  "side": 64,
+  "angle": 155.1,
+  "elongation": 6.66,
+  "coverage": 0.154,
+  "mean": [
+   0.3822,
+   0.4274,
+   0.4222
+  ]
+ },
+ {
+  "id": "link_0056.png",
+  "score": 2.4065070152282715,
+  "src": "cell_0275.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0275.jpg",
+  "y": 288,
+  "x": 352,
+  "side": 64,
+  "angle": -163.3,
+  "elongation": 7.62,
+  "coverage": 0.175,
+  "mean": [
+   0.4506,
+   0.4331,
+   0.1772
+  ]
+ },
+ {
+  "id": "link_0057.png",
+  "score": 2.3957836627960205,
+  "src": "cell_0175.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0175.jpg",
+  "y": 352,
+  "x": 256,
+  "side": 64,
+  "angle": 86.6,
+  "elongation": 12.08,
+  "coverage": 0.061,
+  "mean": [
+   0.348,
+   0.4327,
+   0.4751
+  ]
+ },
+ {
+  "id": "link_0058.png",
+  "score": 2.3828940391540527,
+  "src": "wellcome_xkrqjbvv.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_xkrqjbvv.jpg",
+  "y": 160,
+  "x": 288,
+  "side": 64,
+  "angle": 123.2,
+  "elongation": 8.07,
+  "coverage": 0.167,
+  "mean": [
+   0.2045,
+   0.502,
+   0.205
+  ]
+ },
+ {
+  "id": "link_0059.png",
+  "score": 2.3658714294433594,
+  "src": "cell_0406.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0406.jpg",
+  "y": 288,
+  "x": 320,
+  "side": 64,
+  "angle": 150.4,
+  "elongation": 6.4,
+  "coverage": 0.071,
+  "mean": [
+   0.3327,
+   0.4435,
+   0.4151
+  ]
+ },
+ {
+  "id": "link_0060.png",
+  "score": 2.337833881378174,
+  "src": "wellcome_d2mxf2x4.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_d2mxf2x4.jpg",
+  "y": 256,
+  "x": 256,
+  "side": 128,
+  "angle": -144.0,
+  "elongation": 6.53,
+  "coverage": 0.078,
+  "mean": [
+   0.4677,
+   0.337,
+   0.343
+  ]
+ },
+ {
+  "id": "link_0061.png",
+  "score": 2.2951650619506836,
+  "src": "wellcome_j8dgppn9.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_j8dgppn9.jpg",
+  "y": 240,
+  "x": 96,
+  "side": 96,
+  "angle": -146.4,
+  "elongation": 5.72,
+  "coverage": 0.153,
+  "mean": [
+   0.4673,
+   0.4,
+   0.4673
+  ]
+ },
+ {
+  "id": "link_0062.png",
+  "score": 2.2864327430725098,
+  "src": "cell_0462.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0462.jpg",
+  "y": 160,
+  "x": 160,
+  "side": 64,
+  "angle": -135.7,
+  "elongation": 6.03,
+  "coverage": 0.201,
+  "mean": [
+   0.3798,
+   0.4268,
+   0.4321
+  ]
+ },
+ {
+  "id": "link_0063.png",
+  "score": 2.271970510482788,
+  "src": "cell_0475.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0475.jpg",
+  "y": 240,
+  "x": 144,
+  "side": 96,
+  "angle": 147.4,
+  "elongation": 9.14,
+  "coverage": 0.136,
+  "mean": [
+   0.2362,
+   0.2532,
+   0.2181
+  ]
+ },
+ {
+  "id": "link_0064.png",
+  "score": 2.200803279876709,
+  "src": "wellcome_yyrq5xg2.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_yyrq5xg2.jpg",
+  "y": 160,
+  "x": 224,
+  "side": 64,
+  "angle": -147.9,
+  "elongation": 6.42,
+  "coverage": 0.169,
+  "mean": [
+   0.1778,
+   0.4707,
+   0.5728
+  ]
+ },
+ {
+  "id": "link_0065.png",
+  "score": 2.1903419494628906,
+  "src": "cell_0292.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0292.jpg",
+  "y": 224,
+  "x": 352,
+  "side": 64,
+  "angle": 127.5,
+  "elongation": 12.9,
+  "coverage": 0.095,
+  "mean": [
+   0.4969,
+   0.3973,
+   0.3934
+  ]
+ },
+ {
+  "id": "link_0066.png",
+  "score": 2.1876204013824463,
+  "src": "wellcome_ycxway26.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ycxway26.jpg",
+  "y": 288,
+  "x": 320,
+  "side": 64,
+  "angle": 73.2,
+  "elongation": 4.12,
+  "coverage": 0.075,
+  "mean": [
+   0.3174,
+   0.4583,
+   0.2988
+  ]
+ },
+ {
+  "id": "link_0067.png",
+  "score": 2.160417079925537,
+  "src": "cell_0050.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0050.jpg",
+  "y": 192,
+  "x": 192,
+  "side": 96,
+  "angle": -157.3,
+  "elongation": 8.88,
+  "coverage": 0.106,
+  "mean": [
+   0.4445,
+   0.3634,
+   0.8082
+  ]
+ },
+ {
+  "id": "link_0068.png",
+  "score": 2.1529877185821533,
+  "src": "cell_0028.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0028.jpg",
+  "y": 64,
+  "x": 288,
+  "side": 64,
+  "angle": -142.2,
+  "elongation": 13.55,
+  "coverage": 0.072,
+  "mean": [
+   0.4707,
+   0.3921,
+   0.5165
+  ]
+ },
+ {
+  "id": "link_0069.png",
+  "score": 2.14689302444458,
+  "src": "wellcome_ttucprwr.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ttucprwr.jpg",
+  "y": 320,
+  "x": 288,
+  "side": 64,
+  "angle": 141.7,
+  "elongation": 7.69,
+  "coverage": 0.092,
+  "mean": [
+   0.7404,
+   0.2642,
+   0.8797
+  ]
+ },
+ {
+  "id": "link_0070.png",
+  "score": 2.126039743423462,
+  "src": "cell_0289.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0289.jpg",
+  "y": 64,
+  "x": 320,
+  "side": 64,
+  "angle": 171.3,
+  "elongation": 4.13,
+  "coverage": 0.131,
+  "mean": [
+   0.4647,
+   0.3858,
+   0.5931
+  ]
+ },
+ {
+  "id": "link_0071.png",
+  "score": 2.115767240524292,
+  "src": "cell_0259.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0259.jpg",
+  "y": 288,
+  "x": 240,
+  "side": 96,
+  "angle": -172.1,
+  "elongation": 6.36,
+  "coverage": 0.17,
+  "mean": [
+   0.4184,
+   0.4184,
+   0.4184
+  ]
+ },
+ {
+  "id": "link_0072.png",
+  "score": 2.1035969257354736,
+  "src": "wellcome_kxujjvs4.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_kxujjvs4.jpg",
+  "y": 192,
+  "x": 64,
+  "side": 64,
+  "angle": 179.1,
+  "elongation": 6.21,
+  "coverage": 0.116,
+  "mean": [
+   0.6264,
+   0.1874,
+   0.5816
+  ]
+ },
+ {
+  "id": "link_0073.png",
+  "score": 2.094625949859619,
+  "src": "cell_0046.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0046.jpg",
+  "y": 64,
+  "x": 288,
+  "side": 64,
+  "angle": 97.6,
+  "elongation": 8.22,
+  "coverage": 0.146,
+  "mean": [
+   0.2562,
+   0.4445,
+   0.6167
+  ]
+ },
+ {
+  "id": "link_0074.png",
+  "score": 2.0748541355133057,
+  "src": "cell_0009.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0009.jpg",
+  "y": 128,
+  "x": 256,
+  "side": 64,
+  "angle": -144.3,
+  "elongation": 11.44,
+  "coverage": 0.138,
+  "mean": [
+   0.418,
+   0.418,
+   0.418
+  ]
+ },
+ {
+  "id": "link_0075.png",
+  "score": 2.042067527770996,
+  "src": "wellcome_pfgepr8j.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_pfgepr8j.jpg",
+  "y": 64,
+  "x": 96,
+  "side": 64,
+  "angle": 173.3,
+  "elongation": 6.51,
+  "coverage": 0.082,
+  "mean": [
+   0.1612,
+   0.4016,
+   0.714
+  ]
+ },
+ {
+  "id": "link_0076.png",
+  "score": 2.0312294960021973,
+  "src": "wellcome_znuppnwb.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_znuppnwb.jpg",
+  "y": 128,
+  "x": 64,
+  "side": 64,
+  "angle": -144.0,
+  "elongation": 4.2,
+  "coverage": 0.066,
+  "mean": [
+   0.8383,
+   0.2522,
+   0.4841
+  ]
+ },
+ {
+  "id": "link_0077.png",
+  "score": 2.019881248474121,
+  "src": "cell_0340.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0340.jpg",
+  "y": 64,
+  "x": 224,
+  "side": 64,
+  "angle": -175.1,
+  "elongation": 5.6,
+  "coverage": 0.183,
+  "mean": [
+   0.3786,
+   0.4594,
+   0.127
+  ]
+ },
+ {
+  "id": "link_0078.png",
+  "score": 2.0187618732452393,
+  "src": "cell_0195.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0195.jpg",
+  "y": 320,
+  "x": 320,
+  "side": 128,
+  "angle": 168.5,
+  "elongation": 5.28,
+  "coverage": 0.117,
+  "mean": [
+   0.5008,
+   0.2995,
+   0.2803
+  ]
+ },
+ {
+  "id": "link_0079.png",
+  "score": 2.008798360824585,
+  "src": "wellcome_a9hxpdya.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_a9hxpdya.jpg",
+  "y": 160,
+  "x": 320,
+  "side": 64,
+  "angle": 77.7,
+  "elongation": 7.44,
+  "coverage": 0.153,
+  "mean": [
+   0.6862,
+   0.262,
+   0.1454
+  ]
+ },
+ {
+  "id": "link_0080.png",
+  "score": 2.0082359313964844,
+  "src": "cell_0020.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0020.jpg",
+  "y": 64,
+  "x": 256,
+  "side": 64,
+  "angle": 73.5,
+  "elongation": 15.9,
+  "coverage": 0.109,
+  "mean": [
+   0.2566,
+   0.4521,
+   0.5437
+  ]
+ },
+ {
+  "id": "link_0081.png",
+  "score": 1.9929134845733643,
+  "src": "cell_0325.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0325.jpg",
+  "y": 320,
+  "x": 96,
+  "side": 64,
+  "angle": 45.0,
+  "elongation": 5.17,
+  "coverage": 0.178,
+  "mean": [
+   0.5592,
+   0.3769,
+   0.3989
+  ]
+ },
+ {
+  "id": "link_0082.png",
+  "score": 1.9764165878295898,
+  "src": "wellcome_nwwxkxms.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_nwwxkxms.jpg",
+  "y": 288,
+  "x": 192,
+  "side": 64,
+  "angle": 113.8,
+  "elongation": 7.27,
+  "coverage": 0.203,
+  "mean": [
+   0.3392,
+   0.4381,
+   0.4584
+  ]
+ },
+ {
+  "id": "link_0083.png",
+  "score": 1.9755111932754517,
+  "src": "wellcome_apsber4d.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_apsber4d.jpg",
+  "y": 288,
+  "x": 192,
+  "side": 96,
+  "angle": -142.1,
+  "elongation": 5.73,
+  "coverage": 0.126,
+  "mean": [
+   0.4094,
+   0.4094,
+   0.4094
+  ]
+ },
+ {
+  "id": "link_0084.png",
+  "score": 1.9673744440078735,
+  "src": "wellcome_fxa5zk96.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_fxa5zk96.jpg",
+  "y": 160,
+  "x": 256,
+  "side": 64,
+  "angle": -174.2,
+  "elongation": 6.14,
+  "coverage": 0.231,
+  "mean": [
+   0.3229,
+   0.4444,
+   0.4424
+  ]
+ },
+ {
+  "id": "link_0085.png",
+  "score": 1.9298710823059082,
+  "src": "cell_0096.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0096.jpg",
+  "y": 128,
+  "x": 128,
+  "side": 64,
+  "angle": 175.4,
+  "elongation": 3.51,
+  "coverage": 0.122,
+  "mean": [
+   0.2818,
+   0.4479,
+   0.4763
+  ]
+ },
+ {
+  "id": "link_0086.png",
+  "score": 1.9180285930633545,
+  "src": "cell_0312.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0312.jpg",
+  "y": 96,
+  "x": 336,
+  "side": 96,
+  "angle": -167.9,
+  "elongation": 7.78,
+  "coverage": 0.116,
+  "mean": [
+   0.8145,
+   0.2493,
+   0.4634
+  ]
+ },
+ {
+  "id": "link_0087.png",
+  "score": 1.9114079475402832,
+  "src": "wellcome_srpnrvek.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_srpnrvek.jpg",
+  "y": 352,
+  "x": 288,
+  "side": 64,
+  "angle": 179.8,
+  "elongation": 6.76,
+  "coverage": 0.104,
+  "mean": [
+   0.1636,
+   0.5118,
+   0.2392
+  ]
+ },
+ {
+  "id": "link_0088.png",
+  "score": 1.8928322792053223,
+  "src": "wellcome_pyf4tt6d.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_pyf4tt6d.jpg",
+  "y": 224,
+  "x": 288,
+  "side": 64,
+  "angle": -154.2,
+  "elongation": 5.38,
+  "coverage": 0.151,
+  "mean": [
+   0.4075,
+   0.4215,
+   0.2492
+  ]
+ },
+ {
+  "id": "link_0089.png",
+  "score": 1.8862119913101196,
+  "src": "cell_0329.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0329.jpg",
+  "y": 96,
+  "x": 64,
+  "side": 64,
+  "angle": 82.1,
+  "elongation": 8.59,
+  "coverage": 0.087,
+  "mean": [
+   0.3969,
+   0.4202,
+   0.4673
+  ]
+ },
+ {
+  "id": "link_0090.png",
+  "score": 1.88298499584198,
+  "src": "cell_0125.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0125.jpg",
+  "y": 64,
+  "x": 192,
+  "side": 64,
+  "angle": 60.3,
+  "elongation": 3.71,
+  "coverage": 0.062,
+  "mean": [
+   0.4463,
+   0.4281,
+   0.2456
+  ]
+ },
+ {
+  "id": "link_0091.png",
+  "score": 1.872135043144226,
+  "src": "cell_0007.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0007.jpg",
+  "y": 192,
+  "x": 288,
+  "side": 96,
+  "angle": -160.2,
+  "elongation": 5.81,
+  "coverage": 0.222,
+  "mean": [
+   0.3067,
+   0.4477,
+   0.4245
+  ]
+ },
+ {
+  "id": "link_0092.png",
+  "score": 1.829042673110962,
+  "src": "wellcome_n25nu44b.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_n25nu44b.jpg",
+  "y": 320,
+  "x": 64,
+  "side": 64,
+  "angle": 84.3,
+  "elongation": 3.94,
+  "coverage": 0.098,
+  "mean": [
+   0.4619,
+   0.4353,
+   0.1242
+  ]
+ },
+ {
+  "id": "link_0093.png",
+  "score": 1.8257607221603394,
+  "src": "wellcome_n4shmffn.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_n4shmffn.jpg",
+  "y": 352,
+  "x": 64,
+  "side": 64,
+  "angle": -141.8,
+  "elongation": 5.61,
+  "coverage": 0.168,
+  "mean": [
+   0.5508,
+   0.4057,
+   0.154
+  ]
+ },
+ {
+  "id": "link_0094.png",
+  "score": 1.8007019758224487,
+  "src": "cell_0094.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0094.jpg",
+  "y": 224,
+  "x": 352,
+  "side": 64,
+  "angle": -168.0,
+  "elongation": 4.62,
+  "coverage": 0.189,
+  "mean": [
+   0.504,
+   0.3951,
+   0.4025
+  ]
+ },
+ {
+  "id": "link_0095.png",
+  "score": 1.7980166673660278,
+  "src": "cell_0081.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0081.jpg",
+  "y": 160,
+  "x": 256,
+  "side": 64,
+  "angle": -144.7,
+  "elongation": 6.22,
+  "coverage": 0.11,
+  "mean": [
+   0.5563,
+   0.3738,
+   0.4404
+  ]
+ },
+ {
+  "id": "link_0096.png",
+  "score": 1.7888153791427612,
+  "src": "wellcome_jxp92242.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_jxp92242.jpg",
+  "y": 96,
+  "x": 240,
+  "side": 96,
+  "angle": -150.8,
+  "elongation": 5.91,
+  "coverage": 0.196,
+  "mean": [
+   0.4685,
+   0.3921,
+   0.344
+  ]
+ },
+ {
+  "id": "link_0097.png",
+  "score": 1.7868165969848633,
+  "src": "cell_0207.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0207.jpg",
+  "y": 64,
+  "x": 352,
+  "side": 64,
+  "angle": 51.3,
+  "elongation": 5.37,
+  "coverage": 0.249,
+  "mean": [
+   0.4138,
+   0.4218,
+   0.3955
+  ]
+ },
+ {
+  "id": "link_0098.png",
+  "score": 1.7785215377807617,
+  "src": "wellcome_a5963cza.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_a5963cza.jpg",
+  "y": 144,
+  "x": 240,
+  "side": 96,
+  "angle": -175.8,
+  "elongation": 4.06,
+  "coverage": 0.093,
+  "mean": [
+   0.5371,
+   0.3859,
+   0.2687
+  ]
+ },
+ {
+  "id": "link_0099.png",
+  "score": 1.7733023166656494,
+  "src": "wellcome_egdtym9n.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_egdtym9n.jpg",
+  "y": 224,
+  "x": 352,
+  "side": 64,
+  "angle": -144.8,
+  "elongation": 5.77,
+  "coverage": 0.155,
+  "mean": [
+   0.3823,
+   0.4252,
+   0.4619
+  ]
+ },
+ {
+  "id": "link_0100.png",
+  "score": 1.7643464803695679,
+  "src": "cell_0011.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0011.jpg",
+  "y": 352,
+  "x": 64,
+  "side": 64,
+  "angle": 120.4,
+  "elongation": 4.05,
+  "coverage": 0.118,
+  "mean": [
+   0.2167,
+   0.4691,
+   0.4999
+  ]
+ },
+ {
+  "id": "link_0101.png",
+  "score": 1.7459555864334106,
+  "src": "cell_0018.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0018.jpg",
+  "y": 352,
+  "x": 128,
+  "side": 64,
+  "angle": 128.2,
+  "elongation": 7.8,
+  "coverage": 0.096,
+  "mean": [
+   0.1545,
+   0.4891,
+   0.4841
+  ]
+ },
+ {
+  "id": "link_0102.png",
+  "score": 1.7388991117477417,
+  "src": "cell_0082.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0082.jpg",
+  "y": 320,
+  "x": 256,
+  "side": 64,
+  "angle": 107.7,
+  "elongation": 12.37,
+  "coverage": 0.089,
+  "mean": [
+   0.4329,
+   0.4203,
+   0.3488
+  ]
+ },
+ {
+  "id": "link_0103.png",
+  "score": 1.6983777284622192,
+  "src": "wellcome_skbbp3af.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_skbbp3af.jpg",
+  "y": 240,
+  "x": 192,
+  "side": 96,
+  "angle": -159.2,
+  "elongation": 4.18,
+  "coverage": 0.114,
+  "mean": [
+   0.3624,
+   0.4589,
+   0.1564
+  ]
+ },
+ {
+  "id": "link_0104.png",
+  "score": 1.6964720487594604,
+  "src": "wellcome_eb5zsb32.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_eb5zsb32.jpg",
+  "y": 352,
+  "x": 352,
+  "side": 64,
+  "angle": -162.7,
+  "elongation": 3.42,
+  "coverage": 0.102,
+  "mean": [
+   0.3916,
+   0.4342,
+   0.3418
+  ]
+ },
+ {
+  "id": "link_0105.png",
+  "score": 1.6962491273880005,
+  "src": "cell_0212.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0212.jpg",
+  "y": 144,
+  "x": 192,
+  "side": 96,
+  "angle": 143.0,
+  "elongation": 6.09,
+  "coverage": 0.213,
+  "mean": [
+   0.4396,
+   0.4199,
+   0.3424
+  ]
+ },
+ {
+  "id": "link_0106.png",
+  "score": 1.6425529718399048,
+  "src": "wellcome_hqzfmrag.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_hqzfmrag.jpg",
+  "y": 64,
+  "x": 288,
+  "side": 64,
+  "angle": 148.0,
+  "elongation": 6.7,
+  "coverage": 0.1,
+  "mean": [
+   0.6536,
+   0.1167,
+   0.1297
+  ]
+ },
+ {
+  "id": "link_0107.png",
+  "score": 1.639142632484436,
+  "src": "cell_0172.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0172.jpg",
+  "y": 224,
+  "x": 320,
+  "side": 64,
+  "angle": 80.0,
+  "elongation": 4.07,
+  "coverage": 0.147,
+  "mean": [
+   0.4031,
+   0.419,
+   0.371
+  ]
+ },
+ {
+  "id": "link_0108.png",
+  "score": 1.6304471492767334,
+  "src": "cell_0174.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0174.jpg",
+  "y": 320,
+  "x": 224,
+  "side": 64,
+  "angle": -146.1,
+  "elongation": 5.27,
+  "coverage": 0.182,
+  "mean": [
+   0.5889,
+   0.3259,
+   0.7115
+  ]
+ },
+ {
+  "id": "link_0109.png",
+  "score": 1.629935383796692,
+  "src": "wellcome_cgusqkk3.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_cgusqkk3.jpg",
+  "y": 64,
+  "x": 64,
+  "side": 64,
+  "angle": -177.7,
+  "elongation": 3.69,
+  "coverage": 0.105,
+  "mean": [
+   0.6146,
+   0.3416,
+   0.296
+  ]
+ },
+ {
+  "id": "link_0110.png",
+  "score": 1.6283364295959473,
+  "src": "cell_0071.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0071.jpg",
+  "y": 320,
+  "x": 352,
+  "side": 64,
+  "angle": 79.1,
+  "elongation": 8.18,
+  "coverage": 0.077,
+  "mean": [
+   0.1867,
+   0.4888,
+   0.4119
+  ]
+ },
+ {
+  "id": "link_0111.png",
+  "score": 1.623295783996582,
+  "src": "wellcome_nueypq3r.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_nueypq3r.jpg",
+  "y": 192,
+  "x": 192,
+  "side": 64,
+  "angle": -179.5,
+  "elongation": 6.24,
+  "coverage": 0.133,
+  "mean": [
+   0.5711,
+   0.3688,
+   0.1686
+  ]
+ },
+ {
+  "id": "link_0112.png",
+  "score": 1.6014926433563232,
+  "src": "cell_0409.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0409.jpg",
+  "y": 320,
+  "x": 64,
+  "side": 64,
+  "angle": 127.9,
+  "elongation": 3.44,
+  "coverage": 0.214,
+  "mean": [
+   0.6908,
+   0.3018,
+   0.6856
+  ]
+ },
+ {
+  "id": "link_0113.png",
+  "score": 1.6002018451690674,
+  "src": "wellcome_heqnfwwu.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_heqnfwwu.jpg",
+  "y": 192,
+  "x": 192,
+  "side": 64,
+  "angle": -139.0,
+  "elongation": 4.02,
+  "coverage": 0.11,
+  "mean": [
+   0.7417,
+   0.3349,
+   0.285
+  ]
+ },
+ {
+  "id": "link_0114.png",
+  "score": 1.5879603624343872,
+  "src": "cell_0348.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0348.jpg",
+  "y": 352,
+  "x": 64,
+  "side": 64,
+  "angle": 146.2,
+  "elongation": 4.41,
+  "coverage": 0.228,
+  "mean": [
+   0.4255,
+   0.4019,
+   0.5589
+  ]
+ },
+ {
+  "id": "link_0115.png",
+  "score": 1.5844874382019043,
+  "src": "wellcome_fab5am8q.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_fab5am8q.jpg",
+  "y": 256,
+  "x": 288,
+  "side": 64,
+  "angle": 89.0,
+  "elongation": 6.25,
+  "coverage": 0.099,
+  "mean": [
+   0.4845,
+   0.404,
+   0.3192
+  ]
+ },
+ {
+  "id": "link_0116.png",
+  "score": 1.5599167346954346,
+  "src": "wellcome_vv989gep.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_vv989gep.jpg",
+  "y": 192,
+  "x": 240,
+  "side": 96,
+  "angle": 132.5,
+  "elongation": 12.23,
+  "coverage": 0.096,
+  "mean": [
+   0.514,
+   0.3891,
+   0.4244
+  ]
+ },
+ {
+  "id": "link_0117.png",
+  "score": 1.5202279090881348,
+  "src": "wellcome_wqgqmvs4.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_wqgqmvs4.jpg",
+  "y": 288,
+  "x": 192,
+  "side": 64,
+  "angle": 173.3,
+  "elongation": 3.4,
+  "coverage": 0.174,
+  "mean": [
+   0.1338,
+   0.5129,
+   0.3148
+  ]
+ },
+ {
+  "id": "link_0118.png",
+  "score": 1.5183992385864258,
+  "src": "wellcome_g75vpya3.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_g75vpya3.jpg",
+  "y": 96,
+  "x": 144,
+  "side": 96,
+  "angle": -170.9,
+  "elongation": 7.93,
+  "coverage": 0.154,
+  "mean": [
+   0.4124,
+   0.4212,
+   0.414
+  ]
+ },
+ {
+  "id": "link_0119.png",
+  "score": 1.5128202438354492,
+  "src": "cell_0284.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0284.jpg",
+  "y": 288,
+  "x": 96,
+  "side": 64,
+  "angle": 99.6,
+  "elongation": 7.46,
+  "coverage": 0.21,
+  "mean": [
+   0.4538,
+   0.378,
+   0.6833
+  ]
+ },
+ {
+  "id": "link_0120.png",
+  "score": 1.5054725408554077,
+  "src": "wellcome_cdk5xy3c.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_cdk5xy3c.jpg",
+  "y": 256,
+  "x": 192,
+  "side": 64,
+  "angle": 109.7,
+  "elongation": 5.57,
+  "coverage": 0.115,
+  "mean": [
+   0.7583,
+   0.3181,
+   0.2293
+  ]
+ },
+ {
+  "id": "link_0121.png",
+  "score": 1.5036354064941406,
+  "src": "wellcome_kwkgk573.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_kwkgk573.jpg",
+  "y": 352,
+  "x": 256,
+  "side": 64,
+  "angle": 158.7,
+  "elongation": 4.22,
+  "coverage": 0.12,
+  "mean": [
+   0.2409,
+   0.4993,
+   0.1294
+  ]
+ },
+ {
+  "id": "link_0122.png",
+  "score": 1.4896459579467773,
+  "src": "cell_0044.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0044.jpg",
+  "y": 192,
+  "x": 160,
+  "side": 64,
+  "angle": 66.8,
+  "elongation": 8.32,
+  "coverage": 0.07,
+  "mean": [
+   0.3917,
+   0.4057,
+   0.6202
+  ]
+ },
+ {
+  "id": "link_0123.png",
+  "score": 1.4838165044784546,
+  "src": "wellcome_wtp9s6z9.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_wtp9s6z9.jpg",
+  "y": 336,
+  "x": 192,
+  "side": 96,
+  "angle": 100.2,
+  "elongation": 5.36,
+  "coverage": 0.202,
+  "mean": [
+   0.4925,
+   0.3913,
+   0.4671
+  ]
+ },
+ {
+  "id": "link_0124.png",
+  "score": 1.4466071128845215,
+  "src": "wellcome_ubs8pf8a.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ubs8pf8a.jpg",
+  "y": 224,
+  "x": 192,
+  "side": 64,
+  "angle": 123.6,
+  "elongation": 4.13,
+  "coverage": 0.088,
+  "mean": [
+   0.6895,
+   0.3342,
+   0.4523
+  ]
+ },
+ {
+  "id": "link_0125.png",
+  "score": 1.4416252374649048,
+  "src": "wellcome_rq2r97ra.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_rq2r97ra.jpg",
+  "y": 160,
+  "x": 224,
+  "side": 64,
+  "angle": 111.1,
+  "elongation": 3.69,
+  "coverage": 0.209,
+  "mean": [
+   0.4186,
+   0.4186,
+   0.4186
+  ]
+ },
+ {
+  "id": "link_0126.png",
+  "score": 1.4134160280227661,
+  "src": "cell_0058.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0058.jpg",
+  "y": 320,
+  "x": 192,
+  "side": 64,
+  "angle": 99.0,
+  "elongation": 5.49,
+  "coverage": 0.288,
+  "mean": [
+   0.6687,
+   0.3443,
+   0.3882
+  ]
+ },
+ {
+  "id": "link_0127.png",
+  "score": 1.4113365411758423,
+  "src": "cell_0307.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0307.jpg",
+  "y": 320,
+  "x": 128,
+  "side": 128,
+  "angle": -140.4,
+  "elongation": 3.19,
+  "coverage": 0.197,
+  "mean": [
+   0.4829,
+   0.4229,
+   0.1807
+  ]
+ },
+ {
+  "id": "link_0128.png",
+  "score": 1.3918867111206055,
+  "src": "wellcome_bdq6afdx.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bdq6afdx.jpg",
+  "y": 192,
+  "x": 96,
+  "side": 64,
+  "angle": 141.3,
+  "elongation": 5.86,
+  "coverage": 0.138,
+  "mean": [
+   0.3282,
+   0.4678,
+   0.1424
+  ]
+ },
+ {
+  "id": "link_0129.png",
+  "score": 1.3840932846069336,
+  "src": "wellcome_uh44vnad.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_uh44vnad.jpg",
+  "y": 240,
+  "x": 288,
+  "side": 96,
+  "angle": 121.0,
+  "elongation": 7.14,
+  "coverage": 0.142,
+  "mean": [
+   0.6198,
+   0.1343,
+   0.1102
+  ]
+ },
+ {
+  "id": "link_0130.png",
+  "score": 1.378121018409729,
+  "src": "wellcome_f3pkzdhy.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_f3pkzdhy.jpg",
+  "y": 96,
+  "x": 256,
+  "side": 64,
+  "angle": 155.8,
+  "elongation": 4.63,
+  "coverage": 0.209,
+  "mean": [
+   0.583,
+   0.3869,
+   0.2425
+  ]
+ },
+ {
+  "id": "link_0131.png",
+  "score": 1.360497236251831,
+  "src": "wellcome_xdnv24fb.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_xdnv24fb.jpg",
+  "y": 192,
+  "x": 192,
+  "side": 96,
+  "angle": 164.1,
+  "elongation": 8.24,
+  "coverage": 0.098,
+  "mean": [
+   0.4135,
+   0.4431,
+   0.1763
+  ]
+ },
+ {
+  "id": "link_0132.png",
+  "score": 1.3537871837615967,
+  "src": "cell_0310.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0310.jpg",
+  "y": 128,
+  "x": 256,
+  "side": 64,
+  "angle": 142.5,
+  "elongation": 4.12,
+  "coverage": 0.305,
+  "mean": [
+   0.4697,
+   0.4044,
+   0.4057
+  ]
+ },
+ {
+  "id": "link_0133.png",
+  "score": 1.3324815034866333,
+  "src": "wellcome_fswgparn.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_fswgparn.jpg",
+  "y": 224,
+  "x": 192,
+  "side": 64,
+  "angle": 152.4,
+  "elongation": 5.34,
+  "coverage": 0.113,
+  "mean": [
+   0.1373,
+   0.5048,
+   0.3901
+  ]
+ },
+ {
+  "id": "link_0134.png",
+  "score": 1.3158773183822632,
+  "src": "wellcome_ektzbrrc.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ektzbrrc.jpg",
+  "y": 128,
+  "x": 64,
+  "side": 64,
+  "angle": -171.6,
+  "elongation": 6.29,
+  "coverage": 0.068,
+  "mean": [
+   0.5353,
+   0.496,
+   0.4741
+  ]
+ },
+ {
+  "id": "link_0135.png",
+  "score": 1.2965984344482422,
+  "src": "cell_0254.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0254.jpg",
+  "y": 96,
+  "x": 128,
+  "side": 64,
+  "angle": 103.6,
+  "elongation": 3.79,
+  "coverage": 0.182,
+  "mean": [
+   0.3413,
+   0.4206,
+   0.6143
+  ]
+ },
+ {
+  "id": "link_0136.png",
+  "score": 1.2921531200408936,
+  "src": "cell_0273.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0273.jpg",
+  "y": 128,
+  "x": 192,
+  "side": 128,
+  "angle": -178.1,
+  "elongation": 5.75,
+  "coverage": 0.16,
+  "mean": [
+   0.4069,
+   0.4171,
+   0.4042
+  ]
+ },
+ {
+  "id": "link_0137.png",
+  "score": 1.285118818283081,
+  "src": "wellcome_ardk9hes.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ardk9hes.jpg",
+  "y": 352,
+  "x": 320,
+  "side": 64,
+  "angle": 120.3,
+  "elongation": 6.48,
+  "coverage": 0.063,
+  "mean": [
+   0.1469,
+   0.5265,
+   0.145
+  ]
+ },
+ {
+  "id": "link_0138.png",
+  "score": 1.2795921564102173,
+  "src": "wellcome_bftb3ffv.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bftb3ffv.jpg",
+  "y": 192,
+  "x": 96,
+  "side": 96,
+  "angle": -143.9,
+  "elongation": 6.08,
+  "coverage": 0.223,
+  "mean": [
+   0.4184,
+   0.4184,
+   0.4184
+  ]
+ },
+ {
+  "id": "link_0139.png",
+  "score": 1.271582007408142,
+  "src": "wellcome_kde6rtb8.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_kde6rtb8.jpg",
+  "y": 256,
+  "x": 64,
+  "side": 64,
+  "angle": 153.4,
+  "elongation": 6.51,
+  "coverage": 0.173,
+  "mean": [
+   0.509,
+   0.3863,
+   0.4666
+  ]
+ },
+ {
+  "id": "link_0140.png",
+  "score": 1.2713429927825928,
+  "src": "wellcome_c627k5nq.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_c627k5nq.jpg",
+  "y": 256,
+  "x": 288,
+  "side": 64,
+  "angle": 132.7,
+  "elongation": 4.17,
+  "coverage": 0.203,
+  "mean": [
+   0.6211,
+   0.3344,
+   0.6295
+  ]
+ },
+ {
+  "id": "link_0141.png",
+  "score": 1.2495112419128418,
+  "src": "cell_0257.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0257.jpg",
+  "y": 352,
+  "x": 224,
+  "side": 64,
+  "angle": 103.1,
+  "elongation": 5.26,
+  "coverage": 0.101,
+  "mean": [
+   0.4379,
+   0.4247,
+   0.2963
+  ]
+ },
+ {
+  "id": "link_0142.png",
+  "score": 1.240803599357605,
+  "src": "wellcome_uuavdszx.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_uuavdszx.jpg",
+  "y": 336,
+  "x": 192,
+  "side": 96,
+  "angle": 110.5,
+  "elongation": 5.33,
+  "coverage": 0.091,
+  "mean": [
+   0.5142,
+   0.378,
+   0.3699
+  ]
+ },
+ {
+  "id": "link_0143.png",
+  "score": 1.2364652156829834,
+  "src": "wellcome_z49kcdd3.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_z49kcdd3.jpg",
+  "y": 96,
+  "x": 160,
+  "side": 64,
+  "angle": 113.7,
+  "elongation": 4.19,
+  "coverage": 0.12,
+  "mean": [
+   0.6879,
+   0.326,
+   0.3989
+  ]
+ },
+ {
+  "id": "link_0144.png",
+  "score": 1.2203845977783203,
+  "src": "cell_0347.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0347.jpg",
+  "y": 288,
+  "x": 192,
+  "side": 96,
+  "angle": -166.8,
+  "elongation": 3.01,
+  "coverage": 0.251,
+  "mean": [
+   0.5094,
+   0.3893,
+   0.4371
+  ]
+ },
+ {
+  "id": "link_0145.png",
+  "score": 1.216249704360962,
+  "src": "cell_0479.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0479.jpg",
+  "y": 288,
+  "x": 224,
+  "side": 64,
+  "angle": -151.9,
+  "elongation": 5.14,
+  "coverage": 0.138,
+  "mean": [
+   0.4932,
+   0.3672,
+   0.6892
+  ]
+ },
+ {
+  "id": "link_0146.png",
+  "score": 1.2078527212142944,
+  "src": "wellcome_b7ccm6jv.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_b7ccm6jv.jpg",
+  "y": 256,
+  "x": 256,
+  "side": 64,
+  "angle": 117.4,
+  "elongation": 4.33,
+  "coverage": 0.116,
+  "mean": [
+   0.4155,
+   0.4155,
+   0.4155
+  ]
+ },
+ {
+  "id": "link_0147.png",
+  "score": 1.205188512802124,
+  "src": "wellcome_gehysgcw.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_gehysgcw.jpg",
+  "y": 240,
+  "x": 288,
+  "side": 96,
+  "angle": 137.1,
+  "elongation": 7.93,
+  "coverage": 0.127,
+  "mean": [
+   0.6167,
+   0.1027,
+   0.2501
+  ]
+ },
+ {
+  "id": "link_0148.png",
+  "score": 1.1930885314941406,
+  "src": "cell_0013.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0013.jpg",
+  "y": 336,
+  "x": 144,
+  "side": 96,
+  "angle": 97.6,
+  "elongation": 7.41,
+  "coverage": 0.143,
+  "mean": [
+   0.4145,
+   0.4208,
+   0.3989
+  ]
+ },
+ {
+  "id": "link_0149.png",
+  "score": 1.1875282526016235,
+  "src": "cell_0063.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0063.jpg",
+  "y": 336,
+  "x": 240,
+  "side": 96,
+  "angle": -166.6,
+  "elongation": 6.93,
+  "coverage": 0.166,
+  "mean": [
+   0.8163,
+   0.2671,
+   0.325
+  ]
+ },
+ {
+  "id": "link_0150.png",
+  "score": 1.139910340309143,
+  "src": "cell_0354.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0354.jpg",
+  "y": 96,
+  "x": 240,
+  "side": 96,
+  "angle": -160.9,
+  "elongation": 4.06,
+  "coverage": 0.204,
+  "mean": [
+   0.5611,
+   0.3517,
+   0.5607
+  ]
+ },
+ {
+  "id": "link_0151.png",
+  "score": 1.1313914060592651,
+  "src": "wellcome_yyfketsn.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_yyfketsn.jpg",
+  "y": 224,
+  "x": 352,
+  "side": 64,
+  "angle": -153.7,
+  "elongation": 3.83,
+  "coverage": 0.333,
+  "mean": [
+   0.4182,
+   0.4182,
+   0.4182
+  ]
+ },
+ {
+  "id": "link_0152.png",
+  "score": 1.1287344694137573,
+  "src": "wellcome_bm3esaej.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bm3esaej.jpg",
+  "y": 224,
+  "x": 320,
+  "side": 64,
+  "angle": -152.8,
+  "elongation": 3.58,
+  "coverage": 0.234,
+  "mean": [
+   0.1561,
+   0.5183,
+   0.1499
+  ]
+ },
+ {
+  "id": "link_0153.png",
+  "score": 1.1242789030075073,
+  "src": "wellcome_kfk7hs8a.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_kfk7hs8a.jpg",
+  "y": 352,
+  "x": 96,
+  "side": 64,
+  "angle": 177.7,
+  "elongation": 4.87,
+  "coverage": 0.143,
+  "mean": [
+   0.4183,
+   0.4183,
+   0.4183
+  ]
+ },
+ {
+  "id": "link_0154.png",
+  "score": 1.1238716840744019,
+  "src": "wellcome_qqfbmuj8.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_qqfbmuj8.jpg",
+  "y": 96,
+  "x": 256,
+  "side": 64,
+  "angle": 69.7,
+  "elongation": 6.95,
+  "coverage": 0.078,
+  "mean": [
+   0.4184,
+   0.4184,
+   0.4184
+  ]
+ },
+ {
+  "id": "link_0155.png",
+  "score": 1.1223037242889404,
+  "src": "cell_0135.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0135.jpg",
+  "y": 160,
+  "x": 96,
+  "side": 64,
+  "angle": 98.9,
+  "elongation": 7.43,
+  "coverage": 0.185,
+  "mean": [
+   0.4927,
+   0.3974,
+   0.4044
+  ]
+ },
+ {
+  "id": "link_0156.png",
+  "score": 1.1167694330215454,
+  "src": "wellcome_d68evupq.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_d68evupq.jpg",
+  "y": 320,
+  "x": 256,
+  "side": 128,
+  "angle": -137.5,
+  "elongation": 4.56,
+  "coverage": 0.193,
+  "mean": [
+   0.4606,
+   0.4072,
+   0.4075
+  ]
+ },
+ {
+  "id": "link_0157.png",
+  "score": 1.1068840026855469,
+  "src": "wellcome_ggctnqhn.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ggctnqhn.jpg",
+  "y": 96,
+  "x": 288,
+  "side": 64,
+  "angle": 118.9,
+  "elongation": 5.1,
+  "coverage": 0.266,
+  "mean": [
+   0.4165,
+   0.4165,
+   0.4165
+  ]
+ },
+ {
+  "id": "link_0158.png",
+  "score": 1.0961506366729736,
+  "src": "wellcome_x866t4f4.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_x866t4f4.jpg",
+  "y": 320,
+  "x": 192,
+  "side": 128,
+  "angle": -140.2,
+  "elongation": 5.83,
+  "coverage": 0.094,
+  "mean": [
+   0.3738,
+   0.4279,
+   0.4573
+  ]
+ },
+ {
+  "id": "link_0159.png",
+  "score": 1.078654170036316,
+  "src": "cell_0202.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0202.jpg",
+  "y": 96,
+  "x": 352,
+  "side": 64,
+  "angle": -147.3,
+  "elongation": 6.5,
+  "coverage": 0.135,
+  "mean": [
+   0.4282,
+   0.4177,
+   0.3756
+  ]
+ },
+ {
+  "id": "link_0160.png",
+  "score": 1.0459396839141846,
+  "src": "cell_0397.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0397.jpg",
+  "y": 320,
+  "x": 256,
+  "side": 128,
+  "angle": 55.0,
+  "elongation": 3.82,
+  "coverage": 0.173,
+  "mean": [
+   0.4038,
+   0.2696,
+   0.2808
+  ]
+ },
+ {
+  "id": "link_0161.png",
+  "score": 1.0444362163543701,
+  "src": "cell_0351.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0351.jpg",
+  "y": 96,
+  "x": 64,
+  "side": 64,
+  "angle": 147.8,
+  "elongation": 3.15,
+  "coverage": 0.26,
+  "mean": [
+   0.494,
+   0.4054,
+   0.3375
+  ]
+ },
+ {
+  "id": "link_0162.png",
+  "score": 1.0424859523773193,
+  "src": "cell_0439.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0439.jpg",
+  "y": 352,
+  "x": 64,
+  "side": 64,
+  "angle": -167.0,
+  "elongation": 4.76,
+  "coverage": 0.095,
+  "mean": [
+   0.5044,
+   0.4093,
+   0.2473
+  ]
+ },
+ {
+  "id": "link_0163.png",
+  "score": 1.040786623954773,
+  "src": "wellcome_uqby3ksd.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_uqby3ksd.jpg",
+  "y": 144,
+  "x": 240,
+  "side": 96,
+  "angle": 162.7,
+  "elongation": 3.56,
+  "coverage": 0.122,
+  "mean": [
+   0.3903,
+   0.4263,
+   0.4268
+  ]
+ },
+ {
+  "id": "link_0164.png",
+  "score": 1.0323655605316162,
+  "src": "cell_0432.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0432.jpg",
+  "y": 224,
+  "x": 96,
+  "side": 64,
+  "angle": -154.8,
+  "elongation": 6.88,
+  "coverage": 0.232,
+  "mean": [
+   0.3301,
+   0.2736,
+   0.3032
+  ]
+ },
+ {
+  "id": "link_0165.png",
+  "score": 1.0287357568740845,
+  "src": "wellcome_dnjqxm4w.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_dnjqxm4w.jpg",
+  "y": 256,
+  "x": 352,
+  "side": 64,
+  "angle": 116.6,
+  "elongation": 3.17,
+  "coverage": 0.325,
+  "mean": [
+   0.4652,
+   0.4125,
+   0.3334
+  ]
+ },
+ {
+  "id": "link_0166.png",
+  "score": 1.0240570306777954,
+  "src": "cell_0182.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0182.jpg",
+  "y": 352,
+  "x": 96,
+  "side": 64,
+  "angle": 138.5,
+  "elongation": 3.32,
+  "coverage": 0.104,
+  "mean": [
+   0.4168,
+   0.417,
+   0.4274
+  ]
+ },
+ {
+  "id": "link_0167.png",
+  "score": 1.016481637954712,
+  "src": "wellcome_bcs56kq3.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bcs56kq3.jpg",
+  "y": 288,
+  "x": 64,
+  "side": 64,
+  "angle": -158.1,
+  "elongation": 4.74,
+  "coverage": 0.223,
+  "mean": [
+   0.4175,
+   0.4175,
+   0.4175
+  ]
+ },
+ {
+  "id": "link_0168.png",
+  "score": 1.006841778755188,
+  "src": "cell_0291.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0291.jpg",
+  "y": 192,
+  "x": 224,
+  "side": 64,
+  "angle": 142.8,
+  "elongation": 3.49,
+  "coverage": 0.279,
+  "mean": [
+   0.3668,
+   0.43,
+   0.4565
+  ]
+ },
+ {
+  "id": "link_0169.png",
+  "score": 0.9962432384490967,
+  "src": "wellcome_grvhjax2.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_grvhjax2.jpg",
+  "y": 128,
+  "x": 128,
+  "side": 64,
+  "angle": 85.6,
+  "elongation": 3.73,
+  "coverage": 0.177,
+  "mean": [
+   0.4013,
+   0.4013,
+   0.4013
+  ]
+ },
+ {
+  "id": "link_0170.png",
+  "score": 0.9737825989723206,
+  "src": "wellcome_u2rgx52f.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_u2rgx52f.jpg",
+  "y": 336,
+  "x": 336,
+  "side": 96,
+  "angle": 70.7,
+  "elongation": 3.9,
+  "coverage": 0.06,
+  "mean": [
+   0.5339,
+   0.2316,
+   0.7091
+  ]
+ },
+ {
+  "id": "link_0171.png",
+  "score": 0.9711640477180481,
+  "src": "cell_0187.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0187.jpg",
+  "y": 320,
+  "x": 224,
+  "side": 64,
+  "angle": -135.5,
+  "elongation": 5.22,
+  "coverage": 0.216,
+  "mean": [
+   0.4555,
+   0.4825,
+   0.5085
+  ]
+ },
+ {
+  "id": "link_0172.png",
+  "score": 0.9666798114776611,
+  "src": "cell_0070.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0070.jpg",
+  "y": 144,
+  "x": 144,
+  "side": 96,
+  "angle": 141.8,
+  "elongation": 3.42,
+  "coverage": 0.125,
+  "mean": [
+   0.3802,
+   0.4127,
+   0.5391
+  ]
+ },
+ {
+  "id": "link_0173.png",
+  "score": 0.9586085677146912,
+  "src": "wellcome_w6kbhwxe.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_w6kbhwxe.jpg",
+  "y": 128,
+  "x": 192,
+  "side": 128,
+  "angle": -155.0,
+  "elongation": 3.97,
+  "coverage": 0.348,
+  "mean": [
+   0.4249,
+   0.4249,
+   0.4249
+  ]
+ },
+ {
+  "id": "link_0174.png",
+  "score": 0.9562944173812866,
+  "src": "wellcome_ty5gtrw2.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ty5gtrw2.jpg",
+  "y": 192,
+  "x": 240,
+  "side": 96,
+  "angle": -146.6,
+  "elongation": 3.04,
+  "coverage": 0.088,
+  "mean": [
+   0.4386,
+   0.3688,
+   0.3689
+  ]
+ },
+ {
+  "id": "link_0175.png",
+  "score": 0.9562658667564392,
+  "src": "wellcome_ch4rprfr.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_ch4rprfr.jpg",
+  "y": 160,
+  "x": 256,
+  "side": 64,
+  "angle": 85.1,
+  "elongation": 5.41,
+  "coverage": 0.172,
+  "mean": [
+   0.1732,
+   0.5152,
+   0.1795
+  ]
+ },
+ {
+  "id": "link_0176.png",
+  "score": 0.9545127153396606,
+  "src": "cell_0166.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0166.jpg",
+  "y": 128,
+  "x": 128,
+  "side": 128,
+  "angle": -162.6,
+  "elongation": 5.56,
+  "coverage": 0.155,
+  "mean": [
+   0.4454,
+   0.4168,
+   0.3502
+  ]
+ },
+ {
+  "id": "link_0177.png",
+  "score": 0.9510527849197388,
+  "src": "wellcome_vventjf3.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_vventjf3.jpg",
+  "y": 352,
+  "x": 320,
+  "side": 64,
+  "angle": -167.0,
+  "elongation": 9.38,
+  "coverage": 0.092,
+  "mean": [
+   0.8582,
+   0.2735,
+   0.5198
+  ]
+ },
+ {
+  "id": "link_0178.png",
+  "score": 0.949837863445282,
+  "src": "cell_0417.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0417.jpg",
+  "y": 64,
+  "x": 352,
+  "side": 64,
+  "angle": -162.6,
+  "elongation": 3.82,
+  "coverage": 0.301,
+  "mean": [
+   0.5168,
+   0.2939,
+   0.6336
+  ]
+ },
+ {
+  "id": "link_0179.png",
+  "score": 0.9314602017402649,
+  "src": "cell_0099.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0099.jpg",
+  "y": 128,
+  "x": 192,
+  "side": 128,
+  "angle": 87.4,
+  "elongation": 7.62,
+  "coverage": 0.197,
+  "mean": [
+   0.505,
+   0.4073,
+   0.2688
+  ]
+ },
+ {
+  "id": "link_0180.png",
+  "score": 0.9286272525787354,
+  "src": "wellcome_z5dkfvzt.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_z5dkfvzt.jpg",
+  "y": 96,
+  "x": 96,
+  "side": 96,
+  "angle": 159.2,
+  "elongation": 4.37,
+  "coverage": 0.179,
+  "mean": [
+   0.5483,
+   0.4035,
+   0.1658
+  ]
+ },
+ {
+  "id": "link_0181.png",
+  "score": 0.9209205508232117,
+  "src": "wellcome_tjenq4tp.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_tjenq4tp.jpg",
+  "y": 256,
+  "x": 192,
+  "side": 128,
+  "angle": 172.8,
+  "elongation": 3.26,
+  "coverage": 0.232,
+  "mean": [
+   0.568,
+   0.4017,
+   0.1441
+  ]
+ },
+ {
+  "id": "link_0182.png",
+  "score": 0.9176983833312988,
+  "src": "cell_0345.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0345.jpg",
+  "y": 144,
+  "x": 336,
+  "side": 96,
+  "angle": 79.6,
+  "elongation": 6.62,
+  "coverage": 0.088,
+  "mean": [
+   0.444,
+   0.4188,
+   0.3295
+  ]
+ },
+ {
+  "id": "link_0183.png",
+  "score": 0.9138092398643494,
+  "src": "wellcome_htjcrrup.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_htjcrrup.jpg",
+  "y": 288,
+  "x": 160,
+  "side": 64,
+  "angle": -173.6,
+  "elongation": 4.41,
+  "coverage": 0.181,
+  "mean": [
+   0.5867,
+   0.3906,
+   0.1546
+  ]
+ },
+ {
+  "id": "link_0184.png",
+  "score": 0.9122022390365601,
+  "src": "cell_0052.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0052.jpg",
+  "y": 288,
+  "x": 320,
+  "side": 64,
+  "angle": 153.5,
+  "elongation": 6.06,
+  "coverage": 0.178,
+  "mean": [
+   0.476,
+   0.4034,
+   0.3933
+  ]
+ },
+ {
+  "id": "link_0185.png",
+  "score": 0.9116045236587524,
+  "src": "cell_0084.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0084.jpg",
+  "y": 352,
+  "x": 288,
+  "side": 64,
+  "angle": -147.2,
+  "elongation": 4.47,
+  "coverage": 0.144,
+  "mean": [
+   0.1526,
+   0.4717,
+   0.6675
+  ]
+ },
+ {
+  "id": "link_0186.png",
+  "score": 0.9076142907142639,
+  "src": "cell_0499.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0499.jpg",
+  "y": 160,
+  "x": 192,
+  "side": 64,
+  "angle": -139.7,
+  "elongation": 5.8,
+  "coverage": 0.28,
+  "mean": [
+   0.4101,
+   0.376,
+   0.837
+  ]
+ },
+ {
+  "id": "link_0187.png",
+  "score": 0.9073960781097412,
+  "src": "wellcome_thvaddcp.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_thvaddcp.jpg",
+  "y": 128,
+  "x": 256,
+  "side": 128,
+  "angle": 163.1,
+  "elongation": 4.18,
+  "coverage": 0.37,
+  "mean": [
+   0.4245,
+   0.4245,
+   0.4245
+  ]
+ },
+ {
+  "id": "link_0188.png",
+  "score": 0.9057193994522095,
+  "src": "wellcome_vjh2pn2u.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_vjh2pn2u.jpg",
+  "y": 336,
+  "x": 336,
+  "side": 96,
+  "angle": 80.0,
+  "elongation": 3.33,
+  "coverage": 0.21,
+  "mean": [
+   0.3373,
+   0.4557,
+   0.284
+  ]
+ },
+ {
+  "id": "link_0189.png",
+  "score": 0.8926296234130859,
+  "src": "cell_0379.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0379.jpg",
+  "y": 240,
+  "x": 336,
+  "side": 96,
+  "angle": -172.8,
+  "elongation": 3.13,
+  "coverage": 0.062,
+  "mean": [
+   0.5453,
+   0.3733,
+   0.4857
+  ]
+ },
+ {
+  "id": "link_0190.png",
+  "score": 0.8788257837295532,
+  "src": "wellcome_qhehj4g8.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_qhehj4g8.jpg",
+  "y": 192,
+  "x": 352,
+  "side": 64,
+  "angle": 177.5,
+  "elongation": 3.11,
+  "coverage": 0.23,
+  "mean": [
+   0.6853,
+   0.3455,
+   0.2624
+  ]
+ },
+ {
+  "id": "link_0191.png",
+  "score": 0.8756105899810791,
+  "src": "wellcome_s5jb3xe8.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_s5jb3xe8.jpg",
+  "y": 224,
+  "x": 288,
+  "side": 64,
+  "angle": 96.2,
+  "elongation": 8.55,
+  "coverage": 0.143,
+  "mean": [
+   0.6894,
+   0.1064,
+   0.1398
+  ]
+ },
+ {
+  "id": "link_0192.png",
+  "score": 0.8653991222381592,
+  "src": "wellcome_my2cx6za.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_my2cx6za.jpg",
+  "y": 192,
+  "x": 192,
+  "side": 128,
+  "angle": 178.2,
+  "elongation": 5.76,
+  "coverage": 0.217,
+  "mean": [
+   0.4193,
+   0.4271,
+   0.3322
+  ]
+ },
+ {
+  "id": "link_0193.png",
+  "score": 0.8630326390266418,
+  "src": "wellcome_umxfh5sz.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_umxfh5sz.jpg",
+  "y": 320,
+  "x": 64,
+  "side": 64,
+  "angle": 162.6,
+  "elongation": 4.55,
+  "coverage": 0.097,
+  "mean": [
+   0.5022,
+   0.4043,
+   0.3132
+  ]
+ },
+ {
+  "id": "link_0194.png",
+  "score": 0.8600444793701172,
+  "src": "wellcome_r3zxrht6.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_r3zxrht6.jpg",
+  "y": 352,
+  "x": 192,
+  "side": 64,
+  "angle": 135.8,
+  "elongation": 4.38,
+  "coverage": 0.288,
+  "mean": [
+   0.457,
+   0.4198,
+   0.1511
+  ]
+ },
+ {
+  "id": "link_0195.png",
+  "score": 0.8529905676841736,
+  "src": "wellcome_bms3fdky.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_bms3fdky.jpg",
+  "y": 192,
+  "x": 192,
+  "side": 128,
+  "angle": 139.3,
+  "elongation": 4.04,
+  "coverage": 0.221,
+  "mean": [
+   0.5906,
+   0.3809,
+   0.2099
+  ]
+ },
+ {
+  "id": "link_0196.png",
+  "score": 0.8527321815490723,
+  "src": "wellcome_qny5s4jn.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_qny5s4jn.jpg",
+  "y": 96,
+  "x": 144,
+  "side": 96,
+  "angle": 142.3,
+  "elongation": 3.74,
+  "coverage": 0.097,
+  "mean": [
+   0.2272,
+   0.4585,
+   0.5752
+  ]
+ },
+ {
+  "id": "link_0197.png",
+  "score": 0.8508809208869934,
+  "src": "cell_0203.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0203.jpg",
+  "y": 96,
+  "x": 192,
+  "side": 96,
+  "angle": 166.8,
+  "elongation": 4.07,
+  "coverage": 0.14,
+  "mean": [
+   0.4756,
+   0.4049,
+   0.3897
+  ]
+ },
+ {
+  "id": "link_0198.png",
+  "score": 0.8489434719085693,
+  "src": "wellcome_zgg6ra8p.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell_new/wellcome_zgg6ra8p.jpg",
+  "y": 192,
+  "x": 192,
+  "side": 128,
+  "angle": 148.7,
+  "elongation": 3.71,
+  "coverage": 0.215,
+  "mean": [
+   0.6466,
+   0.3433,
+   0.4153
+  ]
+ },
+ {
+  "id": "link_0199.png",
+  "score": 0.843757152557373,
+  "src": "cell_0051.jpg",
+  "src_path": "/Users/wxz/Downloads/topography/cell _original/cell_0051.jpg",
+  "y": 320,
+  "x": 128,
+  "side": 64,
+  "angle": 139.9,
+  "elongation": 3.7,
+  "coverage": 0.302,
+  "mean": [
+   0.4157,
+   0.416,
+   0.4471
+  ]
+ }
+]

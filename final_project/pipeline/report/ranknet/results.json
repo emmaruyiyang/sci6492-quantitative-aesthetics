@@ -1,0 +1,876 @@
+{
+ "cells": {
+  "xiaozao": {
+   "files": [
+    "ranking_xiaozao.json",
+    "ranking_xiaozao_offline.json"
+   ],
+   "pairs": 370,
+   "strict_pairs": 370,
+   "ties": 0,
+   "repeats": 31,
+   "self_consistency": 0.6129032258064516,
+   "cv": {
+    "clip_l14_dc": {
+     "mean": 0.7916468797564689,
+     "sd": 0.020565608057710197,
+     "folds": [
+      0.7866666666666666,
+      0.8266666666666667,
+      0.7671232876712328,
+      0.8,
+      0.7777777777777778
+     ]
+    },
+    "dinov2_l14": {
+     "mean": 0.7623546423135463,
+     "sd": 0.05006799830775388,
+     "folds": [
+      0.8266666666666667,
+      0.72,
+      0.7123287671232876,
+      0.7333333333333333,
+      0.8194444444444444
+     ]
+    },
+    "ensemble": {
+     "mean": 0.7947579908675799,
+     "sd": 0.024985046298153683,
+     "folds": [
+      0.7866666666666666,
+      0.7733333333333333,
+      0.7671232876712328,
+      0.8133333333333334,
+      0.8333333333333334
+     ]
+    }
+   },
+   "cv_best_epochs": {
+    "clip_l14_dc": [
+     16,
+     19,
+     22,
+     17,
+     18
+    ],
+    "dinov2_l14": [
+     19,
+     15,
+     19,
+     14,
+     30
+    ]
+   },
+   "chosen": "ensemble",
+   "full_best_epoch": {
+    "clip_l14_dc": 13,
+    "dinov2_l14": 14
+   },
+   "backbone_spearman_on_pool": 0.8006559537230876,
+   "train_agreement_full": {
+    "clip_l14_dc": 0.8756756756756757,
+    "dinov2_l14": 0.8594594594594595
+   },
+   "learnable": true,
+   "taste_source": "RankNet (ensemble)",
+   "ceiling": {
+    "self_consistency": 0.6129032258064516,
+    "ci95": [
+     0.4382380114113197,
+     0.7626712464872843
+    ],
+    "implied_ceiling": 0.7375954816557457,
+    "implied_ceiling_ci95": [
+     0.5,
+     0.8624025706912717
+    ]
+   },
+   "duplicate_pairs": 11
+  },
+  "hongyuyue": {
+   "files": [
+    "ranking_hongyuyue_offline.json"
+   ],
+   "pairs": 303,
+   "strict_pairs": 303,
+   "ties": 0,
+   "repeats": 30,
+   "self_consistency": 0.8666666666666667,
+   "cv": {
+    "clip_l14_dc": {
+     "mean": 0.7591256830601093,
+     "sd": 0.018984333253359756,
+     "folds": [
+      0.7377049180327869,
+      0.7377049180327869,
+      0.7666666666666667,
+      0.7868852459016393,
+      0.7666666666666667
+     ]
+    },
+    "dinov2_l14": {
+     "mean": 0.785245901639344,
+     "sd": 0.05616040297817784,
+     "folds": [
+      0.8688524590163934,
+      0.7540983606557377,
+      0.7,
+      0.8032786885245902,
+      0.8
+     ]
+    },
+    "ensemble": {
+     "mean": 0.7919125683060109,
+     "sd": 0.023837666530221017,
+     "folds": [
+      0.819672131147541,
+      0.7868852459016393,
+      0.7666666666666667,
+      0.819672131147541,
+      0.7666666666666667
+     ]
+    }
+   },
+   "cv_best_epochs": {
+    "clip_l14_dc": [
+     62,
+     48,
+     13,
+     17,
+     28
+    ],
+    "dinov2_l14": [
+     31,
+     23,
+     17,
+     13,
+     22
+    ]
+   },
+   "chosen": "ensemble",
+   "full_best_epoch": {
+    "clip_l14_dc": 22,
+    "dinov2_l14": 52
+   },
+   "backbone_spearman_on_pool": 0.8028230077091203,
+   "train_agreement_full": {
+    "clip_l14_dc": 0.8514851485148515,
+    "dinov2_l14": 0.8976897689768977
+   },
+   "learnable": true,
+   "taste_source": "RankNet (ensemble)",
+   "ceiling": {
+    "self_consistency": 0.8666666666666667,
+    "ci95": [
+     0.7031831605558306,
+     0.9469043057578189
+    ],
+    "implied_ceiling": 0.9281744192888377,
+    "implied_ceiling_ci95": [
+     0.8187343412277932,
+     0.9727072591772941
+    ]
+   },
+   "duplicate_pairs": 1
+  },
+  "ruyi": {
+   "files": [
+    "ranking_ruyi_offline.json"
+   ],
+   "pairs": 456,
+   "strict_pairs": 456,
+   "ties": 0,
+   "repeats": 30,
+   "self_consistency": 0.6,
+   "cv": {
+    "clip_l14_dc": {
+     "mean": 0.6997069597069597,
+     "sd": 0.05531033645327046,
+     "folds": [
+      0.7472527472527473,
+      0.6153846153846154,
+      0.6666666666666666,
+      0.7,
+      0.7692307692307693
+     ]
+    },
+    "dinov2_l14": {
+     "mean": 0.7214730788924337,
+     "sd": 0.021566020664542523,
+     "folds": [
+      0.7252747252747253,
+      0.6923076923076923,
+      0.7204301075268817,
+      0.7111111111111111,
+      0.7582417582417582
+     ]
+    },
+    "ensemble": {
+     "mean": 0.6932080822403404,
+     "sd": 0.040781906364099806,
+     "folds": [
+      0.7472527472527473,
+      0.6483516483516484,
+      0.6451612903225806,
+      0.7,
+      0.7252747252747253
+     ]
+    }
+   },
+   "cv_best_epochs": {
+    "clip_l14_dc": [
+     8,
+     10,
+     12,
+     17,
+     34
+    ],
+    "dinov2_l14": [
+     8,
+     10,
+     12,
+     21,
+     12
+    ]
+   },
+   "chosen": "dinov2_l14",
+   "full_best_epoch": {
+    "clip_l14_dc": 30,
+    "dinov2_l14": 29
+   },
+   "backbone_spearman_on_pool": 0.7551361278930536,
+   "train_agreement_full": {
+    "clip_l14_dc": 0.7960526315789473,
+    "dinov2_l14": 0.8048245614035088
+   },
+   "learnable": true,
+   "taste_source": "RankNet (dinov2_l14)",
+   "ceiling": {
+    "self_consistency": 0.6,
+    "ci95": [
+     0.42320052498273836,
+     0.7540960567391659
+    ],
+    "implied_ceiling": 0.7236067977499789,
+    "implied_ceiling_ci95": [
+     0.5,
+     0.8564379726819
+    ]
+   },
+   "duplicate_pairs": 11
+  },
+  "between_members_spearman": {
+   "xiaozao~hongyuyue": 0.46677823967828724,
+   "xiaozao~ruyi": 0.20506781004822783,
+   "hongyuyue~ruyi": 0.6300910876149689
+  },
+  "cross_prediction": {
+   "xiaozao->xiaozao": 0.7947579908675799,
+   "xiaozao->hongyuyue": 0.6072607260726073,
+   "xiaozao->ruyi": 0.5372807017543859,
+   "hongyuyue->xiaozao": 0.5621621621621622,
+   "hongyuyue->hongyuyue": 0.7919125683060109,
+   "hongyuyue->ruyi": 0.6096491228070176,
+   "ruyi->xiaozao": 0.5378378378378378,
+   "ruyi->hongyuyue": 0.6237623762376238,
+   "ruyi->ruyi": 0.7214730788924337
+  }
+ },
+ "galaxy": {
+  "xiaozao": {
+   "files": [
+    "ranking_xiaozao.json",
+    "ranking_xiaozao_offline.json"
+   ],
+   "pairs": 155,
+   "strict_pairs": 155,
+   "ties": 0,
+   "repeats": 12,
+   "self_consistency": 0.9166666666666666,
+   "cv": {
+    "clip_l14_dc": {
+     "mean": 0.7670381231671554,
+     "sd": 0.036147488229703144,
+     "folds": [
+      0.7878787878787878,
+      0.7741935483870968,
+      0.7,
+      0.7666666666666667,
+      0.8064516129032258
+     ]
+    },
+    "dinov2_l14": {
+     "mean": 0.7532746823069404,
+     "sd": 0.09625618443115207,
+     "folds": [
+      0.7878787878787878,
+      0.8387096774193549,
+      0.5666666666666667,
+      0.7666666666666667,
+      0.8064516129032258
+     ]
+    },
+    "ensemble": {
+     "mean": 0.7791202346041055,
+     "sd": 0.09071673908301574,
+     "folds": [
+      0.8181818181818182,
+      0.8387096774193549,
+      0.6,
+      0.8,
+      0.8387096774193549
+     ]
+    }
+   },
+   "cv_best_epochs": {
+    "clip_l14_dc": [
+     23,
+     36,
+     18,
+     38,
+     49
+    ],
+    "dinov2_l14": [
+     18,
+     82,
+     13,
+     38,
+     37
+    ]
+   },
+   "chosen": "ensemble",
+   "full_best_epoch": {
+    "clip_l14_dc": 27,
+    "dinov2_l14": 17
+   },
+   "backbone_spearman_on_pool": 0.8333695180199739,
+   "train_agreement_full": {
+    "clip_l14_dc": 0.8451612903225807,
+    "dinov2_l14": 0.8064516129032258
+   },
+   "learnable": true,
+   "taste_source": "RankNet (ensemble)",
+   "ceiling": {
+    "self_consistency": 0.9166666666666666,
+    "ci95": [
+     0.6461140782014047,
+     0.9851352905492264
+    ],
+    "implied_ceiling": 0.9564354645876384,
+    "implied_ceiling_ci95": [
+     0.7702906567025622,
+     0.9925115686708417
+    ]
+   },
+   "duplicate_pairs": 6
+  },
+  "hongyuyue": {
+   "files": [
+    "ranking_hongyuyue_offline.json"
+   ],
+   "pairs": 132,
+   "strict_pairs": 114,
+   "ties": 18,
+   "repeats": 12,
+   "self_consistency": 0.6666666666666666,
+   "cv": {
+    "clip_l14_dc": {
+     "mean": 0.7683715415019762,
+     "sd": 0.060575752059451614,
+     "folds": [
+      0.7727272727272727,
+      0.75,
+      0.88,
+      0.7,
+      0.7391304347826086
+     ]
+    },
+    "dinov2_l14": {
+     "mean": 0.7459762845849802,
+     "sd": 0.021903901611587857,
+     "folds": [
+      0.7272727272727273,
+      0.75,
+      0.72,
+      0.75,
+      0.782608695652174
+     ]
+    },
+    "ensemble": {
+     "mean": 0.7779472990777337,
+     "sd": 0.048525999607175296,
+     "folds": [
+      0.7272727272727273,
+      0.8333333333333334,
+      0.84,
+      0.75,
+      0.7391304347826086
+     ]
+    }
+   },
+   "cv_best_epochs": {
+    "clip_l14_dc": [
+     21,
+     80,
+     54,
+     64,
+     37
+    ],
+    "dinov2_l14": [
+     26,
+     129,
+     74,
+     80,
+     37
+    ]
+   },
+   "chosen": "ensemble",
+   "full_best_epoch": {
+    "clip_l14_dc": 91,
+    "dinov2_l14": 121
+   },
+   "backbone_spearman_on_pool": 0.9621146330872775,
+   "train_agreement_full": {
+    "clip_l14_dc": 0.9649122807017544,
+    "dinov2_l14": 0.956140350877193
+   },
+   "learnable": true,
+   "taste_source": "RankNet (ensemble)",
+   "ceiling": {
+    "self_consistency": 0.6666666666666666,
+    "ci95": [
+     0.3906175873976139,
+     0.8618821601026385
+    ],
+    "implied_ceiling": 0.7886751345948129,
+    "implied_ceiling_ci95": [
+     0.5,
+     0.9253716963448781
+    ]
+   },
+   "duplicate_pairs": 8
+  },
+  "ruyi": {
+   "files": [
+    "ranking_ruyi_offline.json"
+   ],
+   "pairs": 129,
+   "strict_pairs": 129,
+   "ties": 0,
+   "repeats": 12,
+   "self_consistency": 0.8333333333333334,
+   "cv": {
+    "clip_l14_dc": {
+     "mean": 0.5741880341880341,
+     "sd": 0.05614899353292772,
+     "folds": [
+      0.5769230769230769,
+      0.68,
+      0.5384615384615384,
+      0.52,
+      0.5555555555555556
+     ]
+    },
+    "dinov2_l14": {
+     "mean": 0.5353732193732194,
+     "sd": 0.04774980995029579,
+     "folds": [
+      0.5,
+      0.56,
+      0.6153846153846154,
+      0.52,
+      0.48148148148148145
+     ]
+    },
+    "ensemble": {
+     "mean": 0.5590883190883191,
+     "sd": 0.048995812123117745,
+     "folds": [
+      0.5,
+      0.64,
+      0.5769230769230769,
+      0.56,
+      0.5185185185185185
+     ]
+    }
+   },
+   "cv_best_epochs": {
+    "clip_l14_dc": [
+     41,
+     28,
+     32,
+     3,
+     16
+    ],
+    "dinov2_l14": [
+     23,
+     0,
+     76,
+     0,
+     21
+    ]
+   },
+   "chosen": "bradley_terry",
+   "full_best_epoch": {
+    "clip_l14_dc": 0,
+    "dinov2_l14": 0
+   },
+   "backbone_spearman_on_pool": 0.48588797221016067,
+   "train_agreement_full": {
+    "clip_l14_dc": 0.6821705426356589,
+    "dinov2_l14": 0.5658914728682171
+   },
+   "learnable": false,
+   "taste_source": "Bradley-Terry fit of the member's own answers (RankNet could not learn this taste)",
+   "ceiling": {
+    "self_consistency": 0.8333333333333334,
+    "ci95": [
+     0.5519636426153274,
+     0.9530358523851776
+    ],
+    "implied_ceiling": 0.908248290463863,
+    "implied_ceiling_ci95": [
+     0.6611887753773931,
+     0.9759389941921011
+    ]
+   },
+   "duplicate_pairs": 5
+  },
+  "between_members_spearman": {
+   "xiaozao~hongyuyue": 0.02257924446374294,
+   "xiaozao~ruyi": 0.0541684759009987,
+   "hongyuyue~ruyi": 0.5657837603126358
+  },
+  "cross_prediction": {
+   "xiaozao->xiaozao": 0.7791202346041055,
+   "xiaozao->hongyuyue": 0.41228070175438597,
+   "xiaozao->ruyi": 0.5658914728682171,
+   "hongyuyue->xiaozao": 0.5290322580645161,
+   "hongyuyue->hongyuyue": 0.7779472990777337,
+   "hongyuyue->ruyi": 0.6201550387596899,
+   "ruyi->xiaozao": 0.5548387096774193,
+   "ruyi->hongyuyue": 0.7280701754385965,
+   "ruyi->ruyi": null
+  }
+ },
+ "river": {
+  "xiaozao": {
+   "files": [
+    "ranking_xiaozao_offline.json"
+   ],
+   "pairs": 120,
+   "strict_pairs": 120,
+   "ties": 0,
+   "repeats": 12,
+   "self_consistency": 0.75,
+   "cv": {
+    "clip_l14_dc": {
+     "mean": 0.7663277591973243,
+     "sd": 0.09215522865220374,
+     "folds": [
+      0.7307692307692307,
+      0.84,
+      0.8695652173913043,
+      0.6086956521739131,
+      0.782608695652174
+     ]
+    },
+    "dinov2_l14": {
+     "mean": 0.816494983277592,
+     "sd": 0.08483953126626911,
+     "folds": [
+      0.8076923076923077,
+      0.84,
+      0.782608695652174,
+      0.6956521739130435,
+      0.9565217391304348
+     ]
+    },
+    "ensemble": {
+     "mean": 0.8188093645484951,
+     "sd": 0.1164454123374078,
+     "folds": [
+      0.6923076923076923,
+      0.88,
+      0.8260869565217391,
+      0.6956521739130435,
+      1.0
+     ]
+    }
+   },
+   "cv_best_epochs": {
+    "clip_l14_dc": [
+     28,
+     27,
+     28,
+     29,
+     23
+    ],
+    "dinov2_l14": [
+     26,
+     22,
+     15,
+     28,
+     17
+    ]
+   },
+   "chosen": "ensemble",
+   "full_best_epoch": {
+    "clip_l14_dc": 15,
+    "dinov2_l14": 15
+   },
+   "backbone_spearman_on_pool": 0.9179331306990882,
+   "train_agreement_full": {
+    "clip_l14_dc": 0.85,
+    "dinov2_l14": 0.9
+   },
+   "learnable": true,
+   "taste_source": "RankNet (ensemble)",
+   "ceiling": {
+    "self_consistency": 0.75,
+    "ci95": [
+     0.46768966087934005,
+     0.9110599603710386
+    ],
+    "implied_ceiling": 0.8535533905932737,
+    "implied_ceiling_ci95": [
+     0.5,
+     0.9533541443347786
+    ]
+   },
+   "duplicate_pairs": 3
+  },
+  "hongyuyue": {
+   "files": [
+    "ranking_hongyuyue_offline.json"
+   ],
+   "pairs": 156,
+   "strict_pairs": 134,
+   "ties": 22,
+   "repeats": 12,
+   "self_consistency": 0.6666666666666666,
+   "cv": {
+    "clip_l14_dc": {
+     "mean": 0.8292022792022792,
+     "sd": 0.08630691944144016,
+     "folds": [
+      0.75,
+      0.7307692307692307,
+      0.8888888888888888,
+      0.9615384615384616,
+      0.8148148148148148
+     ]
+    },
+    "dinov2_l14": {
+     "mean": 0.8522588522588522,
+     "sd": 0.08762625188042884,
+     "folds": [
+      0.7142857142857143,
+      0.8076923076923077,
+      0.9259259259259259,
+      0.9615384615384616,
+      0.8518518518518519
+     ]
+    },
+    "ensemble": {
+     "mean": 0.8294871794871795,
+     "sd": 0.06596164574897347,
+     "folds": [
+      0.75,
+      0.8076923076923077,
+      0.8888888888888888,
+      0.9230769230769231,
+      0.7777777777777778
+     ]
+    }
+   },
+   "cv_best_epochs": {
+    "clip_l14_dc": [
+     52,
+     29,
+     73,
+     57,
+     17
+    ],
+    "dinov2_l14": [
+     41,
+     23,
+     24,
+     57,
+     31
+    ]
+   },
+   "chosen": "dinov2_l14",
+   "full_best_epoch": {
+    "clip_l14_dc": 104,
+    "dinov2_l14": 35
+   },
+   "backbone_spearman_on_pool": 0.9427920104211898,
+   "train_agreement_full": {
+    "clip_l14_dc": 0.9776119402985075,
+    "dinov2_l14": 0.9552238805970149
+   },
+   "learnable": true,
+   "taste_source": "RankNet (dinov2_l14)",
+   "ceiling": {
+    "self_consistency": 0.6666666666666666,
+    "ci95": [
+     0.3906175873976139,
+     0.8618821601026385
+    ],
+    "implied_ceiling": 0.7886751345948129,
+    "implied_ceiling_ci95": [
+     0.5,
+     0.9253716963448781
+    ]
+   },
+   "duplicate_pairs": 11
+  },
+  "ruyi": {
+   "files": [
+    "ranking_ruyi_offline.json"
+   ],
+   "pairs": 120,
+   "strict_pairs": 120,
+   "ties": 0,
+   "repeats": 12,
+   "self_consistency": 0.9166666666666666,
+   "cv": {
+    "clip_l14_dc": {
+     "mean": 0.8595217391304347,
+     "sd": 0.05201722849683066,
+     "folds": [
+      0.875,
+      0.76,
+      0.88,
+      0.8695652173913043,
+      0.9130434782608695
+     ]
+    },
+    "dinov2_l14": {
+     "mean": 0.8504927536231884,
+     "sd": 0.08224703951721772,
+     "folds": [
+      0.8333333333333334,
+      0.72,
+      0.96,
+      0.9130434782608695,
+      0.8260869565217391
+     ]
+    },
+    "ensemble": {
+     "mean": 0.8755217391304347,
+     "sd": 0.06622006046748657,
+     "folds": [
+      0.875,
+      0.76,
+      0.96,
+      0.9130434782608695,
+      0.8695652173913043
+     ]
+    }
+   },
+   "cv_best_epochs": {
+    "clip_l14_dc": [
+     27,
+     131,
+     32,
+     20,
+     139
+    ],
+    "dinov2_l14": [
+     24,
+     142,
+     50,
+     15,
+     56
+    ]
+   },
+   "chosen": "ensemble",
+   "full_best_epoch": {
+    "clip_l14_dc": 23,
+    "dinov2_l14": 25
+   },
+   "backbone_spearman_on_pool": 0.9241207121146331,
+   "train_agreement_full": {
+    "clip_l14_dc": 0.8916666666666667,
+    "dinov2_l14": 0.9583333333333334
+   },
+   "learnable": true,
+   "taste_source": "RankNet (ensemble)",
+   "ceiling": {
+    "self_consistency": 0.9166666666666666,
+    "ci95": [
+     0.6461140782014047,
+     0.9851352905492264
+    ],
+    "implied_ceiling": 0.9564354645876384,
+    "implied_ceiling_ci95": [
+     0.7702906567025622,
+     0.9925115686708417
+    ]
+   },
+   "duplicate_pairs": 2
+  },
+  "between_members_spearman": {
+   "xiaozao~hongyuyue": 0.8573599652627008,
+   "xiaozao~ruyi": -0.8590968302214502,
+   "hongyuyue~ruyi": -0.8039513677811551
+  },
+  "cross_prediction": {
+   "xiaozao->xiaozao": 0.8188093645484951,
+   "xiaozao->hongyuyue": 0.8507462686567164,
+   "xiaozao->ruyi": 0.18333333333333332,
+   "hongyuyue->xiaozao": 0.8666666666666667,
+   "hongyuyue->hongyuyue": 0.8522588522588522,
+   "hongyuyue->ruyi": 0.14166666666666666,
+   "ruyi->xiaozao": 0.23333333333333334,
+   "ruyi->hongyuyue": 0.1791044776119403,
+   "ruyi->ruyi": 0.8755217391304347
+  }
+ },
+ "d7_transfer": {
+  "taste_ruyi_clip_datacomp": {
+   "cells": {
+    "agreement_with_ruyi_answers_here": 0.6600877192982456,
+    "spearman_with_ruyi_new_model": 0.5503785431614305
+   },
+   "galaxy": {
+    "agreement_with_ruyi_answers_here": 0.4883720930232558,
+    "spearman_with_ruyi_new_model": -0.07121146330872774
+   },
+   "river": {
+    "agreement_with_ruyi_answers_here": 0.6833333333333333,
+    "spearman_with_ruyi_new_model": 0.38645245332175426
+   }
+  },
+  "taste_ruyi_dinov2l": {
+   "cells": {
+    "agreement_with_ruyi_answers_here": 0.6118421052631579,
+    "spearman_with_ruyi_new_model": 0.5141818628710221
+   },
+   "galaxy": {
+    "agreement_with_ruyi_answers_here": 0.5891472868217055,
+    "spearman_with_ruyi_new_model": 0.3028658271819366
+   },
+   "river": {
+    "agreement_with_ruyi_answers_here": 0.5,
+    "spearman_with_ruyi_new_model": 0.17075553625705603
+   }
+  },
+  "taste_ruyi_dinoB_clipL": {
+   "cells": {
+    "agreement_with_ruyi_answers_here": 0.6469298245614035,
+    "spearman_with_ruyi_new_model": 0.5072184779927781
+   },
+   "galaxy": {
+    "agreement_with_ruyi_answers_here": 0.5348837209302325,
+    "spearman_with_ruyi_new_model": 0.05666521927920104
+   },
+   "river": {
+    "agreement_with_ruyi_answers_here": 0.6916666666666667,
+    "spearman_with_ruyi_new_model": 0.4907729049066435
+   }
+  }
+ }
+}

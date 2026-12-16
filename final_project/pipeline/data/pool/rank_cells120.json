@@ -1,0 +1,482 @@
+[
+ {
+  "id": "tile_0000.png",
+  "cluster": 13
+ },
+ {
+  "id": "tile_0001.png",
+  "cluster": 0
+ },
+ {
+  "id": "tile_0005.png",
+  "cluster": 2
+ },
+ {
+  "id": "tile_0008.png",
+  "cluster": 36
+ },
+ {
+  "id": "tile_0009.png",
+  "cluster": 35
+ },
+ {
+  "id": "tile_0014.png",
+  "cluster": 10
+ },
+ {
+  "id": "tile_0024.png",
+  "cluster": 17
+ },
+ {
+  "id": "tile_0026.png",
+  "cluster": 3
+ },
+ {
+  "id": "tile_0028.png",
+  "cluster": 8
+ },
+ {
+  "id": "tile_0029.png",
+  "cluster": 17
+ },
+ {
+  "id": "tile_0032.png",
+  "cluster": 17
+ },
+ {
+  "id": "tile_0037.png",
+  "cluster": 20
+ },
+ {
+  "id": "tile_0041.png",
+  "cluster": 2
+ },
+ {
+  "id": "tile_0042.png",
+  "cluster": 20
+ },
+ {
+  "id": "tile_0048.png",
+  "cluster": 30
+ },
+ {
+  "id": "tile_0052.png",
+  "cluster": 36
+ },
+ {
+  "id": "tile_0053.png",
+  "cluster": 26
+ },
+ {
+  "id": "tile_0054.png",
+  "cluster": 38
+ },
+ {
+  "id": "tile_0061.png",
+  "cluster": 11
+ },
+ {
+  "id": "tile_0063.png",
+  "cluster": 36
+ },
+ {
+  "id": "tile_0064.png",
+  "cluster": 27
+ },
+ {
+  "id": "tile_0065.png",
+  "cluster": 31
+ },
+ {
+  "id": "tile_0070.png",
+  "cluster": 37
+ },
+ {
+  "id": "tile_0072.png",
+  "cluster": 1
+ },
+ {
+  "id": "tile_0076.png",
+  "cluster": 24
+ },
+ {
+  "id": "tile_0077.png",
+  "cluster": 11
+ },
+ {
+  "id": "tile_0078.png",
+  "cluster": 21
+ },
+ {
+  "id": "tile_0081.png",
+  "cluster": 24
+ },
+ {
+  "id": "tile_0084.png",
+  "cluster": 22
+ },
+ {
+  "id": "tile_0089.png",
+  "cluster": 28
+ },
+ {
+  "id": "tile_0090.png",
+  "cluster": 12
+ },
+ {
+  "id": "tile_0091.png",
+  "cluster": 13
+ },
+ {
+  "id": "tile_0094.png",
+  "cluster": 1
+ },
+ {
+  "id": "tile_0095.png",
+  "cluster": 24
+ },
+ {
+  "id": "tile_0096.png",
+  "cluster": 25
+ },
+ {
+  "id": "tile_0097.png",
+  "cluster": 38
+ },
+ {
+  "id": "tile_0098.png",
+  "cluster": 12
+ },
+ {
+  "id": "tile_0099.png",
+  "cluster": 33
+ },
+ {
+  "id": "tile_0101.png",
+  "cluster": 28
+ },
+ {
+  "id": "tile_0103.png",
+  "cluster": 8
+ },
+ {
+  "id": "tile_0105.png",
+  "cluster": 15
+ },
+ {
+  "id": "tile_0109.png",
+  "cluster": 37
+ },
+ {
+  "id": "tile_0110.png",
+  "cluster": 1
+ },
+ {
+  "id": "tile_0114.png",
+  "cluster": 0
+ },
+ {
+  "id": "tile_0120.png",
+  "cluster": 37
+ },
+ {
+  "id": "tile_0121.png",
+  "cluster": 26
+ },
+ {
+  "id": "tile_0124.png",
+  "cluster": 38
+ },
+ {
+  "id": "tile_0130.png",
+  "cluster": 39
+ },
+ {
+  "id": "tile_0132.png",
+  "cluster": 16
+ },
+ {
+  "id": "tile_0136.png",
+  "cluster": 10
+ },
+ {
+  "id": "tile_0137.png",
+  "cluster": 11
+ },
+ {
+  "id": "tile_0138.png",
+  "cluster": 6
+ },
+ {
+  "id": "tile_0145.png",
+  "cluster": 34
+ },
+ {
+  "id": "tile_0146.png",
+  "cluster": 21
+ },
+ {
+  "id": "tile_0147.png",
+  "cluster": 33
+ },
+ {
+  "id": "tile_0148.png",
+  "cluster": 5
+ },
+ {
+  "id": "tile_0149.png",
+  "cluster": 23
+ },
+ {
+  "id": "tile_0150.png",
+  "cluster": 34
+ },
+ {
+  "id": "tile_0153.png",
+  "cluster": 22
+ },
+ {
+  "id": "tile_0159.png",
+  "cluster": 25
+ },
+ {
+  "id": "tile_0160.png",
+  "cluster": 28
+ },
+ {
+  "id": "tile_0161.png",
+  "cluster": 8
+ },
+ {
+  "id": "tile_0162.png",
+  "cluster": 15
+ },
+ {
+  "id": "tile_0165.png",
+  "cluster": 28
+ },
+ {
+  "id": "tile_0167.png",
+  "cluster": 21
+ },
+ {
+  "id": "tile_0170.png",
+  "cluster": 6
+ },
+ {
+  "id": "tile_0173.png",
+  "cluster": 26
+ },
+ {
+  "id": "tile_0174.png",
+  "cluster": 25
+ },
+ {
+  "id": "tile_0176.png",
+  "cluster": 10
+ },
+ {
+  "id": "tile_0178.png",
+  "cluster": 9
+ },
+ {
+  "id": "tile_0179.png",
+  "cluster": 16
+ },
+ {
+  "id": "tile_0182.png",
+  "cluster": 19
+ },
+ {
+  "id": "tile_0187.png",
+  "cluster": 19
+ },
+ {
+  "id": "tile_0188.png",
+  "cluster": 14
+ },
+ {
+  "id": "tile_0190.png",
+  "cluster": 22
+ },
+ {
+  "id": "tile_0192.png",
+  "cluster": 4
+ },
+ {
+  "id": "tile_0195.png",
+  "cluster": 18
+ },
+ {
+  "id": "tile_0200.png",
+  "cluster": 14
+ },
+ {
+  "id": "tile_0201.png",
+  "cluster": 2
+ },
+ {
+  "id": "tile_0204.png",
+  "cluster": 4
+ },
+ {
+  "id": "tile_0208.png",
+  "cluster": 23
+ },
+ {
+  "id": "tile_0209.png",
+  "cluster": 9
+ },
+ {
+  "id": "tile_0228.png",
+  "cluster": 33
+ },
+ {
+  "id": "tile_0230.png",
+  "cluster": 1
+ },
+ {
+  "id": "tile_0231.png",
+  "cluster": 34
+ },
+ {
+  "id": "tile_0234.png",
+  "cluster": 27
+ },
+ {
+  "id": "tile_0235.png",
+  "cluster": 27
+ },
+ {
+  "id": "tile_0238.png",
+  "cluster": 32
+ },
+ {
+  "id": "tile_0239.png",
+  "cluster": 31
+ },
+ {
+  "id": "tile_0240.png",
+  "cluster": 35
+ },
+ {
+  "id": "tile_0241.png",
+  "cluster": 13
+ },
+ {
+  "id": "tile_0243.png",
+  "cluster": 23
+ },
+ {
+  "id": "tile_0248.png",
+  "cluster": 0
+ },
+ {
+  "id": "tile_0249.png",
+  "cluster": 16
+ },
+ {
+  "id": "tile_0250.png",
+  "cluster": 15
+ },
+ {
+  "id": "tile_0253.png",
+  "cluster": 31
+ },
+ {
+  "id": "tile_0259.png",
+  "cluster": 20
+ },
+ {
+  "id": "tile_0264.png",
+  "cluster": 29
+ },
+ {
+  "id": "tile_0272.png",
+  "cluster": 39
+ },
+ {
+  "id": "tile_0273.png",
+  "cluster": 14
+ },
+ {
+  "id": "tile_0275.png",
+  "cluster": 3
+ },
+ {
+  "id": "tile_0277.png",
+  "cluster": 35
+ },
+ {
+  "id": "tile_0280.png",
+  "cluster": 5
+ },
+ {
+  "id": "tile_0281.png",
+  "cluster": 7
+ },
+ {
+  "id": "tile_0284.png",
+  "cluster": 18
+ },
+ {
+  "id": "tile_0287.png",
+  "cluster": 5
+ },
+ {
+  "id": "tile_0291.png",
+  "cluster": 6
+ },
+ {
+  "id": "tile_0293.png",
+  "cluster": 7
+ },
+ {
+  "id": "tile_0294.png",
+  "cluster": 39
+ },
+ {
+  "id": "tile_0295.png",
+  "cluster": 19
+ },
+ {
+  "id": "tile_0297.png",
+  "cluster": 5
+ },
+ {
+  "id": "tile_0298.png",
+  "cluster": 32
+ },
+ {
+  "id": "tile_0299.png",
+  "cluster": 32
+ },
+ {
+  "id": "tile_0301.png",
+  "cluster": 29
+ },
+ {
+  "id": "tile_0304.png",
+  "cluster": 4
+ },
+ {
+  "id": "tile_0307.png",
+  "cluster": 3
+ },
+ {
+  "id": "tile_0309.png",
+  "cluster": 7
+ },
+ {
+  "id": "tile_0314.png",
+  "cluster": 18
+ },
+ {
+  "id": "tile_0316.png",
+  "cluster": 12
+ },
+ {
+  "id": "tile_0317.png",
+  "cluster": 31
+ }
+]
